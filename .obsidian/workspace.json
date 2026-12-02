@@ -178,7 +178,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 579.5
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -192,8 +192,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "b24c903b7aa16c3c",
+  "active": "39ee887476fa54d5",
   "lastOpenFiles": [
+    "TOPIC/code_of_hammurabi_282_laws.md",
+    "Hammurabi's.md",
     "TOPIC/_hl.png",
     "TOPIC/_focus.png",
     "TOPIC/_shot2.png",
@@ -212,7 +214,6 @@
     "PYQ  CGL/AI_HANDOFF.md",
     "PYQ - CGL/tagging-report.md",
     "PYQ - CGL/AI_HANDOFF.md",
-    "Untitled.md",
     "README.md"
   ]
 }

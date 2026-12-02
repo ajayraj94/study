@@ -1,0 +1,1713 @@
+{
+  "test_id": "6aeb65bd06f49f4775260e5f",
+  "test_title": "SSC CGL 2026 (Held On: 1 Oct 2026 Shift 2)",
+  "total_questions": 100,
+  "sections": [
+    "General Intelligence and Reasoning",
+    "General Awareness",
+    "Quantitative Aptitude",
+    "English Comprehension"
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 1,
+      "id": "6aeb67961ee78bbe869f48e3",
+      "passage": "",
+      "question": "Correct the equation by interchanging the two signs.\n\n15 + 9 - 6 × 3 ÷ 2 = 20",
+      "options": {
+        "A": "× and ÷",
+        "B": "+ and -",
+        "C": "- and ×",
+        "D": "÷ and -"
+      },
+      "correct_option": "A",
+      "correct_answer": "× and ÷",
+      "solution": "[Image: https://cdn.testbook.com/images/production/quesImages/qImage6aedcd869998d4eff9877fb5.png]\n\nGiven equation: 15 + 9 − 6 × 3 ÷ 2 = 20\n\nAccording to the BODMAS rule, let us interchange the signs in each option to verify the equation:\n\nOption 1: Interchanging × and ÷\n\nThe equation becomes:\n\n⟹15 + 9 − 6 ÷ 3 × 2 = 20\n\n⟹15 + 9 − 2 × 2 = 20\n\n⟹ 15 + 9 − 4 = 20\n\n⟹ 24 − 4 = 20\n\n⟹ 20 = 20\n\nL.H.S. = R.H.S.\n\nHence, interchanging the signs × and ÷ makes the given equation correct.\n\nHence, the correct answer is \"option 1\""
+    },
+    {
+      "number": 2,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 2,
+      "id": "6aeb6796dc2f9d4d05e4e8b8",
+      "passage": "",
+      "question": "Find the missing number: 8 : 28 :: 27 : ?",
+      "options": {
+        "A": "63",
+        "B": "65",
+        "C": "67",
+        "D": "68"
+      },
+      "correct_option": "B",
+      "correct_answer": "65",
+      "solution": "The logic followed here is:\n\nLogic: If First Number = n3, then Second Number = (n + 1)3 + 1\n\nFor the first pair 8 : 28:\n\n⇒ 8 = 23\n\n⇒ (2 + 1)3 + 1 = 33 + 1 = 27 + 1 = 28.\n\nApplying the same logic to the required pair 27 : ?:\n\n⇒ 27 = 33\n\n⇒ (3 + 1)3 + 1 = 43 + 1 = 64 + 1 = 65.\n\nHence, the correct answer is \"Option 2\"."
+    },
+    {
+      "number": 3,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 3,
+      "id": "6aeb6797186c1ee1bc726617",
+      "passage": "",
+      "question": "A man introduces a woman saying, \"She is the daughter of the only son of my father's wife.\" How is the woman related to the man?",
+      "options": {
+        "A": "Daughter",
+        "B": "Sister",
+        "C": "Niece",
+        "D": "Cousin"
+      },
+      "correct_option": "A",
+      "correct_answer": "Daughter",
+      "solution": "[Image: https://lh7-rt.googleusercontent.com/docsz/AD_4nXf9WrMX2PxUUiuc23xtLzIYfAm-irKB4b57QlaLQLGdZfRiZezLGmE-LDNzE8Cwo2irGS7CWeUw-nY5zMYIdWPZre6UsWnYjv1MpUAVRhIwEu2rYK0rb8Zv1_QSlVCu5fvDClEGTgVIIgUmbHNzoyQcd8-5?key=Pg8w9VmbvKrHmQxFZbtW-g]\n\nGiven:\n\n<!-- FAMILY TREE SVG -->\n\n[Image: https://cdn.testbook.com/tb_solImg_da688df9.png/1793865924.png]\n\nFrom the family tree, the woman is directly the biological child of the man.\n\nTherefore, the woman is the daughter of the man.\n\nHence, the correct answer is \"Option 1\"."
+    },
+    {
+      "number": 4,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 4,
+      "id": "6aeb6798b1b48667fcbc538d",
+      "passage": "",
+      "question": "In the question below three statements are given followed by four conclusions numbered I, II, III and\n\nIV. You must take the given statements to be true even if they seem to be at variance with commonly known facts and then decide which of the given conclusions logically follows from the given statements, disregarding commonly known facts.\n\nStatements:\n\nAll doctors attend conferences.\n\nSome conference attendees are not experienced.\n\nAll experienced people lead research teams.\n\nConclusions:\n\nI. Some doctors are not experienced.\n\nII. Some conference attendees lead research teams.\n\nIII. All experienced people attend conferences.\n\nIV. Some research team leaders are not conference attendees.",
+      "options": {
+        "A": "Only I and II follow",
+        "B": "Only III follows",
+        "C": "Only II and III follow",
+        "D": "None follows"
+      },
+      "correct_option": "D",
+      "correct_answer": "None follows",
+      "solution": "The least possible Venn diagram for the given statements is:\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6aee017db14f47f677885c08.png]\n\n(I) Some doctors are not experienced. - Doesn't follows\n\nThere is no definite negative or positive relation given between doctors and experienced people; it is possible that all doctors are experienced.\n\n(II) Some conference attendees lead research teams. - Doesn't follows\n\nThe statements do not mandate any definite overlap between conference attendees and research team leaders in the least possible Venn diagram.\n\n(III) All experienced people attend conferences. - Doesn't follows\n\nThere is no universal affirmative relation placing experienced people inside conference attendees; they can remain completely disjoint.\n\n(IV) Some research team leaders are not conference attendees. - Doesn't follows\n\nWhile they may be disjoint in the basic diagram, it is possible for all research team leaders to be conference attendees without violating any given premise.\n\nTherefore, none of the conclusions follow.\n\nHence, the correct answer is \"option 4\""
+    },
+    {
+      "number": 5,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 5,
+      "id": "6aeb6798186c1ee1bc726620",
+      "passage": "",
+      "question": "Which of the following numbers will replace the question mark (?) in the given series? 1, 9, 65, 457, ?",
+      "options": {
+        "A": "3125",
+        "B": "3201",
+        "C": "3850",
+        "D": "4265"
+      },
+      "correct_option": "B",
+      "correct_answer": "3201",
+      "solution": "The logic followed here is:\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6aee023a19d63400f1384c8f.png]\n\nThus, the missing term in the series is 3201.\n\nHence, the correct answer is \"Option 2\"."
+    },
+    {
+      "number": 6,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 6,
+      "id": "6aeb6799967f264a05f2208b",
+      "passage": "",
+      "question": "How many letters will remain at the same position in the word ‘PRINTER’ when arranged alphabetically?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "correct_option": "A",
+      "correct_answer": "0",
+      "solution": "[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ac0b884397e6ee0662cf0c0.png]\n\nThe logic follows here,\n\nWord: PRINTER\n\nArranged Alphabetically: E(5), I(9), N(14), P(16), R(18), R(18), T(20)\n\n| Original Word | P (16) | R (18) | I (9) | N (14) | T (20) | E (5) | R (18) |\n| Alphabetical Order | E (5) | I (9) | N (14) | P (16) | R (18) | R (18) | T (20) |\n\nNone of the letters remain at their original positions after being rearranged in alphabetical order.\n\nThere are 0 such letters.\n\nHence, the correct answer is \"Option 1\"."
+    },
+    {
+      "number": 7,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 7,
+      "id": "6aeb6799d5d3a6b2da3f9d2e",
+      "passage": "",
+      "question": "In the following question, a matrix of numbers is given. These numbers follow a certain pattern either row-wise or column-wise. Identify this pattern and choose the missing number accordingly.\n\n| 5 | 4 | 3 |\n| 6 | 7 | 2 |\n| 2 | 2 | ? |\n| 15 | 14 | 6 |",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "5",
+        "D": "4"
+      },
+      "correct_option": "B",
+      "correct_answer": "1",
+      "solution": "The logic followed here is:\n\nIn a column: (First number × Second number) ÷ Third number = Fourth number\n\nColumn 1: (5 × 6) ÷ 2 → 30 ÷ 2 = 15\n\nColumn 2: (4 × 7) ÷ 2 → 28 ÷ 2 = 14\n\nSimilarly,\n\nColumn 3: (3 × 2) ÷ ? = 6\n\n⇒ 6 ÷ ? = 6\n\n⇒ ? = 6 ÷ 6\n\n⇒ ? = 1\n\nHence, the correct answer is \"Option 2\"."
+    },
+    {
+      "number": 8,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 8,
+      "id": "6aeb679af1ea69158d8c2406",
+      "passage": "",
+      "question": "Read the following information carefully and answer the question that follows.\n\n1. A + B means \"A is the brother of B\"\n\n2. A * B means \"A is the father of B\"\n\n3. A / B means \"A is the mother of B\"\n\nWhich of the following expressions correctly represents the relationship that P is the son of S?",
+      "options": {
+        "A": "P + Q * S",
+        "B": "P * Q / S",
+        "C": "P + Q / S",
+        "D": "S * P + Q"
+      },
+      "correct_option": "D",
+      "correct_answer": "S * P + Q",
+      "solution": "[Image: https://lh7-rt.googleusercontent.com/docsz/AD_4nXf9WrMX2PxUUiuc23xtLzIYfAm-irKB4b57QlaLQLGdZfRiZezLGmE-LDNzE8Cwo2irGS7CWeUw-nY5zMYIdWPZre6UsWnYjv1MpUAVRhIwEu2rYK0rb8Zv1_QSlVCu5fvDClEGTgVIIgUmbHNzoyQcd8-5?key=Pg8w9VmbvKrHmQxFZbtW-g]\n\nGiven:\n\nLet us first decode the given symbols and then check the options to find the expression where P is the son of S.\n\n| A is |\n| Symbol | + | * | / |\n| Meaning | Brother | Father | Mother |\n| of B |\n\nOn checking Option 4: S * P + Q\n\n1) S * P - 'S * P' means 'S is the father of P'.\n\n2) P + Q - 'P + Q' means 'P is the brother of Q'.\n\n[Image: https://cdn.testbook.com/tb_solImg_b17946da.png/1793865972.png]\n\nTherefore, S is the father of P and P is male (brother of Q) → P is the son of S.\n\nHence, the correct answer is 'Option 4'."
+    },
+    {
+      "number": 9,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 9,
+      "id": "6aeb679ab1bb12d3749e8c2d",
+      "passage": "",
+      "question": "Read the following instructions and answer the question that follows:\n\n1. A + B, then A is the brother of B.\n\n2. A % B, then A is the son of B.\n\n3. A & B, then A is the wife of B.\n\n4. A = B, then A is the husband of B.\n\n5. A @ B, then A is the daughter of B.\n\nIf C & D + E @ F = G @ H, then which of the following options is not correct?",
+      "options": {
+        "A": "E is the granddaughter of H.",
+        "B": "C is the daughter-in-law of F.",
+        "C": "F is the mother of E.",
+        "D": "D is the son of G."
+      },
+      "correct_option": "C",
+      "correct_answer": "F is the mother of E.",
+      "solution": "[Image: https://lh7-rt.googleusercontent.com/docsz/AD_4nXf9WrMX2PxUUiuc23xtLzIYfAm-irKB4b57QlaLQLGdZfRiZezLGmE-LDNzE8Cwo2irGS7CWeUw-nY5zMYIdWPZre6UsWnYjv1MpUAVRhIwEu2rYK0rb8Zv1_QSlVCu5fvDClEGTgVIIgUmbHNzoyQcd8-5?key=Pg8w9VmbvKrHmQxFZbtW-g]\n\nGiven:\n\nLet us first decode the given symbols and then draw a family tree.\n\n| A is |\n| Symbol | + | % | & | = | @ |\n| Meaning | Brother | Son | Wife | Husband | Daughter |\n| of B |\n\nOn checking: C & D + E @ F = G @ H\n\n1) C & D - 'C is the wife of D'.\n\n2) D + E - 'D is the brother of E'.\n\n3) E @ F - 'E is the daughter of F'.\n\n4) F = G - 'F is the husband of G'.\n\n5) G @ H - 'G is the daughter of H'.\n\n[Image: https://cdn.testbook.com/tb_solImg_ab52250a.png/1793865978.png]\n\nFrom the family tree, F is the father of E (and G is the mother). Therefore, the statement 'F is the mother of E' is not correct.\n\nHence, the correct answer is 'Option 3'."
+    },
+    {
+      "number": 10,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 10,
+      "id": "6aeb679ab8853c661587dfd2",
+      "passage": "",
+      "question": "In the following question, a matrix of numbers is given. These numbers follow a certain pattern either row-wise or column-wise. Identify this pattern and choose the missing number accordingly.\n\n| 2 | 3 | 4 |\n| 4 | 9 | 2 |\n| 8 | 27 | 1 |\n| ? | 9 | 2 |",
+      "options": {
+        "A": "8",
+        "B": "12",
+        "C": "4",
+        "D": "16"
+      },
+      "correct_option": "C",
+      "correct_answer": "4",
+      "solution": "The logic followed here is:\n\nLogic: (First number * third number) / second number = 4th number\n\nColumn 3 : (4 * 1) / 2 = 2\n\nColumn 2 : (3 * 27) / 9 = 9\n\nApplying, to the same logic, Similarly, for Column 1:\n\n(2 * 8) / 4 = 4\n\nHence, the correct answer is Option 3."
+    },
+    {
+      "number": 11,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 11,
+      "id": "6aeb679b208a150132eb1326",
+      "passage": "",
+      "question": "In a secure database, roll numbers follow the format: [Digit A] [Digit B] [Digit C] where A × C = B + 2. Which of the following roll number is invalid?",
+      "options": {
+        "A": "373",
+        "B": "462",
+        "C": "582",
+        "D": "6112"
+      },
+      "correct_option": "D",
+      "correct_answer": "6112",
+      "solution": "The logic followed here is:\n\nLogic: A 3-digit number follows the format [Digit A] [Digit B] [Digit C] where A × C = B + 2.\n\nOption 1) 373,\n\nHere, A = 3, B = 7, C = 3.\n\nA × C = 3 × 3 = 9\n\nB + 2 = 7 + 2 = 9\n\n9 = 9 (Follows the rule).\n\nOption 2) 462,\n\nHere, A = 4, B = 6, C = 2.\n\nA × C = 4 × 2 = 8\n\nB + 2 = 6 + 2 = 8\n\n8 = 8 (Follows the rule).\n\nOption 3) 582,\n\nHere, A = 5, B = 8, C = 2.\n\nA × C = 5 × 2 = 10\n\nB + 2 = 8 + 2 = 10\n\n10 = 10 (Follows the rule).\n\nOption 4) 6112,\n\n6112 is a 4-digit number and does not conform to the 3-digit format [Digit A] [Digit B] [Digit C].\n\nEven if treated as A = 6, B = 11, C = 2: B is not a single digit. Therefore, this roll number is invalid.\n\nTherefore, the invalid roll number is 6112.\n\nHence, the correct answer is Option 4."
+    },
+    {
+      "number": 12,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 12,
+      "id": "6aeb679b65e1c2b06c1f11f2",
+      "passage": "",
+      "question": "Study the pattern in the given series and find the next set of letters in the series.\n\nKAN, OZR, SYV, ?",
+      "options": {
+        "A": "WXZ",
+        "B": "WYZ",
+        "C": "WWY",
+        "D": "WXY"
+      },
+      "correct_option": "A",
+      "correct_answer": "WXZ",
+      "solution": "[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ac0b884397e6ee0662cf0c0.png]\n\nThe pattern followed in the given series is:\n\n<!-- Column 1: 1st Letter Position -->\nK (11) ↓ +4 O (15) ↓ +4 S (19) ↓ +4 W (23)\n\n<!-- Column 2: 2nd Letter Position -->\n\nA (1) ↓ −1 Z (26) ↓ −1 Y (25) ↓ −1 X (24)\n\n<!-- Column 3: 3rd Letter Position -->\n\nN (14) ↓ +4 R (18) ↓ +4 V (22) ↓ +4 Z (26)\n\nCombining the letters from each position, the missing letter cluster is WXZ.\n\nHence, the correct answer is 'Option 1'."
+    },
+    {
+      "number": 13,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 13,
+      "id": "6aeb679ca9a3c34fdfee8ff0",
+      "passage": "",
+      "question": "Select the odd number pair from the given alternatives.",
+      "options": {
+        "A": "25, 650",
+        "B": "16, 272",
+        "C": "13, 186",
+        "D": "20, 420"
+      },
+      "correct_option": "C",
+      "correct_answer": "13, 186",
+      "solution": "The logic followed here is:\n\nLogic: Second number = (First number)2 + First number (or First number × (First number + 1)).\n\nOption 1) 25, 650,\n\n252 + 25 = 625 + 25 = 650.\n\nOption 2) 16, 272,\n\n162 + 16 = 256 + 16 = 272.\n\nOption 3) 13, 186,\n\n132 + 13 = 169 + 13 = 182 ≠ 186.\n\nThis pair does not follow the rule.\n\nOption 4) 20, 420,\n\n202 + 20 = 400 + 20 = 420.\n\nTherefore, the number pair that is different from the others is 13, 186.\n\nHence, the correct answer is Option 3."
+    },
+    {
+      "number": 14,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 14,
+      "id": "6aeb679cde27ef05ce30e114",
+      "passage": "",
+      "question": "Read the question carefully and choose the most appropriate option.\n\nYou are managing a community cleanliness drive. Participation is lower than expected because many residents believe the effort will not make a difference. What would you do?",
+      "options": {
+        "A": "Criticize the residents publicly for not supporting the initiative.",
+        "B": "Cancel the drive because community participation is currently low.",
+        "C": "Continue silently without trying to involve additional community members.",
+        "D": "Engage residents positively and explain the benefits of participation."
+      },
+      "correct_option": "D",
+      "correct_answer": "Engage residents positively and explain the benefits of participation.",
+      "solution": "The correct answer is 'option(4)'.\n\n| Statement | Correctness | Reasoning |\n| Criticize the residents publicly for not supporting the initiative. | Incorrect | Negative and counterproductive attitude |\n| Cancel the drive because community participation is currently low. | Incorrect | Shows lack of determination and giving up easily |\n| Continue silently without trying to involve additional community members. | Incorrect | Fails to address the underlying disbelief of residents |\n| Engage residents positively and explain the benefits of participation. | Correct | Demonstrates effective leadership and persuasion |\n\nHence, the correct answer is 'Option 4'.\n\n📌 📌 Key Points\n\nChecklist for attempting SRT Questions:\n\n1. Read the question and options carefully\n\n2. Look for an option that is optimistic, realistic, and reflects officer-like qualities.\n\n3. Do not skip any questions.\n\n4. Relegate the negative sentences and choose the most logical option among the remaining. As time is an important factor, your thinking ability should be swift.\n\n5. Read quickly and be logical.\n\n📌 📌 Additional Information\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage18531.png]\n\n∴ The correct answer is option '4'."
+    },
+    {
+      "number": 15,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 15,
+      "id": "6aeb679d4be57aa93fa0b9ea",
+      "passage": "",
+      "question": "What should come in place of question mark (?) in the following analogy?\n\nG7M : N14T :: U21A : ?",
+      "options": {
+        "A": "B28H",
+        "B": "C28H",
+        "C": "B27H",
+        "D": "B28G"
+      },
+      "correct_option": "A",
+      "correct_answer": "B28H",
+      "solution": "The logic follows here,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6aeea16c430974a4d3c376ab.png]\n\nG7M : N14T\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6aeea16d430974a4d3c376af.png]\n\nApplying to the same logic,\n\n:: U21A : ?\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6aeea16d430974a4d3c376b0.png]\n\nCombining all the terms, we get B28H.\n\nHence, the correct answer is \"Option 1\"."
+    },
+    {
+      "number": 16,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 16,
+      "id": "6aeb679e17b455212c935f6f",
+      "passage": "",
+      "question": "In the given question, a few statements have been given followed by conclusions based on them. Consider the statements to be true and answer which of the given conclusions logically follow the statement.\n\nStatements\n\n1. All architects are planners.\n\n2. All planners are visionaries.\n\n3. No visionary is impractical.\n\nConclusions\n\nI. All architects are visionaries.\n\nII. No architect is impractical.\n\nIII. Some visionaries are architects.\n\nIV. No planner is impractical.",
+      "options": {
+        "A": "Only I, II and IV follow",
+        "B": "Only I and III follow",
+        "C": "All four follow",
+        "D": "Only II and III follow"
+      },
+      "correct_option": "C",
+      "correct_answer": "All four follow",
+      "solution": "The least possible Venn diagram for the given statements is:\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6aeea2526d840f6b58c89a03.png]\n\n(I) All architects are visionaries - Follows\n\nSince the circle representing architects lies completely inside planners, which in turn is completely inside visionaries, all architects are definitely visionaries.\n\n(II) No architect is impractical - Follows\n\nThe entire visionary circle has no intersection with impractical, and since architects lie entirely inside visionaries, no architect can be impractical.\n\n(III) Some visionaries are architects - Follows\n\nArchitects occupy an inner portion of the visionaries circle, meaning there is a definite common area between visionaries and architects.\n\n(IV) No planner is impractical - Follows\n\nPlanners lie completely within visionaries, and no visionary is impractical, so no planner can be impractical.\n\nTherefore, all four follow.\n\nHence, the correct answer is \"Option 3\""
+    },
+    {
+      "number": 17,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 17,
+      "id": "6aeb679e0200ca85ab9de074",
+      "passage": "",
+      "question": "In the given question, a few statements have been given followed by conclusions based on them. Consider the statements to be true and answer which of the given conclusions logically follow the statement.\n\nStatements\n\n1. No antibiotic is harmless.\n\n2. Some medicines are antibiotics.\n\n3. All prescribed drugs are medicines.\n\nConclusions\n\nI. Some medicines are not harmless.\n\nII. No prescribed drug is harmless.\n\nIII. Some prescribed drugs are antibiotics.\n\nIV. Some antibiotics are prescribed drugs.",
+      "options": {
+        "A": "Only I, III and IV follow",
+        "B": "Only I and III follow",
+        "C": "Only I follows",
+        "D": "Only I and IV follow"
+      },
+      "correct_option": "C",
+      "correct_answer": "Only I follows",
+      "solution": "The least possible Venn diagram for the given statements is:\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6aeea376ce7316a6e321594d.png]\n\n(I) Some medicines are not harmless. — Follows\n\nThe part of medicines that overlaps with antibiotics cannot be harmless because no antibiotic is harmless.\n\n(II) No prescribed drug is harmless. — Doesn't follows\n\nThere is no direct negative relation given between prescribed drugs and harmless; this is merely a possibility, not a certainty.\n\n(III) Some prescribed drugs are antibiotics. — Doesn't follows\n\nPrescribed drugs and antibiotics can be completely separate in the least possible diagram, so this does not necessarily follow.\n\n(IV) Some antibiotics are prescribed drugs. — Doesn't follows\n\nSince there is no definite overlap established between antibiotics and prescribed drugs, this does not follow.\n\nTherefore, only conclusion I follows.\n\nHence, the correct answer is \"Option 3\""
+    },
+    {
+      "number": 18,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 18,
+      "id": "6aeb679f936fd3491050f08b",
+      "passage": "",
+      "question": "Which two signs should be interchanged to make the equation below mathematically correct?\n\n16 - 8 ÷ 4 + 5 × 2 = 8",
+      "options": {
+        "A": "÷ and ×",
+        "B": "- and +",
+        "C": "× and -",
+        "D": "÷ and +"
+      },
+      "correct_option": "B",
+      "correct_answer": "- and +",
+      "solution": "[Image: https://cdn.testbook.com/images/production/quesImages/qImage6aeea448d04317cbd695b5ce.png]\n\nThe given equation is:\n\n⟹16 − 8 ÷ 4 + 5 × 2 = 8\n\nBy checking each option using the BODMAS rule:\n\nOption 2: Interchanging − and +\n\nAfter interchanging the signs − and +, the equation becomes:\n\n⟹16 + 8 ÷ 4 − 5 × 2 = 8\n\nApplying BODMAS:\n\n⟹16 + 2 − 5 × 2 = 8\n\n⟹16 + 2 − 10 = 8\n\n⟹18 − 10 = 8\n\n⟹8 = 8 (LHS = RHS)\n\nThus, interchanging the signs − and + makes the equation mathematically correct.\n\nHence, the correct answer is \"option 2\""
+    },
+    {
+      "number": 19,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 19,
+      "id": "6aeb67a066946e545b65b7fb",
+      "passage": "",
+      "question": "Read the statement carefully and assume it to be true. Then examine the two conclusions given below it and decide which conclusion(s), if any, logically follow from the statement.\n\nStatement:\n\nIn a T-20 cricket match, the total wickets taken by a team were 9. Out of these, 6 wickets were taken by spinners.\n\nConclusions:\n\nI. 80% of the bowlers in the team were spinners.\n\nII. The opening bowlers of the team were spinners.",
+      "options": {
+        "A": "Only Conclusion I follows",
+        "B": "Neither conclusion I nor II follows",
+        "C": "Only Conclusion II follows",
+        "D": "Both Conclusions I and II follow"
+      },
+      "correct_option": "B",
+      "correct_answer": "Neither conclusion I nor II follows",
+      "solution": "Given,\n\nStatement:\n\nIn a T-20 cricket match, the total wickets taken by a team were 9. Out of these, 6 wickets were taken by spinners.\n\nConclusions:\n\nI. 80% of the bowlers in the team were spinners. - Doesn't follows (Because, the statement only gives information about the number of wickets taken by spinners, not the total composition or proportion of bowlers in the team).\n\nII. The opening bowlers of the team were spinners. - Doesn't follows (Because, there is no information provided about which bowlers opened the bowling for the team).\n\nSo, Neither follows\n\nHence, the correct answer is 'Option 2'."
+    },
+    {
+      "number": 20,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 20,
+      "id": "6aeb67a111e0564409bac9d4",
+      "passage": "",
+      "question": "In the following question a statement is given followed by some assumptions. Read the assumptions carefully and choose the appropriate option.\n\nStatement:\n\nA transport company is launching a new fleet of electric buses and promoting the service extensively. To finance the project, it plans to reduce non-essential expenses and obtain funding from financial institutions.\n\nAssumptions:\n\nI. The new electric bus service is likely to attract passengers.\n\nII. Financial institutions will surely provide the required funding.",
+      "options": {
+        "A": "Only I is implicit.",
+        "B": "Only II is implicit.",
+        "C": "Neither I nor II is implicit.",
+        "D": "Both I and II are implicit."
+      },
+      "correct_option": "A",
+      "correct_answer": "Only I is implicit.",
+      "solution": "An assumption is an unstated premise that is taken for granted or accepted as true by the author while making the statement.\n\nEvaluating each assumption in the context of the statement:\n\nAssumption I: The statement mentions that the company is launching a new fleet of electric buses and promoting the service extensively. When an organization advertises or promotes a new service heavily, it implicitly assumes that people will respond favorably and that the service is likely to attract customers or passengers. Therefore, Assumption I is implicit.\n\nAssumption II: The statement says the company plans to obtain funding from financial institutions. Planning or hoping to obtain a loan does not imply a certainty that the institutions will surely approve and provide it. The word 'surely' makes the assumption definitive and rigid, which cannot be assumed from a mere plan or intention. Therefore, Assumption II is not implicit.\n\nThus, only Assumption I is implicit.\n\nHence, the correct answer is 'Option 1'."
+    },
+    {
+      "number": 21,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 21,
+      "id": "6aeb67a2d97298dea6fdba36",
+      "passage": "",
+      "question": "What government action yields the highest increase in crop productivity in areas where traditional farming techniques predominate?",
+      "options": {
+        "A": "Provide annual total debt waivers.",
+        "B": "Implement smart precision farming systems.",
+        "C": "Cease all agricultural product exports.",
+        "D": "Import more foreign farming goods."
+      },
+      "correct_option": "B",
+      "correct_answer": "Implement smart precision farming systems.",
+      "solution": "The impact of different government interventions on agricultural productivity in regions dominated by traditional farming can be analyzed as follows:\n\n| Intervention | Mechanism of Action | Direct Yield Impact |\n| Debt Waivers | Provides short-term financial relief to farmers but does not alter farming techniques or input efficiency. | Low |\n| Precision Farming | Utilizes sensor-based soil monitoring, targeted fertilization, automated irrigation, and data analytics to optimize resource use. | High |\n| Halting Exports | Restricts market access, lowering crop prices and farmer revenue, which disincentivizes production. | Negative |\n| Importing Goods | Increases domestic supply competition from abroad without improving local farm management or technology. | None |\n\nIn areas relying predominantly on traditional practices, adopting smart precision farming systems addresses major inefficiencies such as over-irrigation, nutrient imbalances, and poor pest management, leading directly to the highest sustainable increase in crop productivity.\n\nHence, the correct answer is \"Option 2\"."
+    },
+    {
+      "number": 22,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 22,
+      "id": "6aeb67a2129367d1ff69f445",
+      "passage": "",
+      "question": "Select the option that is related to the third word in the same way as the second word is related to the first word.\n\nClove : Flower bud :: Cinnamon : ?",
+      "options": {
+        "A": "Stem",
+        "B": "Bark",
+        "C": "Root",
+        "D": "Seed"
+      },
+      "correct_option": "B",
+      "correct_answer": "Bark",
+      "solution": "The logic followed here is:\n\nLogic: Spice : Part of the plant it is obtained from.\n\nHere,\n\nClove : Flower bud → Clove is an aromatic spice obtained from the dried flower bud of the tree Syzygium aromaticum.\n\nApplying to the same logic,\n\nCinnamon : Bark → Cinnamon is a spice obtained from the inner bark of several tree species from the genus Cinnamomum.\n\nHence, the correct answer is \"Option 2\"."
+    },
+    {
+      "number": 23,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 23,
+      "id": "6aeb67a43cae0d8816f9f0f6",
+      "passage": "",
+      "question": "In a specific casing code, the letter K is written in lowercase. All letters appearing before K in the alphabet are written in uppercase, while all letters from K onwards alternate between lowercase and uppercase (i. e., ..., I, J, k, L, m, N...).\n\nUnder this rule, how will the word 'MONDAY' be written?",
+      "options": {
+        "A": "MoNdAy",
+        "B": "mOnDaY",
+        "C": "moNDAy",
+        "D": "MoNdaY"
+      },
+      "correct_option": "C",
+      "correct_answer": "moNDAy",
+      "solution": "The logic followed here is:\n\nRule for letter casing:\n\n1. All letters appearing before K in the alphabetical order are written in uppercase (A, B, C, D, E, F, G, H, I, J).\n\n2. Starting from K onwards, letters alternate between lowercase and uppercase:\n\n| Letter | K | L | M | N | O | P | Q | R | S | T | U | V | W | X | Y | Z |\n| Coded Form | k | L | m | N | o | P | q | R | s | T | u | V | w | X | y | Z |\n\nNow, let us determine the code for each letter of the word 'MONDAY':\n\n| Letter | Position / Rule | Coded Letter |\n| M | Comes after K (alternating sequence: k, L, m...) | m |\n| O | Comes after K (alternating sequence: ...m, N, o...) | o |\n| N | Comes after K (alternating sequence: ...m, N...) | N |\n| D | Appears before K → Uppercase | D |\n| A | Appears before K → Uppercase | A |\n| Y | Comes after K (alternating sequence: ...w, X, y...) | y |\n\nCombining the coded letters: m + o + N + D + A + y = moNDAy\n\nHence, the correct answer is \"option 3\"."
+    },
+    {
+      "number": 24,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 24,
+      "id": "6aeb67a466946e545b65b812",
+      "passage": "",
+      "question": "Direction:\n\nChoose the most logical course of action.\n\nScenario:\n\nA company saves 15% by using Supplier X, but Supplier X's defect rate recently rose from 1% to 5%, causing production delays. Alternative suppliers are highly reliable but charge standard market rates. The company operates on tight profit margins and strict delivery schedules.\n\nWhat is the most appropriate action?",
+      "options": {
+        "A": "Shift 100% of procurement to alternative suppliers immediately to eliminate defects.",
+        "B": "Continue buying exclusively from Supplier X to protect the 15% cost savings.",
+        "C": "Split the order with an alternative supplier to reduce risk while giving Supplier X a deadline to improve.",
+        "D": "Halt all production and procurement until a third, cheaper, and flawless supplier is found."
+      },
+      "correct_option": "C",
+      "correct_answer": "Split the order with an alternative supplier to reduce risk while giving Supplier X a deadline to improve.",
+      "solution": "An appropriate course of action must balance cost efficiency with operational continuity, especially given the company's tight profit margins and strict delivery schedules.\n\n| Option | Evaluation | Feasibility |\n| (1) | Shifting 100% procurement immediately eliminates the 15% cost advantage, hurting tight profit margins. | No |\n| (2) | Continuing exclusively ignores the rising defect rate (5%), worsening production delays and breaching schedules. | No |\n| (3) | Splitting the order mitigates delivery risks while preserving cost savings and giving Supplier X an opportunity to rectify quality issues. | Yes |\n| (4) | Halting all production disrupts revenue and completely violates strict delivery commitments. | No |\n\nThus, splitting procurement between an alternative reliable supplier and Supplier X provides a balanced, low-risk operational approach.\n\nHence, the correct answer is 'Option 3'."
+    },
+    {
+      "number": 25,
+      "section": "General Intelligence and Reasoning",
+      "section_question_number": 25,
+      "id": "6aeb67a52377943267fde8bd",
+      "passage": "",
+      "question": "Which sequence is different from the others?",
+      "options": {
+        "A": "AZBY",
+        "B": "CXDW",
+        "C": "EVFU",
+        "D": "GSHR"
+      },
+      "correct_option": "D",
+      "correct_answer": "GSHR",
+      "solution": "The logic followed here is:\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6aeeab4dd04317cbd6961444.png]\n\nLogic: Each group consists of two pairs of opposite letters (letters whose positional values sum to 27):\n\nThe 1st and 2nd letters are opposite pairs, and the 3rd and 4th letters are opposite pairs.\n\nFurthermore, the 3rd letter is obtained by adding 1 to the 1st letter (+1), and the 4th letter is obtained by subtracting 1 from the 2nd letter (−1).\n\nOption 1) AZBY,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6aeeab4dd04317cbd6961448.png]\n\nOption 2) CXDW,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6aeeab4ed04317cbd696144c.png]\n\nOption 3) EVFU,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6aeeab4ed04317cbd696144e.png]\n\nOption 4) GSHR,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6aeeab4fd04317cbd696144f.png]\n\nThis group does not follow the opposite letter rule.\n\nTherefore, the sequence that is different from the others is GSHR.\n\nHence, the correct answer is 'Option 4'."
+    },
+    {
+      "number": 26,
+      "section": "General Awareness",
+      "section_question_number": 1,
+      "id": "6aeb67a69b3b3cb33f72a7a2",
+      "passage": "",
+      "question": "In the 2025 World Happiness Report, how many countries were included in the survey?",
+      "options": {
+        "A": "140",
+        "B": "150",
+        "C": "146",
+        "D": "147"
+      },
+      "correct_option": "D",
+      "correct_answer": "147",
+      "solution": "The correct answer is 147.\n\n📌 📌 Key Points\n\nThe World Happiness Report 2025 evaluated and ranked a total of 147 countries based on life evaluations from the Gallup World Poll.\n\nThe report assesses subjective well-being across nations using six key variables: GDP per capita, social support, healthy life expectancy, freedom to make life choices, generosity, and perceptions of corruption.\n\nFinland secured the title of the happiest country in the world for consecutive years, followed closely by other Nordic nations like Denmark and Iceland.\n\nThe rankings rely on data collected over a three-year average to ensure statistical reliability and smooth out year-to-year volatility in survey responses.\n\n📌 📌 Additional Information\n\nWorld Happiness Report Overview:\n\nPublishing Body: It is published by the United Nations Sustainable Development Solutions Network (UN SDSN) in partnership with the Gallup World Poll and the Oxford Wellbeing Research Centre.\n\nLaunch Occasion: The report is traditionally released in conjunction with the International Day of Happiness, celebrated annually on March 20.\n\nCantril Ladder: Life evaluations are measured using the Cantril Self-Anchoring Striving Scale, where respondents rate their current lives on a ladder scale from 0 (worst possible life) to 10 (best possible life).\n\nSignificance: The findings assist policymakers globally in integrating mental well-being and social equity into mainstream economic and national development policies."
+    },
+    {
+      "number": 27,
+      "section": "General Awareness",
+      "section_question_number": 2,
+      "id": "6aeb67a7b8853c661587e050",
+      "passage": "",
+      "question": "Which continent is located to the west of the Indian Ocean?",
+      "options": {
+        "A": "Asia",
+        "B": "Australia",
+        "C": "Africa",
+        "D": "Antarctica"
+      },
+      "correct_option": "C",
+      "correct_answer": "Africa",
+      "solution": "The correct answer is Africa.\n\n📌 📌 Key Points\n\nThe Indian Ocean is bounded by Asia to the north, Africa to the west, and Australia to the east.\n\nTo the south, it is bounded by the Southern Ocean or Antarctica, depending on the geographic definition applied.\n\nThe eastern coast of the African continent forms the western boundary of the Indian Ocean, bordering maritime features like the Mozambique Channel and the Horn of Africa.\n\nIt is the third-largest of the world oceanic divisions, covering approximately 70,560,000 square kilometers (around 20% of the Earth water surface).\n\n📌 📌 Additional Information\n\nAsia:\n\nSurrounds the Indian Ocean to the north, enclosing key marginal bodies of water such as the Arabian Sea and the Bay of Bengal.\n\nIt is the largest continent by both land area and population.\n\nAustralia:\n\nForms the eastern boundary of the Indian Ocean.\n\nIt is entirely surrounded by water bodies, functioning as both an island and the smallest recognized continent.\n\nAntarctica:\n\nLocated to the extreme south of the Indian Ocean.\n\nIt is the southernmost continent and contains the geographic South Pole."
+    },
+    {
+      "number": 28,
+      "section": "General Awareness",
+      "section_question_number": 3,
+      "id": "6aeb67a79b3b3cb33f72a7ac",
+      "passage": "",
+      "question": "The \"National Digital Health Mission (NDHM)\" aims to create an integrated digital health infrastructure for India. Which of the following is a core feature envisioned under this mission?",
+      "options": {
+        "A": "Providing free generic medicines to all citizens through online platforms.",
+        "B": "Creating a unique health ID for every citizen to maintain their health records digitally.",
+        "C": "Establishing a network of telemedicine centers in all villages.",
+        "D": "Mandating the use of electronic health records by all private hospitals."
+      },
+      "correct_option": "B",
+      "correct_answer": "Creating a unique health ID for every citizen to maintain their health records digitally.",
+      "solution": "The correct answer is Creating a unique health ID for every citizen to maintain their health records digitally..\n\n📌 📌 Key Points\n\nThe National Digital Health Mission (NDHM), later renamed the Ayushman Bharat Digital Mission (ABDM), was officially announced by Prime Minister Narendra Modi on 15th August 2020.\n\nA foundational pillar of the mission is the creation of a unique Health ID (now known as ABHA - Ayushman Bharat Health Account) for every Indian citizen.\n\nThe ABHA number is a 14-digit unique identifier that allows individuals to link, access, and share their personal health records digitally across various healthcare providers.\n\nParticipation in generating a health ID is completely voluntary and operates under a consent-based architecture to maintain data privacy and patient security.\n\nThe mission is implemented by the National Health Authority (NHA) under the Ministry of Health and Family Welfare.\n\n📌 📌 Additional Information\n\nCore Building Blocks of ABDM:\n\nHealthcare Professionals Registry (HPR): A comprehensive repository of all certified healthcare professionals involved in the delivery of modern and traditional systems of medicine.\n\nHealth Facility Registry (HFR): A comprehensive database of all healthcare facilities across the nation, including hospitals, clinics, diagnostic centers, and pharmacies.\n\nABHA Mobile Application: An interface that empowers patients to maintain personal health records (PHR) and provide digital consent to share their medical data.\n\nUnified Health Interface (UHI): An open network designed to enable interoperable digital health services, including teleconsultation and booking appointments.\n\nDigital Healthcare Initiatives:\n\nThe eSanjeevani platform operates separately as the National Telemedicine Service of India to provide doctor-to-doctor and patient-to-doctor consultations.\n\nDistribution of free generic medicines is primarily governed under programs like the Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP) rather than the digital architecture of ABDM."
+    },
+    {
+      "number": 29,
+      "section": "General Awareness",
+      "section_question_number": 4,
+      "id": "6aeb67a8c17b66c5254fbbf2",
+      "passage": "",
+      "question": "The \"National Policy on Education (NPE)\" has been revised several times since independence. The latest iteration is the NEP 2020. Which of the following principles is a significant guiding principle of the NEP 2020?",
+      "options": {
+        "A": "Strict standardization of curriculum and assessment across all states.",
+        "B": "Emphasis on rote learning and memorization of facts.",
+        "C": "Promoting critical thinking, creativity, and conceptual understanding.",
+        "D": "Early specialization in specific academic disciplines from the secondary level."
+      },
+      "correct_option": "C",
+      "correct_answer": "Promoting critical thinking, creativity, and conceptual understanding.",
+      "solution": "The correct answer is Promoting critical thinking, creativity, and conceptual understanding..📌 📌 Key Points\n\nThe National Education Policy 2020 (NEP 2020) places a core emphasis on conceptual understanding rather than rote learning and learning-for-exams.\nA primary foundational pillar of the policy is encouraging critical thinking and creativity to foster logical decision-making and innovation among learners.\nIt moves away from a rigid curriculum toward experiential learning, including inquiry-driven, discovery-based, learner-centered, and discussion-based methods.\nThe policy replaces the traditional 10+2 pedagogical structure with a flexible 5+3+3+4 curricular framework designed to adapt to developmental cognitive stages.\n📌 📌 Additional Information\n\nEvolution of National Education Policies in India:The first education policy was formulated under Prime Minister Indira Gandhi in 1968, based on the recommendations of the Kothari Commission (1964–1966).\nThe second policy was introduced under Prime Minister Rajiv Gandhi in 1986, which was later modified in 1992 under the P. V. Narasimha Rao government.\nNEP 2020 was drafted by a committee chaired by eminent scientist Dr. K. Kasturirangan and approved by the Union Cabinet on 29 July 2020.\n\nOther Key Features of NEP 2020:Flexibility and Multidisciplinarity: No rigid separations between arts and sciences, curricular and extra-curricular activities, or vocational and academic streams.\nMother Tongue / Regional Language: Medium of instruction up to at least Grade 5, and preferably till Grade 8 and beyond, to be the home language or regional language.\nPARAKH: Establishment of a national assessment center named PARAKH (Performance Assessment, Review, and Analysis of Knowledge for Holistic Development)."
+    },
+    {
+      "number": 30,
+      "section": "General Awareness",
+      "section_question_number": 5,
+      "id": "6aeb67a9b1b48667fcbc53ec",
+      "passage": "",
+      "question": "Which Indian athlete is known for her achievements in sprint running and is often referred to as \"Dhing Express\"?",
+      "options": {
+        "A": "P.T. Usha",
+        "B": "Anju Bobby George",
+        "C": "Hima Das",
+        "D": "Dutee Chand"
+      },
+      "correct_option": "C",
+      "correct_answer": "Hima Das",
+      "solution": "The correct answer is Hima Das.\n\n📌 📌 Key Points\n\nHima Das is an Indian sprinter from the state of Assam, popularly nicknamed the 'Dhing Express' after her hometown of Dhing in Nagaon district.\n\nShe made history in July 2018 by becoming the first Indian athlete to win a gold medal in a track event at the IAAF World U20 Championships held in Tampere, Finland, clocking a time of 51.46 seconds in the 400 meters final.\n\nAt the 2018 Asian Games held in Jakarta, Indonesia, she clinched a silver medal in the women's 400 meters event, setting a national record with a timing of 50.79 seconds.\n\nShe also won gold medals as part of both the women's 4×400 meters relay and the mixed 4×400 meters relay teams at the 2018 Asian Games.\n\nIn recognition of her outstanding sporting achievements, she was conferred with the prestigious Arjuna Award by the President of India in 2018.\n\n📌 📌 Additional Information\n\nP.T. Usha:\n\nCommonly known as the 'Payyoli Express' and the 'Queen of Indian Track and Field', hailing from Kerala.\n\nShe narrowly missed an Olympic bronze medal in the 400 meters hurdles by 1/100th of a second at the 1984 Los Angeles Olympics and currently serves as the President of the Indian Olympic Association (IOA).\n\nAnju Bobby George:\n\nA renowned Indian athlete competing in the long jump event from Kerala.\n\nShe created history by winning the bronze medal in the long jump at the 2003 World Championships in Athletics in Paris, becoming the first Indian athlete to win a medal at the World Athletics Championships.\n\nDutee Chand:\n\nA professional sprinter from Odisha who competes in the 100 meters and 200 meters events.\n\nShe won two silver medals in the women's 100m and 200m at the 2018 Asian Games in Jakarta and became the first Indian woman sprinter to win gold at the World Universiade in 2019."
+    },
+    {
+      "number": 31,
+      "section": "General Awareness",
+      "section_question_number": 6,
+      "id": "6aeb67aa3cae0d8816f9f135",
+      "passage": "",
+      "question": "The Singh Sisters from Punjab contributed to India's rise in which underrepresented court sport?",
+      "options": {
+        "A": "Tennis",
+        "B": "Handball",
+        "C": "Basketball",
+        "D": "Kho-Kho"
+      },
+      "correct_option": "C",
+      "correct_answer": "Basketball",
+      "solution": "The correct answer is Basketball.\n\n📌 📌 Key Points\n\nThe Singh Sisters refers to five sisters—Priyanka, Divya, Prashanti, Akanksha, and Pratima Singh—who are celebrated figures in Indian Basketball.\n\nHailing from Varanasi, Uttar Pradesh, four of the five sisters have served as captains or vital core players for the India women's national basketball team.\n\nTheir collective dominance earned them the moniker 'Singh Sisters' of Indian basketball, credited with popularizing the sport and inspiring women's participation across India.\n\nPrashanti Singh was honored with the prestigious Arjuna Award in 2017 and the Padma Shri in 2019 for her exceptional contribution to basketball.\n\nDivya Singh has captained the national squad and later transitioned into successful roles as a coach for both domestic and national junior squads.\n\n📌 📌 Additional Information\n\nTennis:\n\nProminent Indian female players who popularized the sport globally include Sania Mirza, who achieved the world No. 1 ranking in doubles and secured six Grand Slam titles, and Nirupama Sanjeev.\n\nHandball:\n\nGoverned globally by the International Handball Federation (IHF) and nationally by the Handball Federation of India (HFI), it is an Olympic team sport played on an indoor court.\n\nKho-Kho:\n\nA traditional Indian tag sport governed by the Kho Kho Federation of India (KKFI), which gained modern professional traction through initiatives like the Ultimate Kho Kho league."
+    },
+    {
+      "number": 32,
+      "section": "General Awareness",
+      "section_question_number": 7,
+      "id": "6aeb67abde27ef05ce30e262",
+      "passage": "",
+      "question": "Where was the location of the 2017 Senior National Judo Championships?",
+      "options": {
+        "A": "Jaipur",
+        "B": "Lucknow",
+        "C": "Guwahati",
+        "D": "Chennai"
+      },
+      "correct_option": "D",
+      "correct_answer": "Chennai",
+      "solution": "The correct answer is Chennai.\n\n📌 📌 Key Points\n\nThe 2017 Senior National Judo Championships was held in Chennai, Tamil Nadu.\n\nThe premier national event took place from February 25 to February 28, 2017, featuring top judokas from various states and institutional boards across India.\n\nIt was organized under the aegis of the Judo Federation of India (JFI) in collaboration with the local state association.\n\nTeams from institutions like the Services Sports Control Board (SSCB), Central Reserve Police Force (CRPF), and Railway Sports Promotion Board (RSPB) displayed dominant performances throughout the tournament.\n\n📌 📌 Additional Information\n\nJudo Federation of India (JFI):\n\nFormed in 1965, it serves as the central governing body for the sport of judo in India.\n\nIt is affiliated with the International Judo Federation (IJF) and the Judo Union of Asia (JUA), and recognized by the Indian Olympic Association (IOA).\n\nOther Cities as Sports Venues:\n\nJaipur: The capital city of Rajasthan, prominent for hosting major national shooting and cricket competitions at the Sawai Mansingh Stadium.\n\nLucknow: Capital of Uttar Pradesh, renowned for hosting international badminton events such as the Syed Modi International Badminton Championships at the Babu Banarasi Das Indoor Stadium.\n\nGuwahati: The major sports hub of Assam, notable for hosting the 12th South Asian Games (2016) and the 3rd Khelo India Youth Games (2020)."
+    },
+    {
+      "number": 33,
+      "section": "General Awareness",
+      "section_question_number": 8,
+      "id": "6aeb67ac0200ca85ab9de1c0",
+      "passage": "",
+      "question": "According to the Bharatiya Sakshya Adhiniyam (BSA), which of the following principles regarding conclusive proof is TRUE?",
+      "options": {
+        "A": "It requires two eyewitnesses",
+        "B": "It applies only in civil cases",
+        "C": "It is final and cannot be disputed in court",
+        "D": "It can be rebutted by expert testimony"
+      },
+      "correct_option": "C",
+      "correct_answer": "It is final and cannot be disputed in court",
+      "solution": "The correct answer is It is final and cannot be disputed in court.\n\n📌 📌 Key Points\n\nUnder the Bharatiya Sakshya Adhiniyam, 2023 (BSA), when one fact is declared by the Act to be conclusive proof of another, the court shall, on proof of the one fact, regard the other as proved.\n\nThe court shall not allow evidence to be given for the purpose of disproving it, which means it is final and cannot be challenged, rebutted, or disputed in court through counter-evidence.\n\nThis provision corresponds directly to the established statutory principle previously codified under Section 4 of the Indian Evidence Act, 1872.\n\nUnlike rebuttable presumptions, conclusive proof creates an absolute legal bar against presenting contrary evidence, ensuring judicial finality on specific determinations.\n\n📌 📌 Additional Information\n\nStandard Presumptions under the Bharatiya Sakshya Adhiniyam:\n\nMay Presume: Whenever it is provided by the Act that the court may presume a fact, it may either regard such fact as proved, unless and until it is disproved, or may call for proof of it.\n\nShall Presume: Whenever it is directed by the Act that the court shall presume a fact, it shall regard such fact as proved, unless and until it is disproved, placing the burden of proof on the party challenging it.\n\nConclusive Proof: When one fact is declared by law to be conclusive proof of another, the court has no discretion to allow any contradictory evidence to disprove that fact once the primary fact is established.\n\nApplicability:\n\nThe Bharatiya Sakshya Adhiniyam, 2023 applies to both civil and criminal proceedings in Indian courts, replacing the colonial-era Indian Evidence Act of 1872.\n\nExamples of conclusive proof include matters such as the birth during marriage as conclusive proof of legitimacy (subject only to non-access)."
+    },
+    {
+      "number": 34,
+      "section": "General Awareness",
+      "section_question_number": 9,
+      "id": "6aeb67acf1ea69158d8c255f",
+      "passage": "",
+      "question": "Who is the ninth chairperson of the National Commission for Women (NCW)?",
+      "options": {
+        "A": "Rekha Sharma",
+        "B": "Lalitha Kumaramangalam",
+        "C": "Vijaya Rahatkar",
+        "D": "Smriti Irani"
+      },
+      "correct_option": "C",
+      "correct_answer": "Vijaya Rahatkar",
+      "solution": "The correct answer is Vijaya Rahatkar.\n\n📌 📌 Key Points\n\nIn October 2024, the Central Government appointed Vijaya Kishore Rahatkar as the 9th Chairperson of the National Commission for Women (NCW).\n\nShe succeeded Rekha Sharma, whose tenure as the Chairperson of the Commission concluded in August 2024.\n\nPrior to this national appointment, Vijaya Rahatkar served as the Chairperson of the Maharashtra State Commission for Women from 2016 to 2020.\n\nShe also held the administrative post of Mayor of Chhatrapati Sambhajinagar (formerly Aurangabad) from 2000 to 2010.\n\nHer appointment was made under Section 3 of the National Commission for Women Act, 1990, for a tenure of three years or until reaching the age of 65 years.\n\n📌 📌 Additional Information\n\nNational Commission for Women (NCW):\n\nEstablishment: Set up as a statutory body in January 1992 under the National Commission for Women Act, 1990.\n\nMandate: To review constitutional and legal safeguards for women, recommend remedial legislative measures, facilitate redressal of grievances, and advise the Government on all policy matters affecting women.\n\nFirst Chairperson: Jayanti Patnaik served as the first Chairperson of the NCW from 1992 to 1995.\n\nOther Prominent Figures in Options:\n\nRekha Sharma: Served as the 8th Chairperson of the NCW, holding office from August 2018 to August 2024.\n\nLalitha Kumaramangalam: Served as the 7th Chairperson of the NCW from 2014 to 2017.\n\nSmriti Irani: A senior Indian politician who served as the Union Minister for Women and Child Development from 2019 to 2024."
+    },
+    {
+      "number": 35,
+      "section": "General Awareness",
+      "section_question_number": 10,
+      "id": "6aeb67add5d3a6b2da3f9e9e",
+      "passage": "",
+      "question": "Which one of the following Chief Ministers of West Bengal was sworn in May 2011?",
+      "options": {
+        "A": "Mamata Banerjee",
+        "B": "Suvendu Adhikari",
+        "C": "Partha Chatterjee",
+        "D": "Abhishek Banerjee"
+      },
+      "correct_option": "A",
+      "correct_answer": "Mamata Banerjee",
+      "solution": "The correct answer is Mamata Banerjee.\n\n📌 📌 Key Points\n\nMamata Banerjee was sworn in as the 8th Chief Minister of West Bengal on 20 May 2011.\n\nHer swearing-in marked the end of the 34-year-long rule of the Left Front government led by the Communist Party of India (Marxist), which had been in power since 1977.\n\nShe became the first woman to hold the office of Chief Minister in the state of West Bengal.\n\nShe led the All India Trinamool Congress (AITC) to a landslide victory in alliance with the Indian National Congress in the 2011 West Bengal Legislative Assembly election, securing 227 out of 294 seats.\n\n📌 📌 Additional Information\n\nSuvendu Adhikari:\n\nHe served as a minister in the West Bengal government before joining the Bharatiya Janata Party (BJP) in December 2020.\n\nHe subsequently became the Leader of the Opposition in the West Bengal Legislative Assembly after the 2021 elections.\n\nPartha Chatterjee:\n\nHe served as the Minister for Education and Minister for Commerce & Industry in the Mamata Banerjee cabinet.\n\nHe also served as the Secretary General of the All India Trinamool Congress.\n\nAbhishek Banerjee:\n\nHe is a Member of Parliament representing the Diamond Harbour constituency in the Lok Sabha.\n\nHe serves as the National General Secretary of the All India Trinamool Congress."
+    },
+    {
+      "number": 36,
+      "section": "General Awareness",
+      "section_question_number": 11,
+      "id": "6aeb67aee759ce95e33c8f92",
+      "passage": "",
+      "question": "Which of the following is NOT one of the Rig Vedic Gods?",
+      "options": {
+        "A": "Indra",
+        "B": "Pasupathi",
+        "C": "Prithvi",
+        "D": "Varuna"
+      },
+      "correct_option": "B",
+      "correct_answer": "Pasupathi",
+      "solution": "The correct answer is Pasupathi.\n\n📌 📌 Key Points\n\nPasupathi (or proto-Shiva) is primarily associated with the Indus Valley Civilization (Harappan culture), famously depicted on the steatite Pashupati Seal excavated at Mohenjo-daro, rather than being a prominent Vedic deity of the Rig Veda.\n\nThe Rig Veda is the oldest of the four sacred canonical texts of Hinduism, composed roughly between 1500 BCE and 1000 BCE during the Early Vedic Period.\n\nThe religious practices of the Rig Vedic Aryans were characterized by the personification of natural forces, categorized into three distinct realms: terrestrial (Prithvi-sthana), atmospheric (Antariksha-sthana), and celestial (Dyu-sthana).\n\nDeities like Indra, Agni, Varuna, Soma, and Prithvi received direct hymns and prayers in the text, whereas the concept of Pashupati later merged into the identity of the deity Rudra during the Later Vedic and Puranic periods.\n\n📌 📌 Additional Information\n\nRig Vedic Deities Mentioned in the Options:\n\nIndra:\n\nRegarded as the most important deity in the Rig Veda, with approximately 250 hymns dedicated specifically to him.\n\nRevered as the god of thunder, rain, and warfare, and frequently referred to as Purandara (breaker of forts).\n\nVaruna:\n\nConsidered the upholder of the universal cosmic and moral order known as Rita.\n\nAssociated with water, celestial oceans, and sovereignty, and addressed as Ritasyagopa (protector of cosmic order).\n\nPrithvi:\n\nPersonified as the goddess of the Earth, symbolizing fertility, nourishment, and terrestrial life.\n\nFrequently invoked alongside the sky god Dyaus Pita as the dual primordial pair Dyawa-Prithvi."
+    },
+    {
+      "number": 37,
+      "section": "General Awareness",
+      "section_question_number": 12,
+      "id": "6aeb67af17b455212c936072",
+      "passage": "",
+      "question": "The highest amount of sugarcane is produced in:",
+      "options": {
+        "A": "Uttar Pradesh",
+        "B": "Andhra Pradesh",
+        "C": "Haryana",
+        "D": "Punjab"
+      },
+      "correct_option": "A",
+      "correct_answer": "Uttar Pradesh",
+      "solution": "The correct answer is Uttar Pradesh.\n\n📌 📌 Key Points\n\nUttar Pradesh is the largest producer of sugarcane in India, contributing over 40% to 45% of the country's total sugarcane output.\n\nThe state possesses highly fertile alluvial soil brought down by the Ganga-Yamuna river systems, which provides ideal pedological conditions for sugarcane cultivation.\n\nDue to its massive production volume and concentration of sugar mills, Uttar Pradesh is frequently referred to as the 'Sugar Bowl of India'.\n\nThe major sugarcane-producing districts in the state include Meerut, Muzaffarnagar, Saharanpur, Bijnor, and Moradabad.\n\nThe sub-tropical climate of the region, combined with an extensive canal and tube-well irrigation network, ensures the high water requirements of the crop are consistently met.\n\n📌 📌 Additional Information\n\nGeographical Requirements for Sugarcane:\n\nClimate: It is a tropical as well as a subtropical crop that thrives in a hot and humid climate.\n\nTemperature: Requires an optimal temperature range of 21°C to 27°C; frost is fatal to the crop.\n\nRainfall: Needs annual rainfall between 75 cm and 100 cm, requiring irrigation in areas with lower rainfall.\n\nSoil: Deep, well-drained rich loamy or alluvial soils are best suited for high cane yield.\n\nOther Sugarcane Producing States:\n\nMaharashtra: The second-largest producer of sugarcane in India, benefiting from maritime influence and modern cooperative sugar mills that lead to a higher sucrose content.\n\nAndhra Pradesh: Primarily cultivates sugarcane in the coastal deltaic districts fed by the Krishna and Godavari rivers.\n\nPunjab & Haryana: Cultivate sugarcane under extensive canal and tube-well irrigation, achieving very high per-hectare yields despite sub-tropical conditions."
+    },
+    {
+      "number": 38,
+      "section": "General Awareness",
+      "section_question_number": 13,
+      "id": "6aeb67b09b3b3cb33f72a837",
+      "passage": "",
+      "question": "What major administrative change was introduced by the Charter Act of 1853?",
+      "options": {
+        "A": "Created provincial assemblies with elected Indian members",
+        "B": "Introduced bicameral legislature in British India",
+        "C": "Separated legislative and executive functions of the Council",
+        "D": "Gave voting rights to landed Indians"
+      },
+      "correct_option": "C",
+      "correct_answer": "Separated legislative and executive functions of the Council",
+      "solution": "The correct answer is Separated legislative and executive functions of the Council.\n\n📌 📌 Key Points\n\nThe Charter Act of 1853 was the last of the series of Charter Acts passed by the British Parliament between 1793 and 1853.\n\nFor the first time, it separated the legislative and executive functions of the Governor-General’s Council.\n\nIt provided for the addition of six new members called legislative councillors to the council, effectively establishing a dedicated Indian (Central) Legislative Council.\n\nThis legislative wing functioned as a mini-Parliament, adopting the same procedures as the British Parliament, thereby treating legislation as a special function of government requiring specialized machinery and processes.\n\nIt also introduced, for the first time, local representation in the Indian Central Legislative Council, where four out of the six new legislative members were appointed by the local governments of Madras, Bombay, Bengal, and Agra.\n\n📌 📌 Additional Information\n\nOpen Competition for Civil Services:\n\nThe Act introduced an open competition system for the selection and recruitment of civil servants.\n\nThe covenanted civil service was thus thrown open to Indians as well, following the recommendations of the Macaulay Committee (the Committee on the Indian Civil Service) appointed in 1854.\n\nCompany’s Rule Extension:\n\nIt extended the company’s rule and allowed it to retain the possession of Indian territories on trust for the British Crown, but unlike previous charters, it did not specify any particular period, indicating that the Company’s rule could be terminated at any time.\n\nAnalysis of Other Options:\n\nBicameral legislature: A bicameral legislature at the Centre was introduced much later by the Government of India Act of 1919 (Montagu-Chelmsford Reforms).\n\nElected Indian members: The principle of indirect election for non-official members in councils was first recognized by the Indian Councils Act of 1892.\n\nVoting rights to landed Indians: Limited franchise based on property, tax, or education was introduced under the Government of India Act of 1919."
+    },
+    {
+      "number": 39,
+      "section": "General Awareness",
+      "section_question_number": 14,
+      "id": "6aeb67b166946e545b65b882",
+      "passage": "",
+      "question": "The state of Uttarakhand has recently taken steps towards implementing a Uniform Civil Code. What is a key feature of the proposed Uniform Civil Code(UCC) in Uttarakhand?",
+      "options": {
+        "A": "Mandatory religious conversions.",
+        "B": "Uniform laws for marriage, divorce, and inheritance, excluding tribal communities.",
+        "C": "Abolition of all existing personal laws immediately.",
+        "D": "Introduction of Sharia law for all citizens."
+      },
+      "correct_option": "B",
+      "correct_answer": "Uniform laws for marriage, divorce, and inheritance, excluding tribal communities.",
+      "solution": "The correct answer is Uniform laws for marriage, divorce, and inheritance, excluding tribal communities..\n\n📌 📌 Key Points\n\nThe Uttarakhand Uniform Civil Code (UCC) Bill, 2024 was passed by the Uttarakhand Legislative Assembly, making Uttarakhand the first state in independent India to adopt a uniform legal framework for civil matters.\n\nA key feature of the proposed UCC is the implementation of common civil rules governing marriage, divorce, succession, and inheritance irrespective of religion or faith.\n\nExemption for Tribal Communities: The bill explicitly provides that nothing contained in this code shall apply to members of any Scheduled Tribes within the meaning of Clause (25) of Article 366 read with Article 342 of the Constitution of India.\n\nThe law strictly prohibits polygamy, bigamy, child marriage, Halala, Iddat, and unilateral divorce mechanisms, mandating formal court procedures for dissolving marriages.\n\nIt also introduces compulsory registration for live-in relationships residing within the state of Uttarakhand.\n\n📌 📌 Additional Information\n\nConstitutional Basis:\n\nThe concept of a Uniform Civil Code is outlined under Article 44 of the Directive Principles of State Policy (DPSP) in Part IV of the Constitution of India, which directs the State to endeavor to secure for citizens a uniform civil code throughout the territory of India.\n\nDrafting Committee:\n\nThe Uttarakhand Government constituted a five-member committee headed by retired Supreme Court judge Justice Ranjana Prakash Desai to draft the UCC.\n\nHistorical Context:\n\nGoa is often cited as having a common civil code (the Portuguese Civil Code of 1867), which remained in force after its liberation in 1961, but Uttarakhand is the first state post-independence to legislate its own UCC."
+    },
+    {
+      "number": 40,
+      "section": "General Awareness",
+      "section_question_number": 15,
+      "id": "6aeb67b255301f09a8fa9142",
+      "passage": "",
+      "question": "In the epic \"Silappadikaram\", which capital city was ultimately destroyed by fire due to Kannagi's curse?",
+      "options": {
+        "A": "Madurai city",
+        "B": "Uraiyur city",
+        "C": "Puhar city",
+        "D": "Vanji city"
+      },
+      "correct_option": "A",
+      "correct_answer": "Madurai city",
+      "solution": "The correct answer is Madurai city.\n\n📌 📌 Key Points\n\nIn the ancient Tamil epic Silappadikaram, composed by the Jain monk-poet Ilango Adigal, the city of Madurai was burned and destroyed due to the wrath and curse of Kannagi.\n\nThe central plot revolves around Kovalan, who travels to Madurai with his chaste wife Kannagi to rebuild their fortune by selling one of her precious ruby-filled anklets (Silambu).\n\nKovalan is falsely accused of stealing the queen's anklet by the royal goldsmith, and the Pandya king, Neduncheliyan I, orders Kovalan's execution without conducting a proper trial.\n\nWhen Kannagi proves Kovalan's innocence before the royal court by breaking her remaining anklet to reveal rubies (the queen's anklet contained pearls), King Neduncheliyan dies of shock and remorse, closely followed by his queen, Kopperundevi.\n\nIn immense grief and rage, Kannagi twists off her left breast, flings it at the city, and curses Madurai, commanding Agni (the God of Fire) to consume the city while sparing only righteous people, cows, women, and children.\n\n📌 📌 Additional Information\n\nPuhar city (Kaveripattinam):\n\nIt was the celebrated ancient port capital of the early Chola dynasty situated at the mouth of the Kaveri river.\n\nIt serves as the original hometown of Kovalan and Kannagi where their early married life and Kovalan's affair with the courtesan Madhavi unfold.\n\nUraiyur city:\n\nIt served as an inland capital of the early Chola rulers, renowned during the Sangam period for its vibrant handloom weaving and trade in fine cotton textiles.\n\nVanji city (Karur):\n\nIt was the traditional capital of the early Chera dynasty.\n\nIn the final section of the epic (Vanchikandam), the Chera king Senguttuvan establishes the cult of Kannagi, erecting a stone temple dedicated to her as Pattini Devi (the goddess of chastity)."
+    },
+    {
+      "number": 41,
+      "section": "General Awareness",
+      "section_question_number": 16,
+      "id": "6aeb67b2f1ea69158d8c2583",
+      "passage": "",
+      "question": "The Vice-President is the second-highest constitutional authority of India under which Part of the Indian Constitution?",
+      "options": {
+        "A": "Part IV",
+        "B": "Part V",
+        "C": "Part VI",
+        "D": "Part III"
+      },
+      "correct_option": "B",
+      "correct_answer": "Part V",
+      "solution": "The correct answer is Part V.\n\n📌 📌 Key Points\n\nThe Vice-President of India is the second-highest constitutional office in the country, ranked just below the President of India.\n\nProvisions related to the office, election, removal, and role of the Vice-President are detailed in Part V of the Constitution of India, titled The Union, under Chapter I (The Executive).\n\nArticle 63 of the Indian Constitution explicitly provides that 'There shall be a Vice-President of India.'\n\nUnder Article 64, the Vice-President is the ex-officio Chairman of the Council of States (Rajya Sabha) and holds no other office of profit during this tenure.\n\nThe election of the Vice-President is governed by Article 66, wherein the electoral college consists of members of both Houses of Parliament (both elected and nominated) using the system of proportional representation by means of a single transferable vote.\n\n📌 📌 Additional Information\n\nPart III:\n\nEncompasses Articles 12 to 35 and deals with the Fundamental Rights of citizens.\n\nGuarantees essential civil liberties such as the Right to Equality, Right to Freedom, and Right to Constitutional Remedies.\n\nPart IV:\n\nSpans Articles 36 to 51 and contains the Directive Principles of State Policy (DPSP).\n\nThese guidelines are non-justiciable in nature and aim to establish a welfare state by guiding governance and law-making.\n\nPart VI:\n\nComprises Articles 152 to 237 and relates to The States.\n\nCovers the structure and functions of the State Executive (Governor, Chief Minister), State Legislature, and High Courts."
+    },
+    {
+      "number": 42,
+      "section": "General Awareness",
+      "section_question_number": 17,
+      "id": "6aeb67b3d97298dea6fdbb0b",
+      "passage": "",
+      "question": "Which of the following is the SI unit of resistivity?",
+      "options": {
+        "A": "Ohm-meter",
+        "B": "Ohm",
+        "C": "Coulomb",
+        "D": "Ampere-meter"
+      },
+      "correct_option": "A",
+      "correct_answer": "Ohm-meter",
+      "solution": "The correct answer is Ohm-m.\n\n📌 📌 Key Points\n\nElectrical resistivity (ρ) is a fundamental property of a material that quantifies how strongly it resists the flow of electric current.\n\nThe resistance of a conductor is given by the relation: R = ρ × (l / A), where R is resistance, l is the length, and A is the cross-sectional area.\n\nRearranging the formula gives: ρ = (R × A) / l.\n\nSubstituting the respective SI units: ρ = (Ω × m2) / m = Ω⋅m (Ohm-meter).\n\nHence, the SI unit of electrical resistivity is Ohm-m (Ω⋅m).\n\nA lower resistivity indicates a material that readily allows electric current, while high resistivity indicates an insulator.\n\n📌 📌 Additional Information\n\nOhm (Ω): It is the SI unit of electrical resistance.\n\nCoulomb (C): It is the SI unit of electric charge.\n\nConductivity (σ): The reciprocal of resistivity is called conductivity, and its SI unit is Siemens per meter (S/m) or Ohm−1⋅m−1."
+    },
+    {
+      "number": 43,
+      "section": "General Awareness",
+      "section_question_number": 18,
+      "id": "6aeb67b4f8d966de1671abf5",
+      "passage": "",
+      "question": "In India, a law made by Parliament under Article 249 on a subject in the State List remains in force:",
+      "options": {
+        "A": "Permanently unless repealed by Parliament",
+        "B": "Only during the validity of the Rajya Sabha resolution",
+        "C": "For six months after the resolution ceases to be in force",
+        "D": "Till the concerned state legislature repeals it"
+      },
+      "correct_option": "C",
+      "correct_answer": "For six months after the resolution ceases to be in force",
+      "solution": "The correct answer is For six months after the resolution ceases to be in force.\n\n📌 📌 Key Points\n\nAccording to Article 249 of the Constitution of India, if the Rajya Sabha declares by a resolution supported by not less than two-thirds of the members present and voting that it is necessary or expedient in the national interest that Parliament should make laws with respect to any matter enumerated in the State List, it becomes lawful for Parliament to make laws on that matter.\n\nSuch a resolution passed by the Rajya Sabha remains in force for a period not exceeding one year at a time, though it can be renewed any number of times for one year at each instance.\n\nAs per Article 249(2) and Article 249(3), a law made by Parliament under this provision ceases to have effect on the expiration of a period of six months after the resolution has ceased to be in force.\n\nThe law does not remain in force permanently and does not immediately lapse upon the expiration of the resolution; rather, a grace period of six months is provided to ensure administrative continuity.\n\n📌 📌 Additional Information\n\nExtraordinary Powers of Parliament over State List:\n\nArticle 250: Confers power on Parliament to legislate with respect to any matter in the State List if a Proclamation of Emergency is in operation. Such a law ceases to have effect six months after the emergency ceases to operate.\n\nArticle 252: Enables Parliament to legislate for two or more states by consent of the legislatures of those states. Any other state can adopt such legislation by passing a resolution.\n\nArticle 253: Empowers Parliament to make laws for the whole or any part of India for implementing any treaty, international agreement, or convention with any other country.\n\nArticle 356: When President Rule is imposed in a state, Parliament is empowered to exercise the powers of the legislature of that state.\n\nState Legislative Competence:\n\nA law made under Article 249 does not restrict the state legislature from making a law on the same subject; however, in case of any inconsistency or repugnancy between the two, the parliamentary law prevails as per Article 251."
+    },
+    {
+      "number": 44,
+      "section": "General Awareness",
+      "section_question_number": 19,
+      "id": "6aeb67b5407624e33d9f6157",
+      "passage": "",
+      "question": "The growth of Business Process Outsourcing (BPO) in India is mainly associated with which 1991 economic reform?",
+      "options": {
+        "A": "Globalisation reform",
+        "B": "Privatisation reform",
+        "C": "Liberalisation reform",
+        "D": "Disinvestment reform"
+      },
+      "correct_option": "A",
+      "correct_answer": "Globalisation reform",
+      "solution": "The correct answer is Globalisation reform.\n\n📌 📌 Key Points\n\nThe expansion of Business Process Outsourcing (BPO) in India was a direct outcome of Globalisation introduced as part of the New Economic Policy (NEP) of 1991.\n\nGlobalisation refers to the integration of the domestic economy with the world economy, allowing the free movement of goods, services, capital, and technology across national borders.\n\nIndia emerged as a prime hub for BPO services due to its availability of skilled, English-speaking human resources at significantly lower wage costs compared to developed nations.\n\nRapid developments in telecommunications and information technology (IT) facilitated cross-border outsourcing of voice and non-voice business processes like customer support, data entry, accounting, and technical assistance.\n\n📌 📌 Additional Information\n\nLiberalisation reform:\n\nInvolved the dismantling of the License Raj, removal of industrial licensing for most sectors, and deregulation of financial and trade markets to promote domestic enterprise growth.\n\nPrivatisation reform:\n\nEntailed transferring ownership, management, and control of Public Sector Undertakings (PSUs) to private enterprises to enhance operational efficiency and reduce government fiscal burden.\n\nDisinvestment reform:\n\nA specific fiscal mechanism under privatisation where the government sells minority or majority equity stakes in public sector enterprises to raise revenue and introduce market discipline."
+    },
+    {
+      "number": 45,
+      "section": "General Awareness",
+      "section_question_number": 20,
+      "id": "6aeb67b7239507f6f4a3a606",
+      "passage": "",
+      "question": "In the Human Development Index (HDI), the dimension of a decent standard of living is primarily measured by which of the following?",
+      "options": {
+        "A": "Access to Transportation (AT) per capita",
+        "B": "Population Density (PD) per square kilometer",
+        "C": "Availability of Housing (AH) per household",
+        "D": "Gross National Income (GNI) per capita"
+      },
+      "correct_option": "D",
+      "correct_answer": "Gross National Income (GNI) per capita",
+      "solution": "The correct answer is Gross National Income (GNI) per capita.\n\n📌 📌 Key Points\n\nThe Human Development Index (HDI) is a composite statistical measure developed by the United Nations Development Programme (UNDP) to evaluate long-term progress in three basic dimensions of human development.\n\nThe dimension of a decent standard of living is measured by Gross National Income (GNI) per capita adjusted for Purchasing Power Parity (PPP in US$).\n\nA logarithmic transformation is applied to GNI per capita because the correlation between higher income and human capabilities diminishes as income expands.\n\nThe other two fundamental dimensions assessed in the HDI are:\n\nLong and healthy life: Assessed by life expectancy at birth.\n\nKnowledge/Education: Measured through a combination of mean years of schooling for adults aged 25 and older, and expected years of schooling for children of school-entering age.\n\nThe overall HDI is calculated as the geometric mean of normalized indices across all three basic dimensions.\n\n📌 📌 Additional Information\n\nOrigin of HDI:\n\nDevised in 1990 by Pakistani economist Mahbub ul Haq in collaboration with Indian Nobel laureate Amartya Sen.\n\nIntroduced in the inaugural Human Development Report (HDR) published by the UNDP.\n\nGross National Income (GNI) vs. Gross Domestic Product (GDP):\n\nBefore 2010, the standard of living was measured using GDP per capita. In 2010, the UNDP updated the methodology to GNI per capita to reflect income accrued to residents regardless of where production takes place.\n\nPopulation Density (PD):\n\nRefers to the number of individuals living per unit of geographic area, typically per square kilometer or square mile. It is a demographic indicator of land utilization, not human well-being."
+    },
+    {
+      "number": 46,
+      "section": "General Awareness",
+      "section_question_number": 21,
+      "id": "6aeb67b7186c1ee1bc7268a6",
+      "passage": "",
+      "question": "Which of the following sectors was intended to increase its international competitiveness through the trade and investment policy reforms introduced under the Economic Reforms of 1991?",
+      "options": {
+        "A": "Agricultural production and rural employment",
+        "B": "Industrial production and foreign technology",
+        "C": "Public sector production and domestic investment",
+        "D": "Agricultural exports and public investment"
+      },
+      "correct_option": "B",
+      "correct_answer": "Industrial production and foreign technology",
+      "solution": "The correct answer is Industrial production and foreign technology.\n\n📌 📌 Key Points\n\nThe Economic Reforms of 1991 initiated extensive trade and investment policy reforms aimed at dismantling excessive government controls and integrating the domestic economy with global markets.\n\nA primary objective of these policy shifts was to promote the international competitiveness of industrial production by encouraging efficiency, modern production techniques, and scale economies.\n\nReforms in foreign investment policies aimed at facilitating the inflow of foreign technology and foreign direct investment (FDI) to modernize local industries and improve productivity.\n\nKey measures included the dismantling of quantitative restrictions on imports and exports, reduction of high tariff barriers, and the removal of import licensing requirements for capital goods and intermediate inputs.\n\n📌 📌 Additional Information\n\nLiberalisation, Privatisation, and Globalisation (LPG):\n\nLiberalisation: Abolished the industrial licensing system (the License Raj) for almost all industries, except a few hazardous and strategic sectors.\n\nPrivatisation: Reduced the role of the public sector by encouraging disinvestment in Public Sector Enterprises (PSEs) and ending state monopolies.\n\nGlobalisation: Realigned the exchange rate via rupee devaluation in July 1991 and implemented automatic approval for foreign direct investment up to 51% in priority sectors.\n\nExport-Import (EXIM) Policy:\n\nShifted emphasis from an inward-looking import substitution regime to outward-looking export promotion.\n\nAbolished export duties to enhance the price competitiveness of Indian manufactured goods in global markets."
+    },
+    {
+      "number": 47,
+      "section": "General Awareness",
+      "section_question_number": 22,
+      "id": "6aeb67b8186c1ee1bc7268a9",
+      "passage": "",
+      "question": "The capacitance of a capacitor is doubled, while the potential difference across it is reduced to half its initial value. By what factor does the energy stored in the capacitor change?",
+      "options": {
+        "A": "1",
+        "B": "\\( \\frac{1}{3} \\)",
+        "C": "\\( \\frac{1}{4} \\)",
+        "D": "\\( \\frac{1}{2} \\)"
+      },
+      "correct_option": "D",
+      "correct_answer": "\\( \\frac{1}{2} \\)",
+      "solution": "Concept:\n\nCapacitance (C): The ability of a system to store an electric charge per unit potential difference.\n\nSI Unit: Farad (F)\n\nDimensional Formula: [M−1L−2T4A2]\n\nPotential Difference (V): The work done per unit charge in moving a charge between two points.\n\nSI Unit: Volt (V)\n\nDimensional Formula: [M1L2T−3A−1]\n\nEnergy Stored in a Capacitor (U): The electrostatic potential energy stored in the electric field between the plates of a capacitor.\n\nFormula: \\(U = \\frac{1}{2} C V^2\\)\n\nSI Unit: Joule (J)\n\nDimensional Formula: [M1L2T−2]\n\nCalculation:\n\nGiven data:\n\nInitial capacitance = \\(C\\)\n\nInitial potential difference = \\(V\\)\n\nNew capacitance, \\(C' = 2C\\)\n\nNew potential difference, \\(V' = \\frac{V}{2}\\)\n\nThe initial energy stored in the capacitor is:\n\n\\(U = \\frac{1}{2} C V^2\\)\n\nThe new energy stored in the capacitor is:\n\n\\(U' = \\frac{1}{2} C' (V')^2\\)\n\n⇒ \\(U' = \\frac{1}{2} (2C) \\left(\\frac{V}{2}\\right)^2\\)\n\n⇒ \\(U' = \\frac{1}{2} (2C) \\left(\\frac{V^2}{4}\\right)\\)\n\n⇒ \\(U' = \\frac{1}{2} \\left(\\frac{1}{2} C V^2\\right)\\)\n\n⇒ \\(U' = \\frac{1}{2} U\\)\n\n∴ The energy stored in the capacitor changes by a factor of 1/2."
+    },
+    {
+      "number": 48,
+      "section": "General Awareness",
+      "section_question_number": 23,
+      "id": "6aeb67b95f78ff81fd97acaa",
+      "passage": "",
+      "question": "The economic liberalisation reforms in India were introduced during which Five-Year Plan?",
+      "options": {
+        "A": "Seventh Five-Year Plan",
+        "B": "Eighth Five-Year Plan",
+        "C": "Ninth Five-Year Plan",
+        "D": "Tenth Five-Year Plan"
+      },
+      "correct_option": "B",
+      "correct_answer": "Eighth Five-Year Plan",
+      "solution": "The correct answer is Eighth Five-Year Plan.\n\n📌 📌 Key Points\n\nThe Eighth Five-Year Plan was implemented from 1992 to 1997 under the leadership of Prime Minister P. V. Narasimha Rao and Finance Minister Dr. Manmohan Singh.\n\nDue to a severe balance of payments crisis in 1991, the launch of the Eighth Plan was delayed, leading to two Annual Plans (1990–1991 and 1991–1992).\n\nThe landmark New Economic Policy (NEP) of 1991, centered on Liberalisation, Privatisation, and Globalisation (LPG) reforms, was integrated and operationalised during this plan period.\n\nThe plan achieved an impressive annual economic growth rate of 6.8% against the targeted growth rate of 5.6%.\n\nIndia formally became a founding member of the World Trade Organization (WTO) on 1 January 1995 during this plan.\n\n📌 📌 Additional Information\n\nSeventh Five-Year Plan (1985–1990):\n\nLed by the Rajiv Gandhi government, it focused on improving foodgrain production, increasing employment opportunities, and raising productivity under the slogan 'Food, Work, and Productivity'.\n\nIt marked the introduction of the Jawahar Rozgar Yojana (JRY) in 1989 for rural employment generation.\n\nNinth Five-Year Plan (1997–2002):\n\nImplemented under Prime Minister Atal Bihari Vajpayee, the central theme was 'Growth with Social Justice and Equality'.\n\nIt prioritized agriculture, rural development, and empowering women through self-help groups (SHGs).\n\nTenth Five-Year Plan (2002–2007):\n\nAimed at achieving an ambitious 8% GDP growth rate and reducing poverty by 5 percentage points by 2007.\n\nIntroduced monitorable regional targets for the states to reduce inter-state disparities in development."
+    },
+    {
+      "number": 49,
+      "section": "General Awareness",
+      "section_question_number": 24,
+      "id": "6aeb67ba734ab29fc0f45407",
+      "passage": "",
+      "question": "During whose viceroyalty was the portfolio system introduced in British India?",
+      "options": {
+        "A": "Lord Canning",
+        "B": "Lord Mayo",
+        "C": "Lord Ripon",
+        "D": "Lord Curzon"
+      },
+      "correct_option": "A",
+      "correct_answer": "Lord Canning",
+      "solution": "The correct answer is Lord Canning.\n\n📌 📌 Key Points\n\nThe portfolio system in British India was formally introduced by Lord Canning in the year 1859 and received statutory recognition under the Indian Councils Act of 1861.\n\nUnder this system, each member of the Governor-General's Executive Council was placed in charge of one or more departments of the government.\n\nThe council member in charge was authorized to issue final orders on behalf of the council regarding matters pertaining to their respective departments, laying the foundation for modern cabinet government in India.\n\nLord Canning served as the Governor-General of India from 1856 to 1858 and became the first Viceroy of India following the enactment of the Government of India Act 1858, serving until 1862.\n\n📌 📌 Additional Information\n\nLord Mayo (1869–1872):\n\nInitiated the process of financial decentralization in India in 1870.\n\nConducted the first population census in India in 1872.\n\nEstablished the Mayo College in Ajmer for the education of Indian princes.\n\nLord Ripon (1880–1884):\n\nKnown as the Father of Local Self-Government in India for his resolution of 1882.\n\nRepealed the controversial Vernacular Press Act in 1882.\n\nPassed the first Factory Act of 1881 to improve labor conditions.\n\nLord Curzon (1899–1905):\n\nCarried out the Partition of Bengal in 1905, which triggered the Swadeshi Movement.\n\nPassed the Indian Universities Act of 1904 and the Ancient Monuments Preservation Act of 1904."
+    },
+    {
+      "number": 50,
+      "section": "General Awareness",
+      "section_question_number": 25,
+      "id": "6aeb67bbd97298dea6fdbb5b",
+      "passage": "",
+      "question": "A student repeatedly lifts a 5-kilogram bag and experiences muscle fatigue during the activity. Which substance is traditionally described as accumulating in the muscles when the oxygen supply is insufficient?",
+      "options": {
+        "A": "Glucose",
+        "B": "Lactic acid",
+        "C": "Chlorophyll",
+        "D": "Hemoglobin"
+      },
+      "correct_option": "B",
+      "correct_answer": "Lactic acid",
+      "solution": "The correct answer is - Lactic acid\n\n📌 📌 Key Points\n\nLactic Acid Accumulation\n\nDuring strenuous physical activities, such as repeatedly lifting heavy weights, the demand for oxygen in the muscle tissues exceeds the available oxygen supply.\n\nUnder these anaerobic conditions, muscle cells switch from aerobic cellular respiration to anaerobic respiration (lactic acid fermentation).\n\nIn this pathway, pyruvate produced from glycolysis is converted into lactic acid (lactate) by the enzyme lactate dehydrogenase.\n\nThe accumulation of lactic acid leads to a decrease in cellular pH (acidosis), traditionally associated with muscle fatigue, soreness, and cramps.\n\n📌 📌 Additional Information\n\nGlucose\n\nGlucose is the primary monosaccharide used as a substrate for producing energy (ATP) through glycolysis. It is depleted rather than accumulated during heavy exercise.\n\nHemoglobin\n\nHemoglobin is an iron-containing protein present in red blood cells responsible for transporting oxygen from the respiratory organs to peripheral tissues.\n\nChlorophyll\n\nChlorophyll is a green photosynthetic pigment found exclusively in plants, algae, and cyanobacteria, and plays no role in animal physiology."
+    },
+    {
+      "number": 51,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 1,
+      "id": "6aeb67bd239507f6f4a3a690",
+      "passage": "",
+      "question": "A right prism has a hexagonal base with an area of 90 cm². The height of the prism is 20 cm. Find the volume.",
+      "options": {
+        "A": "1800 cm3",
+        "B": "2000 cm3",
+        "C": "2200 cm3",
+        "D": "2500 cm3"
+      },
+      "correct_option": "A",
+      "correct_answer": "1800 cm3",
+      "solution": "📌 📌 Shortcut Trick\n\nVolume of any prism = Base Area × Height\n\nVolume = 90 × 20\n\nVolume = 1800 cm3\n\n∴ The correct answer is 1800 cm3.\n\nAlternate Method\n\nGiven:\n\nBase Area of hexagonal prism = 90 cm2\n\nHeight of prism (h) = 20 cm\n\nFormula Used:\n\nVolume of prism = Base Area × Height\n\n[Image: https://cdn.testbook.com/tb_solImg_873845f4.png/1793866385.png]\n\nCalculations:\n\n⇒ Volume = Base Area × Height\n\n⇒ Volume = 90 × 20\n\n⇒ Volume = 1800 cm3\n\n∴ The correct answer is 1800 cm3.\n\n📌 📌 Additional Information\n\nVolume of a Right Prism\n\nThe volume of any right prism is given by the product of its base area and height: Volume = Base Area × Height.\n\nLateral Surface Area (LSA) of a Prism\n\nThe lateral surface area is given by: LSA = Perimeter of base × Height.\n\nTotal Surface Area (TSA) of a Prism\n\nThe total surface area includes the lateral faces and the two bases: TSA = LSA + 2 × (Base Area)."
+    },
+    {
+      "number": 52,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 2,
+      "id": "6aeb67be11e0564409bacadd",
+      "passage": "",
+      "question": "What is the ratio of the sum of interior angles of a regular 7-sided polygon (heptagon) to that of a regular 9-sided polygon (nonagon)?",
+      "options": {
+        "A": "5 : 7",
+        "B": "6 : 7",
+        "C": "5:8",
+        "D": "8:5"
+      },
+      "correct_option": "A",
+      "correct_answer": "5 : 7",
+      "solution": "📌 📌 Shortcut Trick\n\nThe sum of the interior angles of a polygon with n sides is proportional to (n − 2).\n\nRatio of interior angles sum = (7 − 2) : (9 − 2) = 5 : 7\n\n∴ The correct answer is 5 : 7.\n\nAlternate Method\n\nGiven:\n\nNumber of sides of regular heptagon, n1 = 7\n\nNumber of sides of regular nonagon, n2 = 9\n\nFormula Used:\n\nSum of interior angles of an n-sided polygon = (n − 2) × 180°\n\n[Image: https://cdn.testbook.com/tb_solImg_34b988e8.png/1793866385.png]\n\nCalculations:\n\n⇒ Sum of interior angles of heptagon = (7 − 2) × 180°\n\n⇒ Sum of interior angles of heptagon = 5 × 180° = 900°\n\n⇒ Sum of interior angles of nonagon = (9 − 2) × 180°\n\n⇒ Sum of interior angles of nonagon = 7 × 180° = 1260°\n\n⇒ Required Ratio = 900° / 1260°\n\n⇒ Required Ratio = 5 / 7 = 5 : 7\n\n∴ The correct answer is 5 : 7.\n\n📌 📌 Additional Information\n\n• Each Interior Angle: For any regular polygon with n sides, each interior angle is equal to ((n − 2) × 180°) / n.\n\n• Sum of Exterior Angles: The sum of all exterior angles of any convex polygon is always equal to 360° regardless of the number of sides.\n\n• Each Exterior Angle: For a regular polygon of n sides, each exterior angle is equal to 360° / n."
+    },
+    {
+      "number": 53,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 3,
+      "id": "6aeb67bf06f49f4775262a32",
+      "passage": "",
+      "question": "A man observes the top of a tower at an angle of elevation of 60°. After moving 10 meters away from the tower in a straight line, the angle of elevation to the top of the tower reduces to 30°. What is the height of the tower?",
+      "options": {
+        "A": "\\( 2\\sqrt{3} \\)",
+        "B": "\\( 5\\sqrt{3} \\)",
+        "C": "\\( 7\\sqrt{3} \\)",
+        "D": "\\( 11\\sqrt{3} \\)"
+      },
+      "correct_option": "B",
+      "correct_answer": "\\( 5\\sqrt{3} \\)",
+      "solution": "📌 📌 Shortcut Trick\n\nDirect formula for distance moved d = h × (cot θ1 − cot θ2)\nHere, θ1 = 30°, θ2 = 60°, and d = 10 m.\n10 = h × (cot 30° − cot 60°) = h × (√3 − 1/√3) = h × (2/√3)\nh = (10 × √3) / 2 = 5√3 m\n∴ The correct answer is 5√3 m.\nAlternate Method\nGiven:\nInitial angle of elevation = 60°\nFinal angle of elevation = 30°\nDistance moved away from tower (CD) = 10 m\nFormula Used:\ntan θ = Perpendicular / Base = Height / Distance\n[Image: https://cdn.testbook.com/tb_solImg_91d4e860.png/1793866398.png]\nCalculations:\nLet AB = h be the height of the tower and BC = x be the initial distance.\nIn ΔABC:\n⇒ tan 60° = AB / BC\n⇒ √3 = h / x\n⇒ x = h / √3 ...(1)\nIn ΔABD:\n⇒ tan 30° = AB / BD\n⇒ 1 / √3 = h / (x + 10)\n⇒ x + 10 = h√3 ...(2)\nSubstitute value of x from (1) into (2):\n⇒ (h / √3) + 10 = h√3\n⇒ 10 = h√3 − (h / √3)\n⇒ 10 = h × (√3 − 1/√3)\n⇒ 10 = h × (2 / √3)\n⇒ h = (10 × √3) / 2\n⇒ h = 5√3 m\n∴ The correct answer is 5√3 m.\n📌 📌 Additional Information\n\nStandard 30°-60° Distance Ratio\nWhen moving away such that the angle reduces from 60° to 30°, the distance moved equals twice the initial distance from the base (d = 2x), so x = d / 2 and h = x√3 = (d√3) / 2.\nStandard Trigonometric Values for Heights & Distances\ntan 30° = 1/√3, tan 45° = 1, tan 60° = √3. Useful relation: cot θ = 1 / tan θ."
+    },
+    {
+      "number": 54,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 4,
+      "id": "6aeb67bf48ad21f57edb3bdd",
+      "passage": "",
+      "question": "The value of \\( \\sqrt{0.16} + \\sqrt{0.81} + \\sqrt{1.69} + \\sqrt{0.0025} \\) is:",
+      "options": {
+        "A": "1.45",
+        "B": "3.25",
+        "C": "2.65",
+        "D": "4.05"
+      },
+      "correct_option": "C",
+      "correct_answer": "2.65",
+      "solution": "📌 📌 Shortcut Trick\n\nConvert decimal squares directly: √0.16 = 0.4, √0.81 = 0.9, √1.69 = 1.3, √0.0025 = 0.05\n\nSum = 0.4 + 0.9 + 1.3 + 0.05\n\nSum = 2.65\n\n∴ The correct answer is 2.65.\n\nAlternate Method\n\nGiven:\n\nExpression: √0.16 + √0.81 + √1.69 + √0.0025\n\nFormula Used:\n\n√(a / b) = √a / √b\n\nCalculations:\n\n⇒ √0.16 = √(16 / 100) = 4 / 10 = 0.4\n\n⇒ √0.81 = √(81 / 100) = 9 / 10 = 0.9\n\n⇒ √1.69 = √(169 / 100) = 13 / 10 = 1.3\n\n⇒ √0.0025 = √(25 / 10000) = 5 / 100 = 0.05\n\n⇒ Total Value = 0.4 + 0.9 + 1.3 + 0.05\n\n⇒ Total Value = 2.65\n\n∴ The correct answer is 2.65.\n\n📌 📌 Additional Information\n\nSquare Root of Decimals\n\nWhen taking the square root of a decimal, the number of decimal places in the result is exactly half the number of decimal places in the original number.\n\nCommon Squares\n\nRecognizing basic squares like 42 = 16, 92 = 81, 132 = 169, and 52 = 25 speeds up decimal root evaluations."
+    },
+    {
+      "number": 55,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 5,
+      "id": "6aeb67c01ee78bbe869f4b1c",
+      "passage": "",
+      "question": "In △PQR, the medians intersect at centroid G. If the segment PG (from vertex to centroid) is 15 cm, what is the length of segment GD(from centroid to the midpoint of QR)?",
+      "options": {
+        "A": "5 cm",
+        "B": "7.5 cm",
+        "C": "10 cm",
+        "D": "12.1 cm"
+      },
+      "correct_option": "B",
+      "correct_answer": "7.5 cm",
+      "solution": "📌 📌 Shortcut Trick\n\nThe centroid divides each median in the ratio 2 : 1 from the vertex to the midpoint of the opposite side.\n\nRatio of PG : GD = 2 : 1\n\nGD = PG ÷ 2 = 15 ÷ 2 = 7.5 cm\n\n∴ The correct answer is 7.5 cm.\n\nAlternate Method\n\nGiven:\n\nIn ΔPQR, medians intersect at centroid G.\n\nD is the midpoint of QR, making PD a median.\n\nLength of segment PG = 15 cm\n\nFormula Used:\n\nThe centroid of a triangle divides each median in the ratio 2 : 1 internally, such that (Vertex to Centroid) : (Centroid to Midpoint) = 2 : 1.\n\n[Image: https://cdn.testbook.com/tb_solImg_195c6f4d.png/1793866394.png]\n\nCalculations:\n\n⇒ PG / GD = 2 / 1\n\n⇒ 15 / GD = 2 / 1\n\n⇒ 2 × GD = 15\n\n⇒ GD = 15 / 2\n\n⇒ GD = 7.5 cm\n\n∴ The correct answer is 7.5 cm.\n\n📌 📌 Additional Information\n\nCentroid Property: The point of concurrency of the three medians of a triangle is known as the centroid. It always lies inside the triangle.\n\nRatio Property: The centroid divides each median into two segments such that the segment connecting the centroid to the vertex is twice as long as the segment connecting the centroid to the midpoint of the opposite side."
+    },
+    {
+      "number": 56,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 6,
+      "id": "6aeb67c1de27ef05ce30e3ef",
+      "passage": "",
+      "question": "Which of the following numbers is divisible by 3?",
+      "options": {
+        "A": "45671",
+        "B": "58214",
+        "C": "67215",
+        "D": "89102"
+      },
+      "correct_option": "C",
+      "correct_answer": "67215",
+      "solution": "📌 📌 Shortcut Trick\n\nDivisibility rule for 3: A number is divisible by 3 if the sum of its digits is divisible by 3.\n\nCheck digit sums:\n\nFor 67215: 6 + 7 + 2 + 1 + 5 = 21, which is divisible by 3 (21 ÷ 3 = 7).\n\n∴ The correct answer is 67215.\n\nAlternate Method\n\nGiven:\n\nThe given numbers are 45671, 58214, 67215, and 89102.\n\nFormula Used:\n\nA number is divisible by 3 if the sum of its digits is a multiple of 3.\n\nCalculations:\n\nCheck the sum of digits for each option:\n\n⇒ For 45671: 4 + 5 + 6 + 7 + 1 = 23 (not divisible by 3)\n\n⇒ For 58214: 5 + 8 + 2 + 1 + 4 = 20 (not divisible by 3)\n\n⇒ For 67215: 6 + 7 + 2 + 1 + 5 = 21 (divisible by 3 since 21 = 3 × 7)\n\n⇒ For 89102: 8 + 9 + 1 + 0 + 2 = 20 (not divisible by 3)\n\n⇒ Hence, 67215 is completely divisible by 3.\n\n∴ The correct answer is 67215.\n\n📌 📌 Additional Information\n\nDivisibility Rule of 9\n\nA number is divisible by 9 if the sum of all its digits is divisible by 9.\n\nDivisibility Rule of 6\n\nA number is divisible by 6 if it is divisible by both 2 (even last digit) and 3 (digit sum divisible by 3).\n\nDivisibility Rule of 4\n\nA number is divisible by 4 if the number formed by its last two digits is divisible by 4."
+    },
+    {
+      "number": 57,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 7,
+      "id": "6aeb67c2c17b66c5254fbcfa",
+      "passage": "",
+      "question": "A and B began a joint venture by investing a ₹20,000 and ₹25,000, respectively. B withdrew after four months, and C came in with an investment of ₹15,000. Four months later, A withdrew, and B re-entered with his former investment. Find the sharing ratio of their profits at the end of one year.",
+      "options": {
+        "A": "4 : 8 : 3",
+        "B": "4 : 5 : 3",
+        "C": "16 : 10 : 3",
+        "D": "10 : 12 : 7"
+      },
+      "correct_option": "B",
+      "correct_answer": "4 : 5 : 3",
+      "solution": "📌 📌 Shortcut Trick\n\nDivide base investments by 5,000 → A = 4, B = 5, C = 3.\n\nTotal time = 12 months.\n\nA's share = 4 × 8 = 32\n\nB's share = (5 × 4) + (5 × 4) = 40\n\nC's share = 3 × 8 = 24\n\nRatio of profit = 32 : 40 : 24 = 4 : 5 : 3\n\n∴ The correct answer is 4 : 5 : 3.\n\nAlternate Method\n\nGiven:\n\nInitial investment of A = ₹20,000\n\nInitial investment of B = ₹25,000\n\nB leaves after 4 months; C joins with ₹15,000.\n\nAfter another 4 months (total 8 months), A leaves and B re-joins with ₹25,000.\n\nTotal duration = 12 months (1 year).\n\nFormula Used:\n\nProfit Ratio = (Investment1 × Time1) : (Investment2 × Time2) : (Investment3 × Time3)\n\n[Image: https://cdn.testbook.com/tb_solImg_a94d0f36.png/1793866426.png]\n\nCalculations:\n\n⇒ Total months active for A = 8 months\n\n⇒ Equivalent investment of A = 20,000 × 8 = ₹1,60,000\n\n⇒ Total months active for B = 4 months (initial) + 4 months (last) = 8 months\n\n⇒ Equivalent investment of B = 25,000 × 8 = ₹2,00,000\n\n⇒ Total months active for C = 12 − 4 = 8 months\n\n⇒ Equivalent investment of C = 15,000 × 8 = ₹1,20,000\n\n⇒ Ratio of profits = 1,60,000 : 2,00,000 : 1,20,000\n\n⇒ Ratio = 16 : 20 : 12\n\n⇒ Dividing each term by 4 = 4 : 5 : 3\n\n∴ The correct answer is 4 : 5 : 3.\n\n📌 📌 Additional Information\n\nCompound Partnership\n\nWhen investments of partners are made for different time periods, the profit is divided in proportion to the product of their investments and respective durations.\n\nMultiple Investment Periods\n\nIf a partner changes their capital during the business period, the effective investment is calculated as Σ(Capital × Duration) for each phase.\n\nEqual Time Factor Simplification\n\nIf all partners end up investing for the same total effective time duration, the profit ratio directly simplifies to the ratio of their original capital."
+    },
+    {
+      "number": 58,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 8,
+      "id": "6aeb67c39b3b3cb33f72a97c",
+      "passage": "",
+      "question": "A sum of money becomes ₹1,452 in 2 years and ₹1,320 in 1 year. Find the rate of compound interest.",
+      "options": {
+        "A": "12%",
+        "B": "10%",
+        "C": "5%",
+        "D": "8%"
+      },
+      "correct_option": "B",
+      "correct_answer": "10%",
+      "solution": "📌 📌 Shortcut Trick\n\nRate of interest = [(Amount in 2nd year − Amount in 1st year) ÷ Amount in 1st year] × 100\n\nInterest earned in the 2nd year = ₹1,452 − ₹1,320 = ₹132\n\nRate % = (132 ÷ 1,320) × 100 = 10%\n\n∴ The correct answer is 10%.\n\nAlternate Method\n\nGiven:\n\nAmount after 1 year (A1) = ₹1,320\n\nAmount after 2 years (A2) = ₹1,452\n\nFormula Used:\n\nAmount in Compound Interest: A = P(1 + R/100)t\n\nFor consecutive years: A2 = A1 × (1 + R/100)\n\n[Image: https://cdn.testbook.com/tb_solImg_626a1c1a.png/1793866450.png]\n\nCalculations:\n\n⇒ A1 = P(1 + R/100)1 = 1320\n\n⇒ A2 = P(1 + R/100)2 = 1452\n\n⇒ Dividing A2 by A1:\n\n⇒ [P(1 + R/100)2] ÷ [P(1 + R/100)1] = 1452 ÷ 1320\n\n⇒ 1 + R/100 = 1.1\n\n⇒ R/100 = 1.1 − 1 = 0.1\n\n⇒ R = 0.1 × 100 = 10%\n\n∴ The correct answer is 10%.\n\n📌 📌 Additional Information\n\nConsecutive Years Property in CI\n\nThe amount at the end of any year acts as the principal for the succeeding year. Hence, the difference between amounts of two consecutive years is the simple interest on the earlier amount.\n\nPrincipal Calculation\n\nOnce the rate (R) is known, the initial principal can be derived using P = A1 ÷ (1 + R/100) = 1320 ÷ 1.1 = ₹1,200.\n\nRatio of Successive Amounts\n\nIn compound interest compounded annually, amounts increase in a geometric progression where the common ratio is (1 + R/100)."
+    },
+    {
+      "number": 59,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 9,
+      "id": "6aeb67c4d97298dea6fdbba3",
+      "passage": "",
+      "question": "Two regular polygons have a number of sides in the ratio 1 : 4, and the difference between their exterior angles is 9°. What are the numbers of sides of these polygons?",
+      "options": {
+        "A": "30 sides and 110 sides",
+        "B": "23 sides and 120 sides",
+        "C": "21 sides and 110 sides",
+        "D": "30 sides and 120 sides"
+      },
+      "correct_option": "D",
+      "correct_answer": "30 sides and 120 sides",
+      "solution": "📌 📌 Shortcut Trick\n\nRatio of number of sides = 1 : 4\n\nSince exterior angle = 360° / n, the ratio of exterior angles is 4 : 1.\n\nDifference in ratio units = 4 − 1 = 3 units → 9°\n\n1 unit = 3°, so exterior angles are 12° and 3°.\n\nSides = 360° / 12° = 30 and 360° / 3° = 120.\n\n∴ The correct answer is 30 sides and 120 sides.\n\nAlternate Method\n\nGiven:\n\nRatio of the number of sides of two regular polygons = 1 : 4\n\nDifference between their exterior angles = 9°\n\nFormula Used:\n\nExterior angle of a regular polygon with n sides = 360° / n\n\n[Image: https://cdn.testbook.com/tb_solImg_6ac38332.png/1793866448.png]\n\nCalculations:\n\nLet the number of sides of the two polygons be x and 4x respectively.\n\n⇒ Exterior angle of the first polygon = 360° / x\n\n⇒ Exterior angle of the second polygon = 360° / 4x = 90° / x\n\n⇒ (360° / x) − (90° / x) = 9°\n\n⇒ 270° / x = 9°\n\n⇒ x = 270 / 9 = 30\n\n⇒ Number of sides of the first polygon = 30\n\n⇒ Number of sides of the second polygon = 4 × 30 = 120\n\n∴ The correct answer is 30 sides and 120 sides.\n\n📌 📌 Additional Information\n\nSum of Exterior Angles: The sum of all exterior angles of any convex polygon is always equal to 360°.\n\nInterior and Exterior Angle Relation: The sum of an interior angle and its corresponding exterior angle at any vertex of a regular polygon is always 180°."
+    },
+    {
+      "number": 60,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 10,
+      "id": "6aeb67c5186c1ee1bc72699b",
+      "passage": "",
+      "question": "A quadrant of a circle has an area of \\( \\frac{121\\pi}{4} \\) cm². Find the radius of the circle.",
+      "options": {
+        "A": "13 cm",
+        "B": "9 cm",
+        "C": "11 cm",
+        "D": "7 cm"
+      },
+      "correct_option": "C",
+      "correct_answer": "11 cm",
+      "solution": "📌 📌 Shortcut Trick\n\nArea of a quadrant = (π/4) × r2\n(π/4) × r2 = (121π)/4\nr2 = 121\nr = √121 = 11 cm\n∴ The correct answer is 11 cm.\nAlternate Method\nGiven:\nArea of quadrant = 121π / 4 cm2\nFormula Used:\nArea of quadrant = (1/4) × π × r2\n[Image: https://cdn.testbook.com/tb_solImg_0c2b0ecf.png/1793866453.png]\nCalculations:\n⇒ (1/4) × π × r2 = 121π / 4\n⇒ π × r2 = 121π\n⇒ r2 = 121\n⇒ r = √121\n⇒ r = 11 cm\n∴ The correct answer is 11 cm.\n📌 📌 Additional Information\n\nPerimeter of a Quadrant\nPerimeter = (1/2) × π × r + 2r = r(π/2 + 2)\nArea of a Semicircle\nArea = (1/2) × π × r2, which equals twice the area of a quadrant of the same radius.\nArea of a Circle\nArea = π × r2, which corresponds to four quadrants combined."
+    },
+    {
+      "number": 61,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 11,
+      "id": "6aeb67c6186c1ee1bc72699d",
+      "passage": "",
+      "question": "The volume of a cone is 588π cm³ and its height is 7 cm. Find the radius of its base.",
+      "options": {
+        "A": "\\( 3\\sqrt{7} \\text{ cm} \\)",
+        "B": "\\( 6\\sqrt{7} \\text{ cm} \\)",
+        "C": "\\( 2\\sqrt{7} \\text{ cm} \\)",
+        "D": "\\( 8\\sqrt{7} \\text{ cm} \\)"
+      },
+      "correct_option": "B",
+      "correct_answer": "\\( 6\\sqrt{7} \\text{ cm} \\)",
+      "solution": "📌 📌 Shortcut Trick\n\nVolume of a cone = (1/3)πr2h\n588π = (1/3)π × r2 × 7\nr2 = (588 × 3) / 7 = 84 × 3 = 252\nr = √252 = √(36 × 7) = 6√7 cm\n∴ The correct answer is 6√7 cm.\nAlternate Method\nGiven:\nVolume of the cone (V) = 588π cm3\nHeight of the cone (h) = 7 cm\nFormula Used:\nVolume of cone = (1/3) × π × r2 × h\n[Image: https://cdn.testbook.com/tb_solImg_e42398ae.png/1793866461.png]\nCalculations:\n⇒ V = (1/3) × π × r2 × h\n⇒ 588π = (1/3) × π × r2 × 7\n⇒ 588 = (7/3) × r2\n⇒ r2 = (588 × 3) / 7\n⇒ r2 = 84 × 3\n⇒ r2 = 252\n⇒ r = √252\n⇒ r = √(36 × 7) = 6√7 cm\n∴ The correct answer is 6√7 cm.\n📌 📌 Additional Information\n\nSlant Height of a Cone\nThe slant height (l) is related to height and radius by the Pythagorean relation: l = √(r2 + h2).\nCurved Surface Area (CSA) of a Cone\nCurved Surface Area = π × r × l, where r is the radius of the base and l is the slant height.\nTotal Surface Area (TSA) of a Cone\nTotal Surface Area = πr(l + r), which includes the curved surface area plus the area of the circular base (πr2)."
+    },
+    {
+      "number": 62,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 12,
+      "id": "6aeb67c7b8853c661587e29f",
+      "passage": "",
+      "question": "The cost price of two articles, A and B, is in the ratio 4 :\n\n5. Article A is sold at a profit of 20% and Article B is sold at a loss of 10%. If the difference between their selling prices is ₹560, find the total cost price of both articles.",
+      "options": {
+        "A": "₹16,500",
+        "B": "₹16,800",
+        "C": "₹18,200",
+        "D": "₹12,700"
+      },
+      "correct_option": "B",
+      "correct_answer": "₹16,800",
+      "solution": "📌 📌 Shortcut Trick\n\nLet CP of A = 40 units and CP of B = 50 units.\n\nSP of A = 40 × 1.20 = 48 units and SP of B = 50 × 0.90 = 45 units.\n\nDifference in SP = 48 − 45 = 3 units → ₹560.\n\nTotal CP = 40 + 50 = 90 units = 30 × 3 units = 30 × ₹560 = ₹16,800.\n\n∴ The correct answer is ₹16,800.\n\nAlternate Method\n\nGiven:\n\nRatio of cost prices of A and B = 4 : 5\n\nProfit on A = 20%\n\nLoss on B = 10%\n\nDifference between selling prices = ₹560\n\nFormula Used:\n\nSP = CP × (100 + Profit%) / 100\n\nSP = CP × (100 − Loss%) / 100\n\n[Image: https://cdn.testbook.com/tb_solImg_9cc0a48c.png/1793866466.png]\n\nCalculations:\n\n⇒ Let the cost price of Article A be 400x and Article B be 500x.\n\n⇒ Selling price of Article A = 400x × 120 / 100 = 480x\n\n⇒ Selling price of Article B = 500x × 90 / 100 = 450x\n\n⇒ Difference in selling prices = 480x − 450x = 30x\n\n⇒ 30x = 560\n\n⇒ x = 560 / 30 = 56 / 3\n\n⇒ Total cost price of both articles = 400x + 500x = 900x\n\n⇒ Total CP = 900 × (56 / 3) = 300 × 56 = ₹16,800\n\n∴ The correct answer is ₹16,800.\n\n📌 📌 Additional Information\n\nEffective Multiplier for Profit and Loss\n\nA profit of r% corresponds to a multiplying factor of (1 + r/100), while a loss of r% corresponds to a multiplying factor of (1 − r/100).\n\nOverall Profit or Loss on Multiple Articles\n\nOverall Gain/Loss% = [(Total SP − Total CP) / Total CP] × 100, which depends on individual cost prices and cannot be obtained by a simple average of percentages."
+    },
+    {
+      "number": 63,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 13,
+      "id": "6aeb67c80200ca85ab9de424",
+      "passage": "",
+      "question": "If the selling price of an article is tripled, the profit becomes five times the original profit. Find the original profit percentage.",
+      "options": {
+        "A": "80%",
+        "B": "100%",
+        "C": "60%",
+        "D": "90%"
+      },
+      "correct_option": "B",
+      "correct_answer": "100%",
+      "solution": "📌 📌 Shortcut Trick\n\nLet original Profit = P and initial SP = S.\n\nChange in SP = 3S − S = 2S, which equals the change in profit = 5P − P = 4P.\n\n2S = 4P ⇒ S = 2P.\n\nSince S = CP + P ⇒ CP + P = 2P ⇒ CP = P.\n\nOriginal Profit % = (P / CP) × 100 = (P / P) × 100 = 100%.\n\n∴ The correct answer is 100%.\n\nAlternate Method\n\nGiven:\n\nNew Selling Price = 3 × Original Selling Price\n\nNew Profit = 5 × Original Profit\n\nFormula Used:\n\nProfit = Selling Price (SP) − Cost Price (CP)\n\nProfit % = (Profit / CP) × 100\n\n[Image: https://cdn.testbook.com/tb_solImg_0e58d249.png/1793866473.png]\n\nCalculations:\n\nLet the cost price be CP, initial selling price be SP, and initial profit be P.\n\n⇒ P = SP − CP\n\n⇒ New Selling Price = 3 × SP\n\n⇒ New Profit = 3 × SP − CP\n\nAccording to the condition:\n\n⇒ 3 × SP − CP = 5 × (SP − CP)\n\n⇒ 3 × SP − CP = 5 × SP − 5 × CP\n\n⇒ 5 × CP − CP = 5 × SP − 3 × SP\n\n⇒ 4 × CP = 2 × SP\n\n⇒ SP = 2 × CP\n\nNow substitute SP into the profit formula:\n\n⇒ Profit = 2 × CP − CP = CP\n\n⇒ Profit % = (Profit / CP) × 100\n\n⇒ Profit % = (CP / CP) × 100 = 100%\n\n∴ The correct answer is 100%.\n\n📌 📌 Additional Information\n\nRelationship between SP and CP\n\nWhen selling price is double the cost price (SP = 2 × CP), the profit gained is exactly equal to the cost price, yielding a 100% profit rate.\n\nEffect of Constant Cost Price\n\nAny change in selling price directly translates into an identical numeric change in profit since Cost Price remains unaffected (ΔProfit = ΔSP)."
+    },
+    {
+      "number": 64,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 14,
+      "id": "6aeb67c966946e545b65b932",
+      "passage": "",
+      "question": "A man observes the top of a tower at an angle of 30°. After walking 10 m towards it, the angle becomes 60°. Find the approximate height of the tower.",
+      "options": {
+        "A": "3.7 m",
+        "B": "5.7 m",
+        "C": "12.7 m",
+        "D": "8.7 m"
+      },
+      "correct_option": "D",
+      "correct_answer": "8.7 m",
+      "solution": "📌 📌 Shortcut Trick\n\nWhen moving a distance d towards a tower changes the angle of elevation from 30° to 60°:\n\nDirect formula: Height (h) = d × √3 / 2\n\nh = 10 × 1.732 / 2 = 5 × 1.732 = 8.66 m ≈ 8.7 m\n\n∴ The correct answer is 8.7 m.\n\nAlternate Method\n\nGiven:\n\nInitial angle of elevation = 30°\n\nFinal angle of elevation = 60°\n\nDistance walked towards tower (d) = 10 m\n\nFormula Used:\n\ntan(θ) = Perpendicular / Base = Height / Distance\n\ntan(30°) = 1 / √3 and tan(60°) = √3\n\n[Image: https://cdn.testbook.com/tb_solImg_c9c0d347.png/1793866504.png]\n\nCalculations:\n\nLet the height of the tower TC be h, and the distance BC be x.\n\nIn right ΔTBC:\n\n⇒ tan(60°) = h / x\n\n⇒ √3 = h / x\n\n⇒ x = h / √3\n\nIn right ΔTAC:\n\n⇒ tan(30°) = h / (10 + x)\n\n⇒ 1 / √3 = h / (10 + h / √3)\n\n⇒ 10 + h / √3 = h × √3\n\n⇒ 10 = h × √3 − h / √3\n\n⇒ 10 = h × (√3 − 1 / √3)\n\n⇒ 10 = h × (3 − 1) / √3\n\n⇒ 10 = 2h / √3\n\n⇒ h = (10 × √3) / 2\n\n⇒ h = 5 × 1.732\n\n⇒ h = 8.66 m ≈ 8.7 m\n\n∴ The correct answer is 8.7 m.\n\n📌 📌 Additional Information\n\nStandard 30°–60° Elevation Ratio\n\nWhen moving towards a vertical object changes the angle of elevation from 30° to 60°, the distance moved is exactly double the remaining base distance: d = 2x, hence x = d / 2.\n\nGeneral Two-Angle Distance Formula\n\nFor two angles of elevation α and β (β > α) separated by distance d along the same horizontal line: d = h × (cot α − cot β).\n\nComplementary Angles of Elevation\n\nIf the angles of elevation from two points at distances a and b from the base of the tower are complementary (sum = 90°), then height h = √(a × b)."
+    },
+    {
+      "number": 65,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 15,
+      "id": "6aeb67ca5f78ff81fd97adc4",
+      "passage": "",
+      "question": "In triangle ABC, the angles are ∠B = 50° and ∠C = 70°, which of the following option is correct?",
+      "options": {
+        "A": "BC < AC",
+        "B": "AB < BC",
+        "C": "AB < AC",
+        "D": "BC > AC"
+      },
+      "correct_option": "D",
+      "correct_answer": "BC > AC",
+      "solution": "📌 📌 Shortcut Trick\n\nSum of angles in a triangle = 180°\n\n∠A = 180° − (50° + 70°) = 60°\n\nSide opposite to greater angle is longer: ∠C (70°) > ∠A (60°) > ∠B (50°)\n\n⇒ AB > BC > AC\n\nComparing BC and AC: BC > AC\n\n∴ The correct answer is BC > AC.\n\nAlternate Method\n\nGiven:\n\nIn ΔABC:\n\n∠B = 50°\n\n∠C = 70°\n\nFormula Used:\n\nSum of all interior angles of a triangle = 180°\n\nIn any triangle, the side opposite to a greater angle is longer than the side opposite to a smaller angle.\n\n[Image: https://cdn.testbook.com/tb_solImg_14f4fa44.png/1793866513.png]\n\nCalculations:\n\n⇒ ∠A + ∠B + ∠C = 180°\n\n⇒ ∠A + 50° + 70° = 180°\n\n⇒ ∠A + 120° = 180°\n\n⇒ ∠A = 180° − 120° = 60°\n\n⇒ Arranging the angles in descending order:\n\n⇒ ∠C > ∠A > ∠B\n\n⇒ 70° > 60° > 50°\n\n⇒ Since side opposite to ∠C is AB, opposite to ∠A is BC, and opposite to ∠B is AC:\n\n⇒ AB > BC > AC\n\n⇒ Therefore, BC > AC is correct.\n\n∴ The correct answer is BC > AC.\n\n📌 📌 Additional Information\n\nAngle-Side Relationship: In any triangle, the largest side is always opposite to the largest angle, and the shortest side is opposite to the smallest angle.\n\nTriangle Inequality: The sum of the lengths of any two sides of a triangle is always strictly greater than the length of the third side."
+    },
+    {
+      "number": 66,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 16,
+      "id": "6aeb67cbf8d966de1671ac80",
+      "passage": "",
+      "question": "If \\( \\sec \\theta + \\tan \\theta = p \\), then find the value of \\( \\frac{p^2+1}{p^2-1} \\).",
+      "options": {
+        "A": "\\( \\sin \\theta \\)",
+        "B": "\\( \\text{cosec } \\theta \\)",
+        "C": "\\( \\tan \\theta \\)",
+        "D": "\\( \\cot \\theta \\)"
+      },
+      "correct_option": "B",
+      "correct_answer": "\\( \\text{cosec } \\theta \\)",
+      "solution": "📌 📌 Shortcut Trick\n\nLet θ = 30°.\n\np = sec 30° + tan 30° = 2/√3 + 1/√3 = 3/√3 = √3\n\n⇒ p2 = 3\n\n⇒ (p2 + 1)/(p2 − 1) = (3 + 1)/(3 − 1) = 4/2 = 2\n\nSince cosec 30° = 2, the expression equals cosec θ.\n\n∴ The correct answer is cosec θ.\n\nAlternate Method\n\nGiven:\n\nsec θ + tan θ = p\n\nFormula Used:\n\nsec2 θ − tan2 θ = 1\n\nsec θ − tan θ = 1/p\n\nCalculations:\n\n⇒ sec θ + tan θ = p ---(1)\n\n⇒ sec θ − tan θ = 1/p ---(2)\n\nAdding equations (1) and (2):\n\n⇒ 2 sec θ = p + 1/p = (p2 + 1)/p\n\n⇒ sec θ = (p2 + 1)/(2p) ---(3)\n\nSubtracting equation (2) from equation (1):\n\n⇒ 2 tan θ = p − 1/p = (p2 − 1)/p\n\n⇒ tan θ = (p2 − 1)/(2p) ---(4)\n\nDividing equation (3) by equation (4):\n\n⇒ sec θ / tan θ = [(p2 + 1)/(2p)] / [(p2 − 1)/(2p)]\n\n⇒ (1/cos θ) / (sin θ/cos θ) = (p2 + 1)/(p2 − 1)\n\n⇒ 1/sin θ = (p2 + 1)/(p2 − 1)\n\n⇒ (p2 + 1)/(p2 − 1) = cosec θ\n\n∴ The correct answer is cosec θ.\n\n📌 📌 Additional Information\n\nReciprocal Relation in Secant and Tangent\n\nSince (sec θ + tan θ)(sec θ − tan θ) = sec2 θ − tan2 θ = 1, if sec θ + tan θ = x, then sec θ − tan θ = 1/x.\n\nCosecant and Cotangent Relation\n\nSimilarly, cosec2 θ − cot2 θ = 1. Therefore, if cosec θ + cot θ = k, then cosec θ − cot θ = 1/k.\n\nSine Value in Terms of p\n\nTaking the reciprocal of cosec θ, the value of sin θ is given by (p2 − 1)/(p2 + 1)."
+    },
+    {
+      "number": 67,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 17,
+      "id": "6aeb67cc06f49f4775262ae8",
+      "passage": "",
+      "question": "If the ratio of the volumes of two spheres is 64 : 125, what is the ratio of their total surface areas?",
+      "options": {
+        "A": "4:5",
+        "B": "6:5",
+        "C": "11:24",
+        "D": "16:25"
+      },
+      "correct_option": "D",
+      "correct_answer": "16:25",
+      "solution": "📌 📌 Shortcut Trick\n\nRatio of volumes of spheres = V1 : V2 = r13 : r23 = 64 : 125\n\n⇒ Ratio of radii = r1 : r2 = 3√64 : 3√125 = 4 : 5\n\n⇒ Ratio of total surface areas = r12 : r22 = 42 : 52 = 16 : 25\n\n∴ The correct answer is 16:25.\n\nAlternate Method\n\nGiven:\n\nRatio of volumes of two spheres = V1 : V2 = 64 : 125\n\nFormula Used:\n\nVolume of a sphere (V) = (4/3)πr3\n\nTotal surface area of a sphere (A) = 4πr2\n\n[Image: https://cdn.testbook.com/tb_solImg_5352c390.png/1793866514.png]\n\nCalculations:\n\n⇒ V1 / V2 = [(4/3)πr13] / [(4/3)πr23]\n\n⇒ 64 / 125 = (r1 / r2)3\n\n⇒ r1 / r2 = (64 / 125)1/3\n\n⇒ r1 / r2 = 4 / 5\n\n⇒ Ratio of total surface areas = A1 / A2 = (4πr12) / (4πr22)\n\n⇒ A1 / A2 = (r1 / r2)2\n\n⇒ A1 / A2 = (4 / 5)2 = 16 / 25\n\n∴ The correct answer is 16:25.\n\n📌 📌 Additional Information\n\nScaling of 3D Geometrical Figures\n\nFor any two geometrically similar 3D figures, linear dimensions scale as k, surface areas scale as k2, and volumes scale as k3.\n\nCurved and Total Surface Area of Sphere\n\nFor a complete sphere, the curved surface area and the total surface area are identical and equal to 4πr2.\n\nHemisphere Formulas\n\nFor a solid hemisphere of radius r, curved surface area = 2πr2, total surface area = 3πr2, and volume = (2/3)πr3."
+    },
+    {
+      "number": 68,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 18,
+      "id": "6aeb67cd4be57aa93fa0bcff",
+      "passage": "",
+      "question": "In triangle \\( \\triangle ABC \\), AD and BE are altitudes such that \\( AD \\perp BC \\) and \\( BE \\perp AC \\). The altitudes intersect at point F. If the length of CF is equal to the length of AB, determine the measure of \\( \\angle ACB \\).",
+      "options": {
+        "A": "30°",
+        "B": "45°",
+        "C": "60°",
+        "D": "75°"
+      },
+      "correct_option": "B",
+      "correct_answer": "45°",
+      "solution": "📌 📌 Shortcut Trick\n\nIn any triangle where orthocenter F satisfies CF = AB, the angle opposite to side AB and opposite to vertex C satisfies ∠ACB = 45°.\n\nBy standard triangle geometry, CF = 2R cos C and AB = 2R sin C.\n\nEquating both gives 2R cos C = 2R sin C ⇒ tan C = 1 ⇒ C = 45°.\n\n∴ The correct answer is 45°.\n\nAlternate Method\n\nGiven:\n\nAD ⊥ BC, BE ⊥ AC, altitudes intersect at orthocenter F, and CF = AB.\n\nFormula Used:\n\nIn ΔABC with circumradius R, side c = AB = 2R sin C.\n\nDistance from vertex C to orthocenter F is CF = 2R cos C.\n\n[Image: https://cdn.testbook.com/tb_solImg_4ca401f8.png/1793866522.png]\n\nCalculations:\n\n⇒ In right triangle ΔADB, ∠BAD = 90° − ∠B\n\n⇒ In right triangle ΔCDF, ∠FCD = 90° − ∠DFC = 90° − ∠B (since ΔBFE and ΔCFD share vertical angles and right angles, ∠FCD = 90° − ∠B = ∠BAD)\n\n⇒ Also, ∠ADB = ∠FDC = 90°\n\n⇒ Therefore, in right triangles ΔADB and ΔFDC:\n\n⇒ Hypotenuse AB = Hypotenuse CF (given)\n\n⇒ ∠BAD = ∠FCD\n\n⇒ By AAS congruence, ΔADB ≅ ΔCDF\n\n⇒ CD = AD\n\n⇒ In right triangle ΔADC, AD ⊥ CD and AD = CD\n\n⇒ tan(∠ACD) = AD / CD = 1\n\n⇒ ∠ACD = 45°\n\n⇒ Since point D lies on BC, ∠ACB = ∠ACD = 45°\n\n∴ The correct answer is 45°.\n\n📌 📌 Additional Information\n\n• Orthocenter Distance Property: The distance from any vertex to the orthocenter is given by 2R cos θ, where θ is the angle at that vertex and R is the circumradius.\n\n• Congruent Right Triangles: When an altitude segment equals the opposite side, the resulting right triangles are congruent, making the triangle formed by the altitude and the base segment an isosceles right triangle."
+    },
+    {
+      "number": 69,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 19,
+      "id": "6aeb67ce55301f09a8fa9252",
+      "passage": "",
+      "question": "A trader borrowed ₹90,000 at a fixed rate of simple interest. After 5 years, he repaid ₹1,21,500. If he had borrowed ₹ 1,50,000 at the same rate and for the same period, what would have been the total amount repaid?",
+      "options": {
+        "A": "₹1,04,500",
+        "B": "₹2,02,500",
+        "C": "₹2,03,300",
+        "D": "₹1,05,900"
+      },
+      "correct_option": "B",
+      "correct_answer": "₹2,02,500",
+      "solution": "📌 📌 Shortcut Trick\n\nSince the rate of interest and time period are constant, the amount is directly proportional to the principal: Amount ∝ Principal.\n\nRatio of Principals = 1,50,000 : 90,000 = 5 : 3.\n\nNew Amount = (5 / 3) × 1,21,500 = 5 × 40,500 = ₹2,02,500.\n\n∴ The correct answer is ₹2,02,500.\n\nAlternate Method\n\nGiven:\n\nCase 1: Principal (P1) = ₹90,000, Time (T) = 5 years, Amount (A1) = ₹1,21,500\n\nCase 2: Principal (P2) = ₹1,50,000, Time (T) = 5 years, Rate (R) is identical\n\nFormula Used:\n\nSimple Interest (SI) = (P × R × T) / 100\n\nTotal Amount (A) = Principal (P) + Simple Interest (SI)\n\n[Image: https://cdn.testbook.com/tb_solImg_e98cee29.png/1793866532.png]\n\nCalculations:\n\n⇒ SI1 = A1 − P1 = 1,21,500 − 90,000 = ₹31,500\n\n⇒ Rate of interest (R) = (SI1 × 100) / (P1 × T)\n\n⇒ R = (31,500 × 100) / (90,000 × 5) = 31,50,000 / 4,50,000 = 7% per annum\n\n⇒ SI2 for P2 = (1,50,000 × 7 × 5) / 100 = 1,500 × 35 = ₹52,500\n\n⇒ Total Amount Repaid (A2) = P2 + SI2 = 1,50,000 + 52,500 = ₹2,02,500\n\n∴ The correct answer is ₹2,02,500.\n\n📌 📌 Additional Information\n\nDirect Proportionality of Simple Interest\n\nWhen rate of interest (R) and time period (T) are fixed, SI is directly proportional to Principal (P), which means A ∝ P as well.\n\nNet Rate Factor Concept\n\nThe total effective interest percentage over T years is (R × T)%, meaning the amount becomes (100 + RT)% of the borrowed principal."
+    },
+    {
+      "number": 70,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 20,
+      "id": "6aeb67cf407624e33d9f627c",
+      "passage": "",
+      "question": "A team of 5 men and 5 women can complete a task in 12 days, while a team of 2 men and 8 women can complete the same task in 15 days. If a team of 10 women starts the work and works for 5 days, how many men must join them so that the remaining work is completed in exactly 5 more days?\n\n[Assume that each woman works with equal efficiency as the other women and same for the men.]",
+      "options": {
+        "A": "8",
+        "B": "9",
+        "C": "10",
+        "D": "12"
+      },
+      "correct_option": "A",
+      "correct_answer": "8",
+      "solution": "📌 📌 Shortcut Trick\n\n(5M + 5W) × 12 = (2M + 8W) × 15 ⇒ 4(M + W) = 2M + 8W ⇒ 2M = 4W ⇒ 1M = 2W.\n\nTotal Work = (5 × 2 + 5) × 12 = 15 × 12 = 180 units (where 1 woman = 1 unit/day, 1 man = 2 units/day).\n\nWork done by 10 women in 5 days = 10 × 1 × 5 = 50 units.\n\nRemaining work = 180 − 50 = 130 units to be completed in 5 days ⇒ Required rate = 130 ÷ 5 = 26 units/day.\n\n10 women contribute 10 units/day ⇒ Men must contribute 26 − 10 = 16 units/day ⇒ Number of men = 16 ÷ 2 = 8.\n\n∴ The correct answer is 8.\n\nAlternate Method\n\nGiven:\n\n5 men and 5 women finish in 12 days.\n\n2 men and 8 women finish in 15 days.\n\nFormula Used:\n\nTotal Work = Efficiency × Time\n\nCalculations:\n\n| Group | Days | Total Work (LCM of 12, 15) | Daily Efficiency |\n| 5 Men + 5 Women | 12 | 60 units | 60 ÷ 12 = 5 units/day |\n| 2 Men + 8 Women | 15 | 60 ÷ 15 = 4 units/day |\n\n⇒ 5m + 5w = 5 ⇒ m + w = 1\n\n⇒ 2m + 8w = 4 ⇒ m + 4w = 2\n\n⇒ (m + 4w) − (m + w) = 2 − 1\n\n⇒ 3w = 1 ⇒ w = 1/3 unit/day\n\n⇒ m = 1 − 1/3 = 2/3 unit/day\n\n⇒ Work done by 10 women in 5 days = 10 × (1/3) × 5 = 50/3 units\n\n⇒ Remaining work = 60 − 50/3 = 130/3 units\n\n⇒ Required daily efficiency for next 5 days = (130/3) ÷ 5 = 26/3 units/day\n\n⇒ Daily efficiency of 10 women = 10 × (1/3) = 10/3 units/day\n\n⇒ Required efficiency from added men = 26/3 − 10/3 = 16/3 units/day\n\n⇒ Number of men required = (16/3) ÷ (2/3) = 8\n\n∴ The correct answer is 8.\n\n📌 📌 Additional Information\n\nEquating Total Work\n\nWhen identical work is done by two distinct combinations of workers, use (M1 × E1 + W1 × E2) × D1 = (M2 × E1 + W2 × E2) × D2 to determine relative efficiencies directly.\n\nEfficiency and Time Relationship\n\nEfficiency is inversely proportional to the time taken to complete a constant amount of work (Efficiency ∝ 1 / Time)."
+    },
+    {
+      "number": 71,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 21,
+      "id": "6aeb67cf186c1ee1bc726a6a",
+      "passage": "",
+      "question": "P, Q and R contract to do a job for Rs. 52000. P alone can do it in 10 days, Q in 15 days and R in 30 days. P starts the work alone. After 2 days, Q joins him. After 3 more days, R also joins them. Then the three of them work together till the completion of the job. What should be Q's share of the earnings?",
+      "options": {
+        "A": "Rs. 12300",
+        "B": "Rs. 13500",
+        "C": "Rs. 14500",
+        "D": "Rs. 15600"
+      },
+      "correct_option": "D",
+      "correct_answer": "Rs. 15600",
+      "solution": "📌 📌 Shortcut Trick\n\nTotal Work = LCM(10, 15, 30) = 30 units.\n\nEfficiencies: P = 3 units/day, Q = 2 units/day, R = 1 unit/day.\n\nFirst 2 days (P alone) = 2 × 3 = 6 units.\n\nNext 3 days (P + Q) = 3 × (3 + 2) = 15 units.\n\nRemaining work = 30 − (6 + 15) = 9 units, completed by (P + Q + R) in 9 ÷ 6 = 1.5 days.\n\nQ worked for 3 + 1.5 = 4.5 days ⇒ Q's work = 4.5 × 2 = 9 units.\n\nQ's share = (9 ÷ 30) × Rs. 52000 = Rs. 15600.\n\n∴ The correct answer is Rs. 15600.\n\nAlternate Method\n\nGiven:\n\nTotal contract amount = Rs. 52000\n\nTime taken by P alone = 10 days\n\nTime taken by Q alone = 15 days\n\nTime taken by R alone = 30 days\n\nFormula Used:\n\nTotal Work = LCM of individual times\n\nEfficiency = Total Work ÷ Time\n\nIndividual Share = (Work done by the individual ÷ Total Work) × Total Amount\n\n| Person | Time (Days) | Total Work (LCM) | Efficiency (Units/Day) |\n| P | 10 | 30 units | 3 |\n| Q | 15 | 2 |\n| R | 30 | 1 |\n\nCalculations:\n\n⇒ Work done by P alone in first 2 days = 2 × 3 = 6 units\n\n⇒ Work done by P and Q together in next 3 days = 3 × (3 + 2) = 3 × 5 = 15 units\n\n⇒ Total work completed in initial 5 days = 6 + 15 = 21 units\n\n⇒ Remaining work to be completed = 30 − 21 = 9 units\n\n⇒ Combined efficiency of P, Q, and R = 3 + 2 + 1 = 6 units/day\n\n⇒ Time taken by P, Q, and R together to finish remaining work = 9 ÷ 6 = 1.5 days\n\n⇒ Total days Q worked = 3 days + 1.5 days = 4.5 days\n\n⇒ Total work done by Q = 4.5 × 2 = 9 units\n\n⇒ Q's share of the earnings = (9 ÷ 30) × 52000\n\n⇒ Q's share = (3 ÷ 10) × 52000 = Rs. 15600\n\n∴ The correct answer is Rs. 15600.\n\n📌 📌 Additional Information\n\nDivision of Wages\n\nWhen workers work for different numbers of days, wages are distributed strictly in proportion to the total work contributed by each individual, not simply their daily efficiencies.\n\nEqual Time Wage Distribution\n\nIf all persons work together from start to finish for the entire duration, wages are divided directly in the ratio of their efficiencies."
+    },
+    {
+      "number": 72,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 22,
+      "id": "6aeb67d05f78ff81fd97adf5",
+      "passage": "",
+      "question": "Solve for acute \\( \\theta \\): \\( \\sin \\theta = \\cos(\\theta + 30^\\circ) \\)",
+      "options": {
+        "A": "\\( 30^\\circ \\)",
+        "B": "\\( 60^\\circ \\)",
+        "C": "\\( 45^\\circ \\)",
+        "D": "\\( 15^\\circ \\)"
+      },
+      "correct_option": "A",
+      "correct_answer": "\\( 30^\\circ \\)",
+      "solution": "📌 📌 Shortcut Trick\n\nIf sin A = cos B, then the sum of the angles is 90° (A + B = 90°).\n\nθ + (θ + 30°) = 90°\n\n2θ = 90° − 30° = 60°\n\nθ = 30°\n\n∴ The correct answer is 30°.\n\nAlternate Method\n\nGiven:\n\nsin θ = cos(θ + 30°), where θ is an acute angle.\n\nFormula Used:\n\nsin θ = cos(90° − θ)\n\nCalculations:\n\n⇒ cos(90° − θ) = cos(θ + 30°)\n\nEquating the angles:\n\n⇒ 90° − θ = θ + 30°\n\n⇒ 2θ = 90° − 30°\n\n⇒ 2θ = 60°\n\n⇒ θ = 30°\n\n∴ The correct answer is 30°.\n\n📌 📌 Additional Information\n\nComplementary Angle Relations\n\nFor any acute angle A, sin(90° − A) = cos A and cos(90° − A) = sin A.\n\nTangent and Cotangent Relation\n\nSimilarly, tan(90° − A) = cot A and cot(90° − A) = tan A, meaning tan A = cot B implies A + B = 90°.\n\nSecant and Cosecant Relation\n\nsec(90° − A) = cosec A and cosec(90° − A) = sec A, meaning sec A = cosec B implies A + B = 90°."
+    },
+    {
+      "number": 73,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 23,
+      "id": "6aeb67d165e1c2b06c1f13bc",
+      "passage": "",
+      "question": "What term must be added to the expression 4a2 + 20ab to make it a perfect square trinomial?",
+      "options": {
+        "A": "5b2",
+        "B": "25b2",
+        "C": "10b2",
+        "D": "100ab2"
+      },
+      "correct_option": "B",
+      "correct_answer": "25b2",
+      "solution": "📌 📌 Shortcut Trick\n\nGiven expression: 4a2 + 20ab = (2a)2 + 2 × (2a) × (5b)\n\nFor a trinomial x2 + 2xy + y2 to be a perfect square, the missing term is y2.\n\nHere, x = 2a and y = 5b.\n\nMissing term = (5b)2 = 25b2\n\n∴ The correct answer is 25b2.\n\nAlternate Method\n\nGiven:\n\nExpression: 4a2 + 20ab\n\nFormula Used:\n\n(x + y)2 = x2 + 2xy + y2\n\nCalculations:\n\n⇒ Let the expression be written in the form x2 + 2xy + k, where k is the term to be added.\n\n⇒ 4a2 = (2a)2, so x = 2a\n\n⇒ Middle term = 2xy = 20ab\n\n⇒ 2 × (2a) × y = 20ab\n\n⇒ 4ay = 20ab\n\n⇒ y = 20ab ÷ 4a = 5b\n\n⇒ Required term k = y2 = (5b)2\n\n⇒ k = 25b2\n\n⇒ The complete expression becomes 4a2 + 20ab + 25b2 = (2a + 5b)2\n\n∴ The correct answer is 25b2.\n\n📌 📌 Additional Information\n\nPerfect Square Trinomial Form\n\nA trinomial of the form a2 ± 2ab + b2 can always be factored into the square of a binomial: (a ± b)2.\n\nCompleting the Square Rule\n\nTo find the third term that completes the square for Ax2 + Bx, the required constant or term is ((middle term) / (2 × √(first term)))2."
+    },
+    {
+      "number": 74,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 24,
+      "id": "6aeb67d255301f09a8fa927e",
+      "passage": "",
+      "question": "If a2 + b2 = 89 and ab = 20, find the value of |a - b|.",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "7",
+        "D": "9"
+      },
+      "correct_option": "C",
+      "correct_answer": "7",
+      "solution": "📌 📌 Shortcut Trick\n\nDirect formula: |a − b| = √[(a2 + b2) − 2ab]\n\nSubstitute values: |a − b| = √[89 − 2 × 20]\n\n|a − b| = √[89 − 40] = √49 = 7\n\n∴ The correct answer is 7.\n\nAlternate Method\n\nGiven:\n\na2 + b2 = 89\n\nab = 20\n\nFormula Used:\n\n(a − b)2 = a2 + b2 − 2ab\n\nCalculations:\n\n⇒ (a − b)2 = 89 − 2(20)\n\n⇒ (a − b)2 = 89 − 40\n\n⇒ (a − b)2 = 49\n\n⇒ |a − b| = √49\n\n⇒ |a − b| = 7\n\n∴ The correct answer is 7.\n\n📌 📌 Additional Information\n\nSum of Squares Identity\n\nThe algebraic identity relating sum and difference is (a + b)2 + (a − b)2 = 2(a2 + b2).\n\nAbsolute Value Property\n\nThe principal square root of any real squared quantity always yields its non-negative magnitude, given by √(x2) = |x|.\n\nSum and Product Relationship\n\nSimilarly, (a + b) = √[(a2 + b2) + 2ab], which gives √[89 + 40] = √129."
+    },
+    {
+      "number": 75,
+      "section": "Quantitative Aptitude",
+      "section_question_number": 25,
+      "id": "6aeb67d311e0564409bacbae",
+      "passage": "",
+      "question": "Simplify the following radical expression completely:\n\n\\( \\frac{\\sqrt{2}+1}{\\sqrt{2}-1} \\)",
+      "options": {
+        "A": "\\( 3 - 2\\sqrt{2} \\)",
+        "B": "\\( 1 + 2\\sqrt{2} \\)",
+        "C": "\\( 3 + 2\\sqrt{2} \\)",
+        "D": "\\( 4 + 2\\sqrt{2} \\)"
+      },
+      "correct_option": "C",
+      "correct_answer": "\\( 3 + 2\\sqrt{2} \\)",
+      "solution": "Given:\n\nExpression = \\(\\frac{\\sqrt{2}+1}{\\sqrt{2}-1}\\)\n\nFormula used:\n\n(a − b)(a + b) = a2 − b2\n\n(a + b)2 = a2 + 2ab + b2\n\nCalculation:\n\nRationalizing the denominator by multiplying the numerator and denominator by (√2 + 1):\n\n⇒ \\(\\frac{(\\sqrt{2}+1)(\\sqrt{2}+1)}{(\\sqrt{2}-1)(\\sqrt{2}+1)}\\)\n\n⇒ \\(\\frac{(\\sqrt{2}+1)^2}{(\\sqrt{2})^2 - (1)^2}\\)\n\n⇒ \\(\\frac{(\\sqrt{2})^2 + 2(\\sqrt{2})(1) + 1^2}{2 - 1}\\)\n\n⇒ \\(\\frac{2 + 2\\sqrt{2} + 1}{1}\\)\n\n⇒ 3 + 2√2\n\n∴ The correct answer is option (3)."
+    },
+    {
+      "number": 76,
+      "section": "English Comprehension",
+      "section_question_number": 1,
+      "id": "6aeb67d5f8d966de1671acfa",
+      "passage": "",
+      "question": "Which of the following is the correct direct speech form of the given sentence?\n\nThe players were asking if their coach would return before the game.",
+      "options": {
+        "A": "The players, \"Will our coach can return before the game?\"",
+        "B": "The players said, \"Will our coach return before the game?\"",
+        "C": "The players, \"Would our coach return before the game?\"",
+        "D": "The players said, \"Would our coach return before the game?\""
+      },
+      "correct_option": "B",
+      "correct_answer": "The players said, \"Will our coach return before the game?\"",
+      "solution": "The correct answer is Option 2.\n\n📌 📌 Key Points\n\nIndirect Speech: The players were asking if their coach would return before the game.\n\nKey Conversions:\n\nReporting Verb:\n\nThe reporting phrase 'were asking' converts into the direct reporting clause with 'said' followed by a question mark inside the quotation marks.\n\nModal Verb Change:\n\nIn indirect speech, the modal auxiliary 'would' reflects the future auxiliary 'will' of the original direct speech question. Therefore, 'would return' reverts to 'Will... return'.\n\nPronoun Change:\n\nThe third-person possessive adjective 'their' referring to the players changes to the first-person plural possessive adjective 'our' in direct speech.\n\nConjunction Removal:\n\nThe subordinating conjunction 'if' introducing the indirect yes/no question is omitted in direct speech, and the question is framed starting with the auxiliary verb 'Will'.\n\nPunctuation and Format:\n\nA comma is placed after the reporting clause 'The players said,'.\n\nThe exact spoken words are enclosed in quotation marks, begin with a capital letter ('Will'), and conclude with a question mark ('?').\n\nTherefore, the correct answer is Option 2.\n\nCorrect Sentence: The players said, 'Will our coach return before the game?'\n\n📌 📌 Additional Information\n\nOption 1: It lacks a reporting verb like 'said' and incorrectly pairs two modal verbs together ('Will... can').\n\nOption 3: It completely omits the reporting verb 'said' before the quoted speech.\n\nOption 4: It retains 'Would' instead of changing it back to the direct future modal 'Will'."
+    },
+    {
+      "number": 77,
+      "section": "English Comprehension",
+      "section_question_number": 2,
+      "id": "6aeb67d59b3b3cb33f72ab83",
+      "passage": "",
+      "question": "Rearrange the parts of the sentence in the correct order.\n\nA groundbreaking medical discovery\n\nP. has been developed by scientists\n\nQ. using innovative genetic engineering techniques\n\nR. paving the way for more effective vaccines\n\nS. which enhances the body's immune response,",
+      "options": {
+        "A": "RSPQ",
+        "B": "QPSR",
+        "C": "QSPR",
+        "D": "PSRQ"
+      },
+      "correct_option": "D",
+      "correct_answer": "PSRQ",
+      "solution": "The correct answer is PSRQ.\n\n📌 📌 Key Points\n\nThe introductory fragment ends with the singular noun phrase A groundbreaking medical discovery, which functions as the subject of the sentence.\n\nPart P (has been developed by scientists) provides the main verb phrase in the present perfect passive voice, agreeing grammatically with the singular subject: A groundbreaking medical discovery has been developed by scientists...\n\nPart S (which enhances the body's immune response,) introduces a relative clause that elaborates on the medical discovery and its direct function.\n\nPart R (paving the way for more effective vaccines) acts as a participial phrase showing the subsequent result or positive impact of this enhancement.\n\nPart Q (using innovative genetic engineering techniques) functions as an adverbial phrase explaining the method used to achieve this development.\n\nTherefore, when rearranged meaningfully, the complete coherent sentence reads: 'A groundbreaking medical discovery has been developed by scientists which enhances the body's immune response, paving the way for more effective vaccines using innovative genetic engineering techniques.'\n\n📌 📌 Additional Information\n\nSubject-Verb Agreement:\n\nA singular subject such as medical discovery requires a singular auxiliary verb like has, eliminating options that begin with participle clauses or conjunctions without a proper link.\n\nRelative Clauses:\n\nClauses beginning with which modify the preceding noun or concept to add essential or non-essential descriptive details.\n\nParticipial Clauses:\n\nPhrases beginning with present participles such as paving or using indicate manner, consequence, or simultaneous action occurring alongside the main predicate."
+    },
+    {
+      "number": 78,
+      "section": "English Comprehension",
+      "section_question_number": 3,
+      "id": "6aeb67d6d97298dea6fdbd0e",
+      "passage": "",
+      "question": "Fill in the blank with appropriate parts of speech.\n\nRarely ______ such blatant disregard for protocol, nor ______ it so openly tolerated.",
+      "options": {
+        "A": "had one witnessed, was",
+        "B": "one had witnessed, was",
+        "C": "had one witnessed, were",
+        "D": "had witnessed one, were"
+      },
+      "correct_option": "A",
+      "correct_answer": "had one witnessed, was",
+      "solution": "The correct answer is 'had one witnessed, was'.\n📌 📌 Key Points\n\nWhen a sentence begins with a negative adverb or restrictive adverbial expression like 'Rarely' or 'nor', subject-auxiliary inversion must take place.\nIn subject-auxiliary inversion, the auxiliary verb comes before the subject: auxiliary verb + subject + main verb.\nFor the first blank, after 'Rarely', the auxiliary verb 'had' must precede the subject 'one', followed by the past participle 'witnessed' (\"had one witnessed\").\nFor the second blank, following the coordinating conjunction 'nor', inversion is also required. Since the subject is the singular pronoun 'it', the singular past auxiliary verb 'was' is correct (\"was it\").\nOptions 2, 3, and 4 are grammatically incorrect due to lack of inversion or subject-verb agreement errors.\nTherefore, the correct answer is Option 1.\nComplete Sentence: 'Rarely had one witnessed such blatant disregard for protocol, nor was it so openly tolerated.'\n📌 📌 Additional Information\n\nOption 2: 'one had witnessed, was' is incorrect because it fails to apply inversion after the initial negative adverb 'Rarely'.\nOption 3: 'had one witnessed, were' is incorrect because 'were' is plural and does not agree with the singular subject pronoun 'it'.\nOption 4: 'had witnessed one, were' is incorrect because the subject 'one' must sit between the auxiliary verb 'had' and the main verb 'witnessed', and 'were' disagrees with 'it'."
+    },
+    {
+      "number": 79,
+      "section": "English Comprehension",
+      "section_question_number": 4,
+      "id": "6aeb67d7b1bb12d3749e8ea7",
+      "passage": "",
+      "question": "Choose the correct idiom for the word highlighted in bold.\n\nHe didn't tell me directly, but reading between the lines, I think he is not happy with them.",
+      "options": {
+        "A": "Understanding the hidden or implied meaning.",
+        "B": "Taking words literally as they are written.",
+        "C": "Skipping parts of a text while reading.",
+        "D": "Guessing randomly without any context."
+      },
+      "correct_option": "A",
+      "correct_answer": "Understanding the hidden or implied meaning.",
+      "solution": "The correct answer is Option 1 i.e. Understanding the hidden or implied meaning.\n\n📌 📌 Key Points\n\nThe idiom 'reading between the lines' means looking for or discovering a meaning that is hidden, implied, or not explicitly stated. (छिपा हुआ अर्थ समझना)\n\nExample: Reading between the lines of the email, it was clear that she was planning to resign soon.\n\n'Understanding the hidden or implied meaning' refers to perceiving what is not directly expressed by someone in their words or actions. (निहित या अप्रत्यक्ष अर्थ को समझना)\n\nExample: A skilled diplomat excels at understanding the hidden or implied meaning during tense negotiations.\n\nHence, the phrase that correctly explains the idiom is 'Understanding the hidden or implied meaning.'\n\nTherefore, the correct answer is: Understanding the hidden or implied meaning.\n\n📌 📌 Additional Information\n\nHere are the other options explained along with their Hindi meanings and example sentences:\n\nTaking words literally as they are written (शब्दों का शाब्दिक अर्थ निकालना): Interpreting statements according to their exact primary meaning without understanding metaphorical nuance.\n\nExample: Taking words literally as they are written can often cause confusion when idioms are used.\n\nSkipping parts of a text while reading (पढ़ते समय पाठ के कुछ हिस्सों को छोड़ना): Leaving out portions, lines, or pages instead of reading through completely.\n\nExample: Skipping parts of a text while reading will cause you to miss essential details of the story.\n\nGuessing randomly without any context (बिना किसी संदर्भ के बेतरतीब अंदाज़ा लगाना): Forming an opinion or making an estimate purely by chance without supporting clues.\n\nExample: Guessing randomly without any context rarely yields the right solution to a complex problem."
+    },
+    {
+      "number": 80,
+      "section": "English Comprehension",
+      "section_question_number": 5,
+      "id": "6aeb67d8b8853c661587e390",
+      "passage": "",
+      "question": "Identify the error in the sentence.\n\nYou should write clear so that the reader understands.",
+      "options": {
+        "A": "reader",
+        "B": "clear",
+        "C": "understands",
+        "D": "should"
+      },
+      "correct_option": "B",
+      "correct_answer": "clear",
+      "solution": "The correct answer is Option 2.\n\n📌 📌 Key Points\n\nThe error lies in the word 'clear'.\n\nIn the given sentence, an adverb of manner is needed to modify the verb 'write'.\n\n'Clear' is predominantly an adjective, whereas 'clearly' is the adverb form used to describe the manner in which an action is performed.\n\nTherefore, 'clear' must be replaced with 'clearly' to make the sentence grammatically correct.\n\nTherefore, the correct answer is Option 2.\n\nCorrect Sentence: 'You should write clearly so that the reader understands.'\n\n📌 📌 Additional Information\n\nshould – A modal auxiliary verb indicating advice or recommendation, correctly followed by the base form of the verb ('write').\n\nreader – A singular countable noun functioning correctly as the subject of the subordinate clause.\n\nunderstands – A singular present-tense verb correctly agreeing with the third-person singular subject ('reader')."
+    },
+    {
+      "number": 81,
+      "section": "English Comprehension",
+      "section_question_number": 6,
+      "id": "6aeb67d9407624e33d9f637d",
+      "passage": "",
+      "question": "Which of the given options arranges the following sentences in the most logical sequence to form a meaningful paragraph?\n\n1. Despite their seemingly simple form, jellyfish possess specialized cells called nematocysts that deliver venomous stings to their prey.\n\n2. Scientists continue to study jellyfish to understand their unique regenerative abilities and their potential applications in medicine.\n\n3. The evolutionary history of jellyfish dates back over 500 million years, making them one of the oldest living creatures on Earth.\n\n4. Some species, like the Turritopsis dohrnii, exhibit biological immortality by reverting to their juvenile state after reaching maturity.\n\n5. Their ability to thrive in diverse marine environments has made them a key subject of research in evolutionary biology.",
+      "options": {
+        "A": "4-3-2-1-5",
+        "B": "1-3-4-5-2",
+        "C": "3-1-5-4-2",
+        "D": "2-1-4-3-5"
+      },
+      "correct_option": "C",
+      "correct_answer": "3-1-5-4-2",
+      "solution": "The correct answer is Option 3.\n\n📌 📌 Key Points\n\nThe paragraph logically arranges information about jellyfish, progressing from their ancient origins to their physical adaptations, evolutionary significance, extraordinary regenerative traits, and modern scientific applications.\nSentence 3 is the introductory sentence because it introduces the subject and its deep evolutionary history: The evolutionary history of jellyfish dates back over 500 million years, making them one of the oldest living creatures on Earth.\n\nSentence 1 follows by describing their physical structure and predatory adaptation despite their ancient, simple form: Despite their seemingly simple form, jellyfish possess specialized cells called nematocysts that deliver venomous stings to their prey.\n\nSentence 5 connects to this adaptability, explaining how their survival across diverse environments makes them a focus of evolutionary biology: Their ability to thrive in diverse marine environments has made them a key subject of research in evolutionary biology.\n\nSentence 4 provides a specific example of this biological uniqueness by highlighting a remarkable regenerative adaptation: Some species, like the Turritopsis dohrnii, exhibit biological immortality by reverting to their juvenile state after reaching maturity.\n\nSentence 2 serves as the concluding sentence, linking these unique regenerative abilities to modern medical and scientific research: Scientists continue to study jellyfish to understand their unique regenerative abilities and their potential applications in medicine.\n\nThe correct sequence is 3-1-5-4-2.\n\nCoherent paragraph after rearrangement:\n\nThe evolutionary history of jellyfish dates back over 500 million years, making them one of the oldest living creatures on Earth. Despite their seemingly simple form, jellyfish possess specialized cells called nematocysts that deliver venomous stings to their prey. Their ability to thrive in diverse marine environments has made them a key subject of research in evolutionary biology. Some species, like the Turritopsis dohrnii, exhibit biological immortality by reverting to their juvenile state after reaching maturity. Scientists continue to study jellyfish to understand their unique regenerative abilities and their potential applications in medicine."
+    },
+    {
+      "number": 82,
+      "section": "English Comprehension",
+      "section_question_number": 7,
+      "id": "6aeb67da17b455212c9361ac",
+      "passage": "",
+      "question": "Select the most appropriate antonym of the give word. Peregrinate",
+      "options": {
+        "A": "Wander",
+        "B": "Roam",
+        "C": "Stay",
+        "D": "Travel"
+      },
+      "correct_option": "C",
+      "correct_answer": "Stay",
+      "solution": "The correct answer is Option 3 i.e. Stay.\n\n📌 📌 Key Points\n\nThe word 'Peregrinate' means to travel or wander around from place to place, especially on foot. (भ्रमण करना / यात्रा करना)\n\nExample: He spent the summer peregrinating across the mountains of Europe.\n\n'Stay' means to remain in the same place rather than move away or travel. (ठहरना / रुकना)\n\nExample: They decided to stay at home during the severe winter storm.\n\nHence, we can infer that the opposite of 'Peregrinate' is 'Stay'.\n\nTherefore, the correct answer is: Stay.\n\n📌 📌 Additional Information\n\nHere are the other options explained along with their Hindi meanings and example sentences:\n\nWander (भटकना / घूमना): To walk or move in a leisurely, casual, or aimless way.\n\nExample: We spent the afternoon wandering around the historic city center.\n\nRoam (इधर-उधर घूमना): To move about or travel aimlessly through an area.\n\nExample: Wild cattle roam freely across the plains.\n\nTravel (यात्रा करना): To go from one place to another, typically over a distance of some length.\n\nExample: She loves to travel abroad and experience new cultures."
+    },
+    {
+      "number": 83,
+      "section": "English Comprehension",
+      "section_question_number": 8,
+      "id": "6aeb67db129367d1ff69f64c",
+      "passage": "",
+      "question": "Choose the correct meaning of idiom:\n\nGiving a false colouring to",
+      "options": {
+        "A": "Describing something vividly",
+        "B": "Misrepresenting the facts",
+        "C": "Hiding something completely",
+        "D": "Adding visual detail to a scene"
+      },
+      "correct_option": "B",
+      "correct_answer": "Misrepresenting the facts",
+      "solution": "The correct answer is Option 2 i.e. Misrepresenting the facts.\n\n📌 📌 Key Points\n\nThe idiom 'Giving a false colouring to' means to distort the truth, present something in a misleading light, or misstate the reality of a situation. (गलत रूप प्रस्तुत करना / तथ्यों को तोड़-मरोड़ कर पेश करना)\n\nExample: The opposition accused the minister of giving a false colouring to the economic statistics.\n\n'Misrepresenting the facts' refers to giving an inaccurate, misleading, or deceptive account of what actually happened. (तथ्यों का गलत निरूपण करना)\n\nExample: The lawyer argued that the media was deliberately misrepresenting the facts of the ongoing case.\n\nHence, we can infer that the meaning of the idiom 'Giving a false colouring to' is 'Misrepresenting the facts'.\n\nTherefore, the correct answer is- Misrepresenting the facts.\n\n📌 📌 Additional Information\n\nHere are the other options explained along with their Hindi meanings and example sentences:\n\nDescribing something vividly (किसी बात का सजीव वर्णन करना): Depicting or narrating a scene or experience in a very clear, detailed, and lively manner.\n\nExample: The travel writer excelled at describing something vividly, making readers feel as if they were actually there.\n\nHiding something completely (किसी चीज़ को पूरी तरह छिपाना): Concealing an object or information entirely from view or detection.\n\nExample: He succeeded in hiding something completely until an unexpected audit revealed the truth.\n\nAdding visual detail to a scene (किसी दृश्य में दृश्य विवरण जोड़ना): Including extra graphic or visual elements to embellish a setting or picture.\n\nExample: The painter focused on adding visual detail to a scene to make the countryside look more authentic."
+    },
+    {
+      "number": 84,
+      "section": "English Comprehension",
+      "section_question_number": 9,
+      "id": "6aeb67dc65e1c2b06c1f1414",
+      "passage": "",
+      "question": "Spot the correct spelling of the ear-nose-throat specialty.",
+      "options": {
+        "A": "Otorhinolarynology",
+        "B": "Otorhinolaryngology",
+        "C": "Otorhinolaringology",
+        "D": "Otorrhinolaryngology"
+      },
+      "correct_option": "B",
+      "correct_answer": "Otorhinolaryngology",
+      "solution": "The correct answer is Option (2) i.e. Otorhinolaryngology.\n\n📌 📌 Key Points\n\nThe word Otorhinolaryngology is the correctly spelled term referring to the surgical and medical study and treatment of diseases of the ear, nose, and throat (ENT). (कान, नाक और गले का चिकित्सा विज्ञान)\n\nExample: After suffering from chronic sinus and throat problems, he was referred to a specialist in otorhinolaryngology.\n\nThe term is derived from Greek roots: oto- (ear), rhino- (nose), laryngo- (larynx/throat), and -logy (study). (कर्ण-नासा-कंठ विज्ञान)\n\nExample: Advances in otorhinolaryngology have significantly improved the treatment of severe hearing disorders.\n\nTherefore, the correct answer is- Otorhinolaryngology.\n\n📌 📌 Additional Information\n\nHere are the remaining options explained along with their meanings:\n\nOtorhinolarynology: This is an incorrect spelling because it omits the letter g from the root 'laryng'. (अशुद्ध वर्तनी)\n\nOtorhinolaringology: This is an incorrect spelling because it uses the letter i instead of y in 'laryng-'. (अशुद्ध वर्तनी)\n\nOtorrhinolaryngology: This spelling incorrectly doubles the letter r ('rr') after the prefix 'oto-'. (अशुद्ध वर्तनी)"
+    },
+    {
+      "number": 85,
+      "section": "English Comprehension",
+      "section_question_number": 10,
+      "id": "6aeb67dd734ab29fc0f4555b",
+      "passage": "",
+      "question": "Choose the correct one-word substitute for: 'A person who flatters for personal gain.'",
+      "options": {
+        "A": "Altruist",
+        "B": "Protégé",
+        "C": "Mentor",
+        "D": "Sycophant"
+      },
+      "correct_option": "D",
+      "correct_answer": "Sycophant",
+      "solution": "The correct answer is Option 4 i.e. Sycophant.\n\n📌 📌 Key Points\n\nThe phrase 'A person who flatters for personal gain' describes someone who praises people in authority excessively or behaves obsequiously to win favor or gain advantages. (चापलूस या चापलूसी करने वाला व्यक्ति)\n\nExample: The manager is surrounded by insincere people who constantly praise him just to secure promotions.\n\n'Sycophant' refers to a person who acts obsequiously toward someone important in order to gain an advantage. (चापलूस / खुशामदी)\n\nExample: He was surrounded by sycophants who laughed at every joke he made to remain in his good books.\n\nHence, we can infer that the one-word substitute for 'A person who flatters for personal gain' is 'Sycophant'.\n\nTherefore, the correct answer is- Sycophant.\n\n📌 📌 Additional Information\n\nHere are the other options explained along with their Hindi meanings and example sentences:\n\nAltruist (परोपकारी): A person who shows selfless concern for the well-being of others.\n\nExample: Being an altruist, she donated a significant part of her earnings to charity every year.\n\nProtégé (शागिर्द / आश्रित): A person who is guided and supported by an older and more experienced or influential person.\n\nExample: The young artist was the protégé of a world-famous painter.\n\nMentor (मार्गदर्शक / गुरु): An experienced and trusted adviser who trains or guides someone.\n\nExample: He credited his career success to his university professor who acted as his mentor."
+    },
+    {
+      "number": 86,
+      "section": "English Comprehension",
+      "section_question_number": 11,
+      "id": "6aeb67de48ad21f57edb3dcb",
+      "passage": "",
+      "question": "Choose the correct one-word substitute for: 'Pleasure derived from others' misfortune.\"",
+      "options": {
+        "A": "Antipathy",
+        "B": "Schadenfreude",
+        "C": "Empathy",
+        "D": "Sympathy"
+      },
+      "correct_option": "B",
+      "correct_answer": "Schadenfreude",
+      "solution": "The correct answer is Option 2 i.e. Schadenfreude.\n\n📌 📌 Key Points\n\nThe phrase 'Pleasure derived from others' misfortune' refers to experiencing satisfaction or joy at the troubles, failures, or humiliation of someone else. (दूसरों के दुर्भाग्य पर मिलने वाला आनंद)\n\nExample: Taking delight when an arrogant rival fails is a manifestation of taking pleasure derived from others' misfortune.\n\n'Schadenfreude' is a loanword from German that directly denotes the feeling of enjoyment that comes from seeing or hearing about the troubles or misfortunes of other people. (दूसरों के दुःख या विपत्ति में मिलने वाला सुख / परपीड़ारंजन)\n\nExample: A feeling of schadenfreude kept him watching the downfall of his bitter political rival.\n\nTherefore, the correct answer is: Schadenfreude.\n\n📌 📌 Additional Information\n\nHere are the other options explained along with their Hindi meanings and example sentences:\n\nAntipathy (घृणा / तीव्र अनिच्छा): A deep-seated feeling of aversion or strong dislike towards someone or something.\n\nExample: She has maintained a deep antipathy toward corrupt politicians throughout her career.\n\nEmpathy (सहानुभूति / परानुभूति): The ability to understand and share the feelings, thoughts, and experiences of another person.\n\nExample: Having suffered through poverty herself, the doctor showed great empathy toward her struggling patients.\n\nSympathy (सहानुभूति / हमदर्दी): Feelings of pity and sorrow for someone else's misfortune.\n\nExample: We expressed our heartfelt sympathy to the family after their immense loss."
+    },
+    {
+      "number": 87,
+      "section": "English Comprehension",
+      "section_question_number": 12,
+      "id": "6aeb67dfa9a3c34fdfee950d",
+      "passage": "",
+      "question": "Select the correct option:\n\nNot only ___ the funding, but he also offered strategic guidance.",
+      "options": {
+        "A": "did he provide",
+        "B": "he provided",
+        "C": "he did provide",
+        "D": "had he provided"
+      },
+      "correct_option": "A",
+      "correct_answer": "did he provide",
+      "solution": "The correct answer is 'did he provide'.\n📌 📌 Key Points\n\nWhen a sentence begins with a negative or restrictive adverbial expression like 'Not only', the rule of inversion is applied.\nInversion means placing an auxiliary verb before the subject: Auxiliary verb + Subject + Main verb.\nSince the second clause is in the simple past tense ('offered'), the first clause must also follow the simple past tense structure: 'did' (auxiliary verb) + 'he' (subject) + 'provide' (base form of main verb).\nTherefore, 'did he provide' is the grammatically correct choice.\nTherefore, the correct answer is Option 1.\nComplete Sentence: 'Not only did he provide the funding, but he also offered strategic guidance.'\n📌 📌 Additional Information\n\nOption 2: 'he provided' is incorrect because it lacks the necessary subject-auxiliary inversion required after negative adverbials.\nOption 3: 'he did provide' is incorrect because the auxiliary verb comes after the subject instead of before it.\nOption 4: 'had he provided' is incorrect because the past perfect tense is unnecessary here, as both actions occur in the same past timeframe without one preceding the other."
+    },
+    {
+      "number": 88,
+      "section": "English Comprehension",
+      "section_question_number": 13,
+      "id": "6aeb67e0734ab29fc0f45572",
+      "passage": "",
+      "question": "Find the part of the sentence that contains an error:\n\nAll the equipments (1)/ needed for the installation (2)/ were procured (3)/ well in advance. (4)",
+      "options": {
+        "A": "(1)",
+        "B": "(2)",
+        "C": "(3)",
+        "D": "(4)"
+      },
+      "correct_option": "A",
+      "correct_answer": "(1)",
+      "solution": "The correct answer is Option 1.\n\n📌 📌 Key Points\n\nThe error lies in part (1) of the sentence.\n\nThe word 'equipment' is an uncountable noun and does not have a plural form such as 'equipments'.\n\nUncountable nouns like equipment, furniture, luggage, and information are always used in the singular form.\n\nTherefore, 'equipments' must be replaced with 'equipment' to make the sentence grammatically correct.\n\nTherefore, the correct answer is (1).\n\nCorrect Sentence: 'All the equipment needed for the installation was procured well in advance.'\n\n📌 📌 Additional Information\n\nPart (2): 'needed for the installation' – This is a correct participial phrase qualifying the noun.\n\nPart (3): 'were procured' – While an uncountable noun typically takes a singular verb ('was'), the root noun error in the sentence lies primarily in the non-existent word 'equipments' in part (1). Alternatively, one can say 'All the pieces of equipment were procured'.\n\nPart (4): 'well in advance.' – This adverbial phrase is used correctly to indicate timeliness."
+    },
+    {
+      "number": 89,
+      "section": "English Comprehension",
+      "section_question_number": 14,
+      "id": "6aeb67e1129367d1ff69f670",
+      "passage": "",
+      "question": "Find the part of the sentence that contains an error:\n\nAlthough the results appear encouraging on the surface, (1)/ yet critics remain sceptical of the methods (2)/ employed in gathering and interpreting (3)/ the underlying datasets. (4)",
+      "options": {
+        "A": "(1)",
+        "B": "(2)",
+        "C": "(3)",
+        "D": "(4)"
+      },
+      "correct_option": "B",
+      "correct_answer": "(2)",
+      "solution": "The correct answer is Option 2.\n\n📌 📌 Key Points\n\nThe error lies in part (2) of the sentence due to the redundant use of the conjunction 'yet'.\n\nThe subordinating conjunction 'Although' or 'Even though' introduces a subordinate clause of concession and is traditionally paired with a simple comma (,) rather than 'yet' or 'but'.\n\nUsing both 'Although' and 'yet' creates a conjunction redundancy error in formal standard English. Removing 'yet' restores the correct grammatical structure.\n\nThus, the error is located in part (2) of the sentence.\n\nTherefore, the correct answer is Option 2.\n\nCorrect Sentence: 'Although the results appear encouraging on the surface, critics remain sceptical of the methods employed in gathering and interpreting the underlying datasets.'\n\n📌 📌 Additional Information\n\nPart (1): 'Although the results appear encouraging on the surface,' – Correctly introduces a concession clause.\n\nPart (3): 'employed in gathering and interpreting' – Correctly uses past participle 'employed' modifying 'methods', followed by parallel gerunds 'gathering' and 'interpreting'.\n\nPart (4): 'the underlying datasets.' – Correct noun phrase functioning as the direct object of the gerunds."
+    },
+    {
+      "number": 90,
+      "section": "English Comprehension",
+      "section_question_number": 15,
+      "id": "6aeb67e306f49f4775262c04",
+      "passage": "",
+      "question": "Change the following from active to passive:\n\nWhy did they cancel the meeting?",
+      "options": {
+        "A": "Why have the meeting was cancelled?",
+        "B": "Why was the meeting cancelled?",
+        "C": "Why has the meeting been cancelled?",
+        "D": "Why is the meeting cancelled?"
+      },
+      "correct_option": "B",
+      "correct_answer": "Why was the meeting cancelled?",
+      "solution": "The correct answer is Why was the meeting cancelled?.\n\n📌 📌 Key Points\n\nThe given sentence is an interrogative sentence in the Simple Past Tense: 'Why did they cancel the meeting?'\n\nThe active voice structure for a 'Wh-' question in the simple past tense is:\n\n'Wh-' word + did + Subject + base form of verb (V1) + Object?\n\nWhen converting this structure into passive voice, the rule is:\n\n'Wh-' word + was/were + Subject (original object) + past participle (V3) + (by + agent)?\n\nHere, the meeting becomes the new subject in the passive voice, which is singular and takes the auxiliary verb was.\n\nThe main verb cancel changes to its past participle form, cancelled.\n\nThe agent 'by them' is often omitted because the subject 'they' is vague or indefinite.\n\nApplying the rule: 'Why' + 'was' + 'the meeting' + 'cancelled?'\n\n📌 📌 Additional Information\n\nWhy have the meeting was cancelled?: Grammatically incorrect as two past/auxiliary verb forms ('have' and 'was') are improperly combined.\n\nWhy has the meeting been cancelled?: This represents the passive form of the Present Perfect Tense ('has/have + been + V3'), not the Simple Past Tense.\n\nWhy is the meeting cancelled?: This represents the passive form of the Simple Present Tense ('is/am/are + V3'), altering the original tense of the sentence."
+    },
+    {
+      "number": 91,
+      "section": "English Comprehension",
+      "section_question_number": 16,
+      "id": "6aeb67e4967f264a05f224cb",
+      "passage": "",
+      "question": "Change the following from active to passive:\n\nThe proposal should not have undergone such sweeping modifications.",
+      "options": {
+        "A": "Such modifications should not have been undergone by the proposal.",
+        "B": "The proposal should not be modified so sweepingly.",
+        "C": "The modifications should not have been swept into the proposal.",
+        "D": "The proposal should not have been subjected to sweeping modifications."
+      },
+      "correct_option": "D",
+      "correct_answer": "The proposal should not have been subjected to sweeping modifications.",
+      "solution": "The correct answer is The proposal should not have been subjected to sweeping modifications..\n\n📌 📌 Key Points\n\nThe given sentence is in the active voice: 'The proposal should not have undergone such sweeping modifications.'\n\nThe verb 'undergo' is an intransitive/middle verb in this context that indicates experiencing or enduring a process. In English grammar, verbs of this nature do not form direct passive constructions like 'been undergone by' because they sound unnatural and unidiomatic.\n\nTo transform an idea involving 'undergo' into the passive voice, standard idiomatic English uses an equivalent transitive expression such as 'subject to'.\n\nThe active modal perfect construction 'should not have + V3' (undergone) changes in the passive form to 'should not have been + V3' (subjected to).\n\nTherefore, the grammatically and idiomatically appropriate passive equivalent is: 'The proposal should not have been subjected to sweeping modifications.'\n\n📌 📌 Additional Information\n\nGeneral Rules for Active to Passive Voice Transformation:\n\nModal Verbs: The structure 'modal + have + V3' becomes 'modal + have + been + V3' in the passive voice.\n\nTense Consistency: Option 2 alters the tense from the past modal perfect ('should not have undergone') to the present/simple modal form ('should not be modified'), which alters the intended meaning of the original sentence.\n\nSemantic Distortion: Option 3 distorts the meaning completely by using the phrase 'swept into', which changes the original meaning of 'sweeping' (meaning wide-ranging or extensive) into a literal physical movement."
+    },
+    {
+      "number": 92,
+      "section": "English Comprehension",
+      "section_question_number": 17,
+      "id": "6aeb67e5129367d1ff69f686",
+      "passage": "",
+      "question": "Choose the most suitable option to replace the highlighted part of the sentence:\n\nThe principal was angry upon the students.",
+      "options": {
+        "A": "angry by the students",
+        "B": "angry with the students",
+        "C": "angry/students",
+        "D": "angry on students"
+      },
+      "correct_option": "B",
+      "correct_answer": "angry with the students",
+      "solution": "The correct answer is Option 2.\n\n📌 📌 Key Points\n\nThe adjective angry takes different prepositions depending on whether the object refers to a person or a situation/thing:\n\nAngry with/at someone: Used when expressing anger directed toward a person. For example: He was angry with his brother.\n\nAngry at/about something: Used when expressing anger regarding a situation, decision, or behavior. For example: She was angry about the delay.\n\nIn the given sentence, the anger is directed toward persons (the students), so the correct preposition is with (or at).\n\nThe use of upon or on with 'angry' is grammatically incorrect.\n\nTherefore, the phrase upon the students should be replaced by with the students.\n\nTherefore, the correct answer is Option 2.\n\nCorrect Sentence: The principal was angry with the students.\n\n📌 📌 Additional Information\n\nOption 1 (angry by the students): Incorrect because by denotes an agent in passive voice or a means of action, not the recipient of anger.\n\nOption 3 (angry/students): Incorrect due to improper punctuation and missing preposition and article.\n\nOption 4 (angry on students): Incorrect because on is an erroneous preposition commonly used in colloquial speech instead of with or at."
+    },
+    {
+      "number": 93,
+      "section": "English Comprehension",
+      "section_question_number": 18,
+      "id": "6aeb67e6967f264a05f224e9",
+      "passage": "",
+      "question": "A sentence is provided in indirect speech. From the four given options, choose the one that most accurately conveys the sentence in its corresponding direct speech.\n\nThe captain said that had they practiced more, they might have won the tournament.",
+      "options": {
+        "A": "\"If we practiced more, we might win the tournament,\" said the captain.",
+        "B": "\"Had we practiced more, we might have won the tournament,\" said the captain.",
+        "C": "\"If only we would practice more, we might win,\" said the captain.",
+        "D": "\"Had we been practicing, we might win,\" said the captain."
+      },
+      "correct_option": "B",
+      "correct_answer": "\"Had we practiced more, we might have won the tournament,\" said the captain.",
+      "solution": "The correct answer is Option 2.\n\n📌 📌 Key Points\n\nIndirect Speech: The captain said that had they practiced more, they might have won the tournament.\n\nKey Conversions:\n\nPronoun Change:\n\nThe third-person pronoun 'they' in the indirect statement refers to the captain and his team. When converted into direct speech, it changes back to the first-person plural pronoun 'we'.\n\nConditional Inversion & Tense Retention:\n\nThe structure 'had they practiced more' is an inverted third conditional clause standing for 'if they had practiced more'.\n\nThird conditional clauses (past unreal conditionals involving had + past participle and modal perfects like might have + past participle) remain unchanged in terms of tense structure when converting between direct and indirect speech.\n\nTherefore, 'had they practiced more, they might have won' becomes 'Had we practiced more, we might have won'.\n\nReporting Clause:\n\nThe reporting verb phrase 'The captain said that...' is placed outside the direct quotation marks as 'said the captain.'\n\nPunctuation and Format:\n\nThe spoken words are placed inside quotation marks: 'Had we practiced more, we might have won the tournament,' followed by the reporting clause.\n\nTherefore, the correct answer is Option 2.\n\nCorrect Sentence: 'Had we practiced more, we might have won the tournament,' said the captain.\n\n📌 📌 Additional Information\n\nOption 1: Uses a second conditional form ('If we practiced more, we might win'), which denotes an unreal present/future condition rather than an unfulfilled past condition.\n\nOption 3: Alters the conditional clause to 'If only we would practice more' and changes the result clause to 'we might win', completely shifting the meaning and tense.\n\nOption 4: Uses the past continuous conditional form 'Had we been practicing' paired with 'might win', which distorts both the aspect and tense of the original sentence."
+    },
+    {
+      "number": 94,
+      "section": "English Comprehension",
+      "section_question_number": 19,
+      "id": "6aeb67e76b9ea893f4f2b7ff",
+      "passage": "",
+      "question": "Choose the most appropriate synonym of the underlined word.\n\nThere is an implicit trust between a doctor and their patient.",
+      "options": {
+        "A": "Stated clearly",
+        "B": "Hidden",
+        "C": "Unspoken",
+        "D": "Confusing"
+      },
+      "correct_option": "C",
+      "correct_answer": "Unspoken",
+      "solution": "The correct answer is Option 3 i.e. Unspoken.\n\n📌 📌 Key Points\n\nThe word 'implicit' refers to something suggested though not directly expressed, or understood without being stated openly. (अंतर्निहित / अव्यक्त)\n\nExample: There was an implicit agreement that no one would bring up the argument again.\n\n'Unspoken' refers to something not expressed in speech, but understood implicitly between people. (अनकहा / मौन)\n\nExample: An unspoken understanding existed between the two lifelong friends.\n\nHence, the most appropriate synonym of 'implicit' is 'unspoken'.\n\nTherefore, the correct answer is- Unspoken.\n\n📌 📌 Additional Information\n\nHere are the other options explained along with their Hindi meanings and example sentences:\n\nStated clearly (स्पष्ट रूप से कहा गया / प्रत्यक्ष): Expressed explicitly and directly without any ambiguity.\n\nExample: The terms of the contract were stated clearly to prevent any dispute.\n\nHidden (छिपा हुआ / गुप्त): Kept out of sight or concealed from others.\n\nExample: The pirate buried the treasure in a hidden chamber.\n\nConfusing (भ्रामक / उलझाने वाला): Hard to understand, bewilderment-causing, or unclear.\n\nExample: The road signs were confusing and caused us to take the wrong turn."
+    },
+    {
+      "number": 95,
+      "section": "English Comprehension",
+      "section_question_number": 20,
+      "id": "6aeb67e9de27ef05ce30e683",
+      "passage": "",
+      "question": "In the following question, the first and last parts of the sentence (1 and 6) are given. The rest of the sentence is split into four parts and named P, Q, R, and S. These four parts are not given in their proper order. Read the sentence and find out which of the four combinations is correct.\n\n1. The fundamental right\n\nP. which ensures that every citizen\n\nQ. is a cornerstone\n\nR. to freedom of speech\n\nS. of modern democracy\n\n6.can express their opinions without fear.",
+      "options": {
+        "A": "RQSP",
+        "B": "PQRS",
+        "C": "RPSQ",
+        "D": "SRQP"
+      },
+      "correct_option": "A",
+      "correct_answer": "RQSP",
+      "solution": "The correct answer is RQSP.\n\n📌 📌 Key Points\n\nThe sentence starts with segment 1: 'The fundamental right'. This requires a prepositional complement or subject complement to complete the noun phrase.\n\nPart R ('to freedom of speech') correctly links with 'The fundamental right' to form the complete subject: 'The fundamental right to freedom of speech'.\n\nPart Q ('is a cornerstone') introduces the main verb 'is' followed by the predicate noun 'a cornerstone', establishing the core predicate of the sentence.\n\nPart S ('of modern democracy') acts as a prepositional phrase modifying 'cornerstone', forming the coherent clause: 'is a cornerstone of modern democracy'.\n\nPart P ('which ensures that every citizen') introduces a relative clause modifying the entire concept or the right itself, smoothly transitioning into segment 6 ('can express their opinions without fear.').\n\nCombining these parts in the order R → Q → S → P creates a logically sound and grammatically complete sentence: 'The fundamental right to freedom of speech is a cornerstone of modern democracy which ensures that every citizen can express their opinions without fear.'\n\n📌 📌 Additional Information\n\nFundamental Rights in the Indian Constitution:\n\nArticle 19(1)(a) guarantees the Freedom of speech and expression to all citizens of India.\n\nThis freedom is not absolute and is subject to reasonable restrictions under Article 19(2) on grounds such as sovereignty and integrity of India, security of the state, public order, and decency or morality.\n\nThese rights are enshrined in Part III of the Constitution of India, spanning from Article 12 to Article 35."
+    },
+    {
+      "number": 96,
+      "section": "English Comprehension",
+      "section_question_number": 21,
+      "id": "6aeb67eaf1ea69158d8c27b7",
+      "passage": "Read the passage carefully and answer the questions that follow.\n\nHughie Erskine was charming and generous, but had little money and no successful profession. He wished to marry Laura, yet her father insisted that Hughie must first obtain a respectable income. One day, Hughie visited his friend Alan Trevor, a painter who was completing a portrait of an elderly beggar dressed in torn clothes. The model appeared so weak and miserable that Hughie felt immediate sympathy for him.\n\nWhile Alan briefly left the room, Hughie searched his pockets and found a single gold coin. Although he could scarcely afford to lose it, he placed the coin in the beggar's hand. The old man thanked him with unusual courtesy. Later, Alan informed Hughie that the supposed beggar was Baron Hausberg, one of the wealthiest men in Europe. The baron had deliberately posed as a poor man for the painting.\n\nHughie was deeply embarrassed. He imagined that the millionaire would laugh at his foolish attempt to offer charity. The following morning, however, a representative of the baron arrived with an envelope. It contained a substantial sum of money described as a wedding gift from \"an old beggar.\" The incident reveals the difference between wealth and generosity. Hughie possessed very little, yet he was prepared to share it without expecting recognition or reward. The baron, though rich, valued the sincerity of the act because it had been performed under the belief that he was helpless. Charity offered for public approval may flatter the giver, but compassion shown in private reveals character.",
+      "question": "Why did Laura's father hesitate to approve her marriage to Hughie?",
+      "options": {
+        "A": "He doubted Hughie's ability to remain generous after marriage.",
+        "B": "He disliked Hughie's friendship with the painter Alan Trevor.",
+        "C": "He expected Hughie to establish a respectable source of income.",
+        "D": "He believed Hughie lacked sufficient affection and concern for Laura."
+      },
+      "correct_option": "C",
+      "correct_answer": "He expected Hughie to establish a respectable source of income.",
+      "solution": "The correct answer is Option 3.\n\n📌 📌 Key Points\n\nAccording to the passage, Hughie Erskine wanted to marry Laura, but he 'had little money and no successful profession.'\n\nThe passage directly states: 'He wished to marry Laura, yet her father insisted that Hughie must first obtain a respectable income.'\n\nThis clearly indicates that her father hesitated to give his approval because he expected Hughie to establish a respectable source of income before getting married.\n\nTherefore, the correct answer is Option 3.\n\n📌 📌 Additional Information\n\nOption 1 is incorrect because the passage makes no mention of Laura's father doubting Hughie's generosity.\n\nOption 2 is incorrect because there is no indication that Laura's father had any objection to Hughie's friendship with Alan Trevor.\n\nOption 4 is incorrect because Hughie's affection or concern for Laura was never questioned by her father."
+    },
+    {
+      "number": 97,
+      "section": "English Comprehension",
+      "section_question_number": 22,
+      "id": "6aeb67eb208a150132eb185b",
+      "passage": "Read the passage carefully and answer the questions that follow.\n\nHughie Erskine was charming and generous, but had little money and no successful profession. He wished to marry Laura, yet her father insisted that Hughie must first obtain a respectable income. One day, Hughie visited his friend Alan Trevor, a painter who was completing a portrait of an elderly beggar dressed in torn clothes. The model appeared so weak and miserable that Hughie felt immediate sympathy for him.\n\nWhile Alan briefly left the room, Hughie searched his pockets and found a single gold coin. Although he could scarcely afford to lose it, he placed the coin in the beggar's hand. The old man thanked him with unusual courtesy. Later, Alan informed Hughie that the supposed beggar was Baron Hausberg, one of the wealthiest men in Europe. The baron had deliberately posed as a poor man for the painting.\n\nHughie was deeply embarrassed. He imagined that the millionaire would laugh at his foolish attempt to offer charity. The following morning, however, a representative of the baron arrived with an envelope. It contained a substantial sum of money described as a wedding gift from \"an old beggar.\" The incident reveals the difference between wealth and generosity. Hughie possessed very little, yet he was prepared to share it without expecting recognition or reward. The baron, though rich, valued the sincerity of the act because it had been performed under the belief that he was helpless. Charity offered for public approval may flatter the giver, but compassion shown in private reveals character.",
+      "question": "What prompted Hughie to give the gold coin to the elderly model?",
+      "options": {
+        "A": "The model's apparent suffering immediately awakened Hughie's compassion.",
+        "B": "The model's courteous behaviour suggested that he deserved assistance.",
+        "C": "Alan had asked Hughie to reward the model for posing patiently.",
+        "D": "The model's silence made Hughie believe that payment was expected."
+      },
+      "correct_option": "A",
+      "correct_answer": "The model's apparent suffering immediately awakened Hughie's compassion.",
+      "solution": "The correct answer is Option 1.\n\n📌 📌 Key Points\n\nAccording to the passage, Hughie Erskine saw an elderly beggar model dressed in torn clothes at his friend Alan Trevor's studio.\n\nThe passage explicitly states: \"The model appeared so weak and miserable that Hughie felt immediate sympathy for him.\"\n\nMoved by this deep compassion and pity for the man's condition, Hughie gave him a single gold coin from his pocket despite having little money himself.\n\nTherefore, what prompted Hughie to give the coin was the model's apparent suffering awakening his compassion.\n\nTherefore, the correct answer is Option 1.\n\n📌 📌 Additional Information\n\nOption 2: The model thanked Hughie with courtesy after receiving the coin, not before giving it.\n\nOption 3: Alan never asked Hughie to reward the model; Alan had briefly left the room when Hughie decided on his own to give the coin.\n\nOption 4: Hughie gave the money purely out of heartfelt charity and sympathy, not because the model's silence pressured him into thinking payment was expected."
+    },
+    {
+      "number": 98,
+      "section": "English Comprehension",
+      "section_question_number": 23,
+      "id": "6aeb67ec936fd3491050f3da",
+      "passage": "Read the passage carefully and answer the questions that follow.\n\nHughie Erskine was charming and generous, but had little money and no successful profession. He wished to marry Laura, yet her father insisted that Hughie must first obtain a respectable income. One day, Hughie visited his friend Alan Trevor, a painter who was completing a portrait of an elderly beggar dressed in torn clothes. The model appeared so weak and miserable that Hughie felt immediate sympathy for him.\n\nWhile Alan briefly left the room, Hughie searched his pockets and found a single gold coin. Although he could scarcely afford to lose it, he placed the coin in the beggar's hand. The old man thanked him with unusual courtesy. Later, Alan informed Hughie that the supposed beggar was Baron Hausberg, one of the wealthiest men in Europe. The baron had deliberately posed as a poor man for the painting.\n\nHughie was deeply embarrassed. He imagined that the millionaire would laugh at his foolish attempt to offer charity. The following morning, however, a representative of the baron arrived with an envelope. It contained a substantial sum of money described as a wedding gift from \"an old beggar.\" The incident reveals the difference between wealth and generosity. Hughie possessed very little, yet he was prepared to share it without expecting recognition or reward. The baron, though rich, valued the sincerity of the act because it had been performed under the belief that he was helpless. Charity offered for public approval may flatter the giver, but compassion shown in private reveals character.",
+      "question": "Why did Hughie feel embarrassed after learning the model's true identity?",
+      "options": {
+        "A": "He feared Alan would accuse him of interrupting the portrait session.",
+        "B": "He realised that Laura’s father might hear about his impulsive behaviour.",
+        "C": "He regretted giving away money that he urgently needed for marriage.",
+        "D": "He thought the wealthy baron might ridicule his misplaced act of charity."
+      },
+      "correct_option": "D",
+      "correct_answer": "He thought the wealthy baron might ridicule his misplaced act of charity.",
+      "solution": "The correct answer is Option 4.\n\n📌 📌 Key Points\n\nAccording to the passage, after Alan informed Hughie that the beggar was actually Baron Hausberg, one of the wealthiest men in Europe, ‘Hughie was deeply embarrassed. He imagined that the millionaire would laugh at his foolish attempt to offer charity.’\n\nThis clearly indicates that Hughie felt embarrassed because he thought the wealthy baron might ridicule his misplaced act of charity.\n\nTherefore, Option 4 directly matches the explicit reason stated in the text.\n\nTherefore, the correct answer is Option 4.\n\n📌 📌 Additional Information\n\nOption 1: Incorrect because Hughie gave the coin when Alan had briefly left the room, and there is no mention of fear regarding interrupting the portrait session.\n\nOption 2: Incorrect as the passage does not mention any concern about Laura’s father hearing about the incident.\n\nOption 3: Incorrect because Hughie was not primarily regretting the loss of his coin, but rather felt foolish that he had offered charity to one of the richest men in Europe."
+    },
+    {
+      "number": 99,
+      "section": "English Comprehension",
+      "section_question_number": 24,
+      "id": "6aeb67ee06f49f4775262c49",
+      "passage": "Read the passage carefully and answer the questions that follow.\n\nHughie Erskine was charming and generous, but had little money and no successful profession. He wished to marry Laura, yet her father insisted that Hughie must first obtain a respectable income. One day, Hughie visited his friend Alan Trevor, a painter who was completing a portrait of an elderly beggar dressed in torn clothes. The model appeared so weak and miserable that Hughie felt immediate sympathy for him.\n\nWhile Alan briefly left the room, Hughie searched his pockets and found a single gold coin. Although he could scarcely afford to lose it, he placed the coin in the beggar's hand. The old man thanked him with unusual courtesy. Later, Alan informed Hughie that the supposed beggar was Baron Hausberg, one of the wealthiest men in Europe. The baron had deliberately posed as a poor man for the painting.\n\nHughie was deeply embarrassed. He imagined that the millionaire would laugh at his foolish attempt to offer charity. The following morning, however, a representative of the baron arrived with an envelope. It contained a substantial sum of money described as a wedding gift from \"an old beggar.\" The incident reveals the difference between wealth and generosity. Hughie possessed very little, yet he was prepared to share it without expecting recognition or reward. The baron, though rich, valued the sincerity of the act because it had been performed under the belief that he was helpless. Charity offered for public approval may flatter the giver, but compassion shown in private reveals character.",
+      "question": "What made Hughie’s gift especially meaningful to Baron Hausberg?",
+      "options": {
+        "A": "Hughie offered it despite knowing that the baron was testing him.",
+        "B": "Hughie intended it to strengthen his friendship with Alan Trevor.",
+        "C": "Hughie gave it privately while believing the recipient was helpless.",
+        "D": "Hughie expected the recipient to repay him after recovering financially."
+      },
+      "correct_option": "C",
+      "correct_answer": "Hughie gave it privately while believing the recipient was helpless.",
+      "solution": "The correct answer is Option 3.\n\n📌 📌 Key Points\n\nAccording to the passage, Baron Hausberg valued the gesture because it was genuine and performed out of pure sympathy without any hidden motives.\n\nThe passage directly states: 'The baron, though rich, valued the sincerity of the act because it had been performed under the belief that he was helpless.'\n\nFurthermore, it emphasizes that 'compassion shown in private reveals character,' highlighting that Hughie gave the coin quietly when Alan left the room, expecting nothing in return.\n\nThus, the gift was uniquely meaningful because Hughie gave it privately while believing the recipient was helpless.\n\nTherefore, the correct answer is Option 3.\n\n📌 📌 Additional Information\n\nOption 1 is incorrect because Hughie had no idea the beggar was Baron Hausberg posing for a portrait until Alan informed him later.\n\nOption 2 is incorrect because Hughie gave the coin while Alan had briefly left the room, driven solely by pity for the old man, not to impress or strengthen his friendship with Alan.\n\nOption 4 is incorrect because Hughie shared his last coin 'without expecting recognition or reward' or any repayment."
+    },
+    {
+      "number": 100,
+      "section": "English Comprehension",
+      "section_question_number": 25,
+      "id": "6aeb67ef55301f09a8fa9398",
+      "passage": "Read the passage carefully and answer the questions that follow.\n\nHughie Erskine was charming and generous, but had little money and no successful profession. He wished to marry Laura, yet her father insisted that Hughie must first obtain a respectable income. One day, Hughie visited his friend Alan Trevor, a painter who was completing a portrait of an elderly beggar dressed in torn clothes. The model appeared so weak and miserable that Hughie felt immediate sympathy for him.\n\nWhile Alan briefly left the room, Hughie searched his pockets and found a single gold coin. Although he could scarcely afford to lose it, he placed the coin in the beggar's hand. The old man thanked him with unusual courtesy. Later, Alan informed Hughie that the supposed beggar was Baron Hausberg, one of the wealthiest men in Europe. The baron had deliberately posed as a poor man for the painting.\n\nHughie was deeply embarrassed. He imagined that the millionaire would laugh at his foolish attempt to offer charity. The following morning, however, a representative of the baron arrived with an envelope. It contained a substantial sum of money described as a wedding gift from \"an old beggar.\" The incident reveals the difference between wealth and generosity. Hughie possessed very little, yet he was prepared to share it without expecting recognition or reward. The baron, though rich, valued the sincerity of the act because it had been performed under the belief that he was helpless. Charity offered for public approval may flatter the giver, but compassion shown in private reveals character.",
+      "question": "Which inference best explains the contrast between Hughie's coin and the baron's wedding gift?",
+      "options": {
+        "A": "The coin represents financial carelessness, whereas the gift represents calculated generosity.",
+        "B": "The coin is given in ignorance, whereas the gift is given to display the baron's wealth.",
+        "C": "The coin exposes Hughie's poor judgment, whereas the gift corrects his misunderstanding.",
+        "D": "The coin reveals generosity through sacrifice, whereas the gift recognises that moral quality."
+      },
+      "correct_option": "D",
+      "correct_answer": "The coin reveals generosity through sacrifice, whereas the gift recognises that moral quality.",
+      "solution": "The correct answer is Option 4.\n\n📌 📌 Key Points\n\nThe passage notes that although Hughie 'could scarcely afford to lose it', he gave his only gold coin because of genuine sympathy, demonstrating generosity through personal sacrifice.\n\nIt further explains that 'Hughie possessed very little, yet he was prepared to share it without expecting recognition or reward'.\n\nThe baron sends a substantial wedding gift because he 'valued the sincerity of the act', showing that the gift serves to recognise and honour that moral quality.\n\nTherefore, the contrast highlights that Hughie's small coin represented heartfelt sacrifice, whereas the baron's large gift was an acknowledgment and reward of Hughie's noble character.\n\nTherefore, the correct answer is Option 4.\n\n📌 📌 Additional Information\n\nOption 1 is incorrect because Hughie's act is framed as genuine compassion rather than mere 'financial carelessness', and the baron's gift was born out of appreciation rather than cold 'calculated generosity'.\n\nOption 2 is incorrect because the baron sent the gift as a wedding present in appreciation of sincerity, not to ostentatiously 'display his wealth'.\n\nOption 3 is incorrect because Hughie's act is celebrated as a virtue of character rather than condemned as 'poor judgment'."
+    }
+  ]
+}
