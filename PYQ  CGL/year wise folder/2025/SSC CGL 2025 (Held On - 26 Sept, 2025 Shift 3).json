@@ -196,12 +196,12 @@
         "qNum": 5,
         "subjectId": "reasoning",
         "chapterId": "mathematical-operations-logic",
-        "topicId": "matching-word-formation",
-        "microTopicId": "rea-misc",
+        "topicId": "math-operators",
+        "microTopicId": "math-bodmas-equation",
         "chapterName": "Mathematical Operations & Logic",
-        "topicName": "Matching & Word Formation",
-        "microTopicName": "Other / Unclassified Reasoning",
-        "format": "standard",
+        "topicName": "Mathematical Operations",
+        "microTopicName": "Direct Operator Substitution & BODMAS",
+        "format": "equation-balance",
         "exam": {
           "year": 2025,
           "shiftLabel": "26 Sept 2025 · Shift 3",
@@ -210,7 +210,7 @@
         },
         "tagging": {
           "method": "rules-engine-v2",
-          "confidence": 0.4
+          "confidence": 0.9
         }
       }
     },
@@ -238,11 +238,11 @@
         "subjectId": "reasoning",
         "chapterId": "mathematical-operations-logic",
         "topicId": "matching-word-formation",
-        "microTopicId": "rea-misc",
+        "microTopicId": "rea-matching",
         "chapterName": "Mathematical Operations & Logic",
         "topicName": "Matching & Word Formation",
-        "microTopicName": "Other / Unclassified Reasoning",
-        "format": "standard",
+        "microTopicName": "Address, Symbol & Similarity Matching",
+        "format": "matching",
         "exam": {
           "year": 2025,
           "shiftLabel": "26 Sept 2025 · Shift 3",
@@ -251,7 +251,7 @@
         },
         "tagging": {
           "method": "rules-engine-v2",
-          "confidence": 0.4
+          "confidence": 0.9
         }
       }
     },
@@ -893,12 +893,12 @@
         "qNum": 22,
         "subjectId": "reasoning",
         "chapterId": "mathematical-operations-logic",
-        "topicId": "matching-word-formation",
-        "microTopicId": "rea-misc",
+        "topicId": "critical-reasoning",
+        "microTopicId": "crit-situation-decision",
         "chapterName": "Mathematical Operations & Logic",
-        "topicName": "Matching & Word Formation",
-        "microTopicName": "Other / Unclassified Reasoning",
-        "format": "standard",
+        "topicName": "Critical Reasoning",
+        "microTopicName": "Situation, Conditions & Decision Making",
+        "format": "deductive-statements",
         "exam": {
           "year": 2025,
           "shiftLabel": "26 Sept 2025 · Shift 3",
@@ -907,7 +907,7 @@
         },
         "tagging": {
           "method": "rules-engine-v2",
-          "confidence": 0.4
+          "confidence": 0.9
         }
       }
     },
@@ -3106,13 +3106,13 @@
         "mockNum": 45,
         "qNum": 76,
         "subjectId": "english",
-        "chapterId": "discourse-comprehension",
-        "topicId": "reading-comprehension",
-        "microTopicId": "eng-rc-factual",
-        "chapterName": "Discourse & Reading",
-        "topicName": "Reading Comprehension",
-        "microTopicName": "Direct Fact & Detail Retrieval",
-        "format": "reading-comprehension",
+        "chapterId": "grammar-rules",
+        "topicId": "tenses-conditionals",
+        "microTopicId": "eng-tense-perfect-past",
+        "chapterName": "Grammar Rules",
+        "topicName": "Tenses & Conditionals",
+        "microTopicName": "Present/Past Perfect vs Simple Past",
+        "format": "spotting-error",
         "exam": {
           "year": 2025,
           "shiftLabel": "26 Sept 2025 · Shift 3",

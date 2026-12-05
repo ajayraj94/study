@@ -30,7 +30,7 @@ export function classifyEnglish({ stem = "", options = {}, passage = "" } = {}) 
   const out = (id, format, confidence = 0.9) => ({ microTopicId: id, format, confidence });
 
   // 1. Sentence rearrangement
-  if (has(s, /\brearrange|jumbled|coherent paragraph|correct (order|sequence)|logical passage|proper sequence\b/))
+  if (has(s, /\brearrange|jumbled|coherent paragraph|correct (order|sequence)|logical passage|proper sequence|arranges? the following|first and last parts|most logical sequence/))
     return out("eng-jumble-mandatory-pairs", "para-jumble");
 
   // 2. Narration
@@ -48,7 +48,7 @@ export function classifyEnglish({ stem = "", options = {}, passage = "" } = {}) 
   }
 
   // 4. Error spotting / sentence correction
-  if (has(s, /contains? (an )?error|part of the sentence.*error|spot the error|grammatical error|error in the sentence|find the (part|error)|identify the (segment|part)|incorrect(ly)? (part|segment|word)/)) {
+  if (has(s, /contains? (an? )?[a-z"' ]{0,25}error|part of the sentence.*error|spot the error|grammatical error|error in the sentence|find the (part|error)|identify the (segment|part)|incorrect(ly)? (part|segment|word)|divided into four (parts|segments)|grammatically sound/)) {
     if (has(s, /subject[- ]verb|singular|plural|each of|every|neither|either|along with|as well as|one of|number of/)) return out("eng-sva-singular-plural", "spotting-error");
     if (has(s, /tense|since|has been|had been|yesterday|last (year|month|week|night)|ago|already/)) return out("eng-tense-perfect-past", "spotting-error");
     if (has(s, /preposition|phrasal/)) return out("eng-prep-fixed", "spotting-error");
@@ -58,7 +58,7 @@ export function classifyEnglish({ stem = "", options = {}, passage = "" } = {}) 
   }
 
   // 5. Sentence improvement / substitution
-  if (has(s, /improve|replace the (highlighted|underlined)|most suitable option to replace|substitute the (highlighted|underlined)|sentence improvement/)) {
+  if (has(s, /improve|replace the (highlighted|underlined)|most suitable option to replace|substitute the (highlighted|underlined)|sentence improvement|corrects? the (highlighted|underlined)/)) {
     if (has(s, /not only|either|neither|both|rather than|as well as|no sooner/)) return out("eng-modifiers-conjunctions", "spotting-error");
     if (has(s, /\b(has|have|had)\b.*\b(been|since|for)\b|tense/)) return out("eng-tense-perfect-past", "spotting-error");
     if (optHasPreposition) return out("eng-prep-fixed", "spotting-error");
@@ -81,7 +81,7 @@ export function classifyEnglish({ stem = "", options = {}, passage = "" } = {}) 
   }
 
   // 8. Spelling
-  if (has(s, /spell|misspelt|misspelled|correctly spelt|correct spelling|correctly spelled/))
+  if (has(s, /spell|spelt|misspelt|misspelled|correctly spelt|correct spelling|correctly spelled/))
     return out("eng-spell-double-consonant", "spelling");
 
   // 9. Synonym / antonym
@@ -89,6 +89,11 @@ export function classifyEnglish({ stem = "", options = {}, passage = "" } = {}) 
     return out("eng-vocab-synonym", "synonym");
   if (has(s, /antonym|opposite (in )?meaning|most opposite|contrary meaning/))
     return out("eng-vocab-antonym", "antonym");
+
+  // 9b. Grammar concept identification inside a passage set
+  // ("Identify the correct tense used in the sentence", options are tense names)
+  if (has(s, /identify the (correct )?tense|tense used in the sentence|which tense/))
+    return out("eng-tense-perfect-past", "spotting-error");
 
   // 10. Cloze test (passage with numbered blanks)
   if (hasPassage && has(s, /blank|fill in|\(1\)|choose the (most )?appropriate word/))

@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "updatedAt": "2026-11-07T08:16:47.207Z",
+  "updatedAt": "2026-12-03T07:15:17.406Z",
   "description": "SSC CGL 4-Tier Master Syllabus Taxonomy with Lowest Micro-Topic Granularity",
   "subjects": [
     {
@@ -324,6 +324,20 @@
               ]
             },
             {
+              "id": "figure-classification-counting",
+              "name": "Figure Classification & Counting",
+              "microTopics": [
+                {
+                  "id": "nv-figure-odd-one",
+                  "name": "Figure Odd One Out (Non-Verbal)"
+                },
+                {
+                  "id": "nv-figure-counting",
+                  "name": "Counting Triangles, Squares & Shapes"
+                }
+              ]
+            },
+            {
               "id": "cubes-dice",
               "name": "Cubes & Dice",
               "microTopics": [
@@ -358,6 +372,10 @@
                 {
                   "id": "math-bodmas-equation",
                   "name": "Direct Operator Substitution & BODMAS"
+                },
+                {
+                  "id": "math-number-matrix",
+                  "name": "Number Matrix & Row/Column Pattern"
                 }
               ]
             },
@@ -386,6 +404,10 @@
                 {
                   "id": "crit-statement-assumption",
                   "name": "Statement & Assumptions"
+                },
+                {
+                  "id": "crit-situation-decision",
+                  "name": "Situation, Conditions & Decision Making"
                 }
               ]
             },

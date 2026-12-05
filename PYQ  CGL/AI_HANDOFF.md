@@ -18,7 +18,8 @@ status, SRS, and a 7-day timetable.
 
 There are exactly **4 sections** in SSC CGL Tier-1: Reasoning (Q1–25, 25 Qs),
 General Awareness (Q26–50, 25 Qs), Quantitative Aptitude (Q51–75, 25 Qs),
-English (Q76–100, 25 Qs). 4 sections × 25 Qs × 45 shifts = **4500 questions**.
+English (Q76–100, 25 Qs). 4 sections × 25 Qs × 45 shifts = **4500 questions** per 45-shift year.
+The index now holds 2025 (45 shifts) + 2024 (36) + 2026 (53) = **13400 questions**.
 If someone asks "why only 4 sections", that is correct by exam design — the problem is
 always *content* (wrong tags), never the section count.
 
@@ -74,7 +75,7 @@ The old `build-questions-bank.mjs` helper was **deleted on 7 Nov 2026**: it wrot
 `tags-index-compact.js` plus the user's own file upload — there is no bank step to run.
 
 Expected output of `tag-questions.mjs`:
-`Successfully generated tags-index.json. Total questions processed: 4500 across 45 shifts.`
+`Successfully generated tags-index.json. Total questions processed: 13400 across 134 shifts.`
 
 After any data change remind the user to hard-reload (`Ctrl+F5`) — the browser caches
 `tags-index-compact.js` and `timetable-data.js`, and stale cache has already caused at
@@ -269,12 +270,14 @@ rm -f tools/_bundle_check.mjs
 ## 8. Baseline numbers (current state — compare after any change)
 
 ```
-Total questions 4500 | 45 shifts | 1125 per subject
+Total questions 13400 | 134 shifts (2025: 45, 2024: 36, 2026: 53)
 
-reasoning  n=1125  chapters=6  biggest: rea-misc=236 (21.0%)  <- main outstanding work
-quant      n=1125  chapters=13 biggest: mens-circle-sector=80
-english    n=1125  chapters=4  biggest: eng-modifiers-conjunctions=140
-ga         n=1125  chapters=6  biggest: ga-ca-sports-awards=77, misc=5
+Per year: 2025 = 1125/subject | 2024 = 900/subject | 2026 = 1325/subject
+
+reasoning  2025 rea-misc=197 (17.5%) | 2024 =67 (7.4%)  | 2026 =234 (17.7%)
+quant      biggest 2026 num-surds-indices=122 (9.1%) | misc 2026 = 76
+english    biggest 2026 eng-jumble-mandatory-pairs=174 (13.1%) | misc 2026 = 17
+ga         biggest 2026 ga-ca-sports-awards=73 (5.5%) | misc 2026 = 17
 
 GA chapters: Static GK 340 | History & Culture 281 | Polity 157
              Economy 138 | Geography 131 | Science 78
@@ -290,7 +293,11 @@ misses. English/Quant/GA fallbacks are small (0 / 75 / 5).
 
 ## 9. When 2024 / 2023 papers are uploaded
 
-The code currently assumes one year in two places:
+**Status 3 Dec 2026: 2026 papers are already integrated.** `tools/tag-questions.mjs`
+loops `const YEARS = ["2025", "2024", "2026"]` (append new years at the end so M1–M134
+stay stable) and the app derives its year list from `SSC_TAGS_INDEX.shifts`, so no app
+edit is needed. The steps below are the historical procedure and are kept for context.
+The old code assumed one year in two places:
 
 1. `tools/tag-questions.mjs` → `const dir2025 = path.resolve("2025")` (hardcoded folder)
    and `q.meta.exam.year: 2025` (hardcoded literal).

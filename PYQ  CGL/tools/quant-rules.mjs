@@ -19,7 +19,7 @@ export function classifyQuant({ stem = "", options = {} } = {}) {
   const out = (id, format, confidence = 0.9) => ({ microTopicId: id, format, confidence });
 
   // 1. Data Interpretation
-  if (has(s, /table|bar graph|bar chart|pie chart|line graph|line chart|study the (following|given)|data interpretation|given below.*(table|chart|graph)/))
+  if (has(s, /table|bar graph|bar chart|pie chart|line graph|line chart|histogram|ogive|frequency polygon|study the (following|given)|data interpretation|given below.*(table|chart|graph)/))
     return out(has(s, /pie/) ? "di-pie-chart" : has(s, /bar/) ? "di-bar-graph" : has(s, /line/) ? "di-line-graph" : "di-table-chart", "data-interpretation");
 
   // 2. Fractions ordering

@@ -242,13 +242,13 @@
         "mockNum": 15,
         "qNum": 6,
         "subjectId": "reasoning",
-        "chapterId": "mathematical-operations-logic",
-        "topicId": "matching-word-formation",
-        "microTopicId": "rea-misc",
-        "chapterName": "Mathematical Operations & Logic",
-        "topicName": "Matching & Word Formation",
-        "microTopicName": "Other / Unclassified Reasoning",
-        "format": "standard",
+        "chapterId": "non-verbal-reasoning",
+        "topicId": "figure-completion-embedded",
+        "microTopicId": "nv-pattern-complete",
+        "chapterName": "Non-Verbal Reasoning",
+        "topicName": "Embedded Figures & Pattern Completion",
+        "microTopicName": "Matrix / Incomplete Pattern Fill",
+        "format": "figure-series",
         "exam": {
           "year": 2025,
           "shiftLabel": "16 Sept 2025 · Shift 3",
@@ -257,7 +257,7 @@
         },
         "tagging": {
           "method": "rules-engine-v2",
-          "confidence": 0.4
+          "confidence": 0.9
         }
       }
     },
@@ -496,11 +496,11 @@
         "subjectId": "reasoning",
         "chapterId": "mathematical-operations-logic",
         "topicId": "matching-word-formation",
-        "microTopicId": "rea-misc",
+        "microTopicId": "rea-word-formation",
         "chapterName": "Mathematical Operations & Logic",
         "topicName": "Matching & Word Formation",
-        "microTopicName": "Other / Unclassified Reasoning",
-        "format": "standard",
+        "microTopicName": "Word Formation & Jumbled Letters",
+        "format": "word-formation",
         "exam": {
           "year": 2025,
           "shiftLabel": "16 Sept 2025 · Shift 3",
@@ -509,7 +509,7 @@
         },
         "tagging": {
           "method": "rules-engine-v2",
-          "confidence": 0.4
+          "confidence": 0.9
         }
       }
     },

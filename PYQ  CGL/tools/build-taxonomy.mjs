@@ -189,6 +189,14 @@ const TAXONOMY = {
               ]
             },
             {
+              id: "figure-classification-counting",
+              name: "Figure Classification & Counting",
+              microTopics: [
+                { id: "nv-figure-odd-one", name: "Figure Odd One Out (Non-Verbal)" },
+                { id: "nv-figure-counting", name: "Counting Triangles, Squares & Shapes" }
+              ]
+            },
+            {
               id: "cubes-dice",
               name: "Cubes & Dice",
               microTopics: [
@@ -208,7 +216,8 @@ const TAXONOMY = {
               microTopics: [
                 { id: "math-sign-interchange", name: "Interchanging Signs (+ and ×)" },
                 { id: "math-num-interchange", name: "Interchanging Numbers to Balance Equation" },
-                { id: "math-bodmas-equation", name: "Direct Operator Substitution & BODMAS" }
+                { id: "math-bodmas-equation", name: "Direct Operator Substitution & BODMAS" },
+                { id: "math-number-matrix", name: "Number Matrix & Row/Column Pattern" }
               ]
             },
             {
@@ -224,7 +233,8 @@ const TAXONOMY = {
               name: "Critical Reasoning",
               microTopics: [
                 { id: "crit-statement-conclusion", name: "Statement & Conclusions" },
-                { id: "crit-statement-assumption", name: "Statement & Assumptions" }
+                { id: "crit-statement-assumption", name: "Statement & Assumptions" },
+                { id: "crit-situation-decision", name: "Situation, Conditions & Decision Making" }
               ]
             },
             {

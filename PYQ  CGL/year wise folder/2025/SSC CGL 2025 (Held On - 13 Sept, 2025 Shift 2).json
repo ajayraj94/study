@@ -326,13 +326,13 @@
         "mockNum": 5,
         "qNum": 8,
         "subjectId": "reasoning",
-        "chapterId": "mathematical-operations-logic",
-        "topicId": "matching-word-formation",
-        "microTopicId": "rea-misc",
-        "chapterName": "Mathematical Operations & Logic",
-        "topicName": "Matching & Word Formation",
-        "microTopicName": "Other / Unclassified Reasoning",
-        "format": "standard",
+        "chapterId": "non-verbal-reasoning",
+        "topicId": "figure-completion-embedded",
+        "microTopicId": "nv-pattern-complete",
+        "chapterName": "Non-Verbal Reasoning",
+        "topicName": "Embedded Figures & Pattern Completion",
+        "microTopicName": "Matrix / Incomplete Pattern Fill",
+        "format": "figure-series",
         "exam": {
           "year": 2025,
           "shiftLabel": "13 Sept 2025 · Shift 2",
@@ -341,7 +341,7 @@
         },
         "tagging": {
           "method": "rules-engine-v2",
-          "confidence": 0.4
+          "confidence": 0.9
         }
       }
     },

@@ -113,13 +113,13 @@
         "mockNum": 78,
         "qNum": 3,
         "subjectId": "reasoning",
-        "chapterId": "mathematical-operations-logic",
-        "topicId": "matching-word-formation",
-        "microTopicId": "rea-misc",
-        "chapterName": "Mathematical Operations & Logic",
-        "topicName": "Matching & Word Formation",
-        "microTopicName": "Other / Unclassified Reasoning",
-        "format": "standard",
+        "chapterId": "non-verbal-reasoning",
+        "topicId": "figure-classification-counting",
+        "microTopicId": "nv-figure-counting",
+        "chapterName": "Non-Verbal Reasoning",
+        "topicName": "Figure Classification & Counting",
+        "microTopicName": "Counting Triangles, Squares & Shapes",
+        "format": "figure-counting",
         "exam": {
           "year": 2024,
           "shiftLabel": "25 Sept 2024 · Shift 3",
@@ -128,7 +128,7 @@
         },
         "tagging": {
           "method": "rules-engine-v2",
-          "confidence": 0.4
+          "confidence": 0.9
         }
       }
     },
@@ -892,13 +892,13 @@
         "mockNum": 78,
         "qNum": 22,
         "subjectId": "reasoning",
-        "chapterId": "mathematical-operations-logic",
-        "topicId": "matching-word-formation",
-        "microTopicId": "rea-misc",
-        "chapterName": "Mathematical Operations & Logic",
-        "topicName": "Matching & Word Formation",
-        "microTopicName": "Other / Unclassified Reasoning",
-        "format": "standard",
+        "chapterId": "analogy-classification",
+        "topicId": "classification-odd-one",
+        "microTopicId": "odd-number",
+        "chapterName": "Analogy & Classification",
+        "topicName": "Odd One Out (Classification)",
+        "microTopicName": "Number Classification (Prime, Square, Divisibility)",
+        "format": "odd-one-out",
         "exam": {
           "year": 2024,
           "shiftLabel": "25 Sept 2024 · Shift 3",
@@ -907,7 +907,7 @@
         },
         "tagging": {
           "method": "rules-engine-v2",
-          "confidence": 0.4
+          "confidence": 0.9
         }
       }
     },
@@ -3885,13 +3885,13 @@
         "mockNum": 78,
         "qNum": 95,
         "subjectId": "english",
-        "chapterId": "vocabulary",
-        "topicId": "spelling-check",
-        "microTopicId": "eng-spell-double-consonant",
-        "chapterName": "Vocabulary",
-        "topicName": "Spelling Correction",
-        "microTopicName": "Double Letters & Confusing Vowels",
-        "format": "spelling",
+        "chapterId": "grammar-rules",
+        "topicId": "parts-of-speech",
+        "microTopicId": "eng-modifiers-conjunctions",
+        "chapterName": "Grammar Rules",
+        "topicName": "Parts of Speech & Modifiers",
+        "microTopicName": "Correlative Conjunctions, Adjective vs Adverb",
+        "format": "spotting-error",
         "exam": {
           "year": 2024,
           "shiftLabel": "25 Sept 2024 · Shift 3",

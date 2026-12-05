@@ -318,13 +318,13 @@
         "mockNum": 69,
         "qNum": 8,
         "subjectId": "reasoning",
-        "chapterId": "mathematical-operations-logic",
-        "topicId": "matching-word-formation",
-        "microTopicId": "rea-misc",
-        "chapterName": "Mathematical Operations & Logic",
-        "topicName": "Matching & Word Formation",
-        "microTopicName": "Other / Unclassified Reasoning",
-        "format": "standard",
+        "chapterId": "non-verbal-reasoning",
+        "topicId": "figure-classification-counting",
+        "microTopicId": "nv-figure-counting",
+        "chapterName": "Non-Verbal Reasoning",
+        "topicName": "Figure Classification & Counting",
+        "microTopicName": "Counting Triangles, Squares & Shapes",
+        "format": "figure-counting",
         "exam": {
           "year": 2024,
           "shiftLabel": "19 Sept 2024 · Shift 3",
@@ -333,7 +333,7 @@
         },
         "tagging": {
           "method": "rules-engine-v2",
-          "confidence": 0.4
+          "confidence": 0.9
         }
       }
     },
@@ -688,12 +688,12 @@
         "qNum": 17,
         "subjectId": "reasoning",
         "chapterId": "mathematical-operations-logic",
-        "topicId": "matching-word-formation",
-        "microTopicId": "rea-misc",
+        "topicId": "venn-diagrams",
+        "microTopicId": "venn-geometric-overlap",
         "chapterName": "Mathematical Operations & Logic",
-        "topicName": "Matching & Word Formation",
-        "microTopicName": "Other / Unclassified Reasoning",
-        "format": "standard",
+        "topicName": "Venn Diagrams",
+        "microTopicName": "3-Circle Geometric Overlap (DI / Count)",
+        "format": "venn-count",
         "exam": {
           "year": 2024,
           "shiftLabel": "19 Sept 2024 · Shift 3",
@@ -702,7 +702,7 @@
         },
         "tagging": {
           "method": "rules-engine-v2",
-          "confidence": 0.4
+          "confidence": 0.9
         }
       }
     },

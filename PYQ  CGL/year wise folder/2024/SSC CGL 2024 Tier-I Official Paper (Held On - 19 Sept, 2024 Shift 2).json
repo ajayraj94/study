@@ -893,12 +893,12 @@
         "qNum": 22,
         "subjectId": "reasoning",
         "chapterId": "mathematical-operations-logic",
-        "topicId": "matching-word-formation",
-        "microTopicId": "rea-misc",
+        "topicId": "math-operators",
+        "microTopicId": "math-bodmas-equation",
         "chapterName": "Mathematical Operations & Logic",
-        "topicName": "Matching & Word Formation",
-        "microTopicName": "Other / Unclassified Reasoning",
-        "format": "standard",
+        "topicName": "Mathematical Operations",
+        "microTopicName": "Direct Operator Substitution & BODMAS",
+        "format": "equation-balance",
         "exam": {
           "year": 2024,
           "shiftLabel": "19 Sept 2024 · Shift 2",
@@ -907,7 +907,7 @@
         },
         "tagging": {
           "method": "rules-engine-v2",
-          "confidence": 0.4
+          "confidence": 0.9
         }
       }
     },

@@ -2,9 +2,9 @@
 <html lang="en"><head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Speed Booster — Quant Mock &amp; Practice</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
-    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+    <title>Speed Booster — Mock Sets, Revision &amp; 6-Month Plan</title>
+    <link rel="stylesheet" href="katex/katex.min.css">
+    <script src="katex/katex.min.js"></script>
     <script src="timetable-data.js"></script>
 <script>
 window.SSC_SPEED_BOOSTER = {
@@ -535,7 +535,7 @@ window.SSC_SPEED_BOOSTER = {
     "M19-Q23": {"key": "M19-Q23", "mockNum": 19, "qNum": 23, "year": "Speed Booster", "shift": "Speed Booster · Mock 19", "sectionId": "quant", "chapterId": "arithmetic-speed-distance", "chapterName": "Speed, Time & Distance", "question": "Three students of class VII participated in a race during a school sports day. In a 0.5 km race, A wins the race with B by 50 m, and in a 300 m race, B beats C by 50 m. Then in the race of 1 km, with what margin will A beat C?", "options": ["300 m", "200 m", "150 m", "250 m"], "correctIndex": 3, "explanation": "", "idealTimeSec": 30, "sourceFile": "Speed Booster/Mock_19.json", "isCustomLoaded": true},
     "M19-Q24": {"key": "M19-Q24", "mockNum": 19, "qNum": 24, "year": "Speed Booster", "shift": "Speed Booster · Mock 19", "sectionId": "quant", "chapterId": "arithmetic-time-work", "chapterName": "Time, Work & Pipes", "question": "U, V and W together can make a chair in 20 minutes. U and V together can make it in 25 minutes. How much time will (in minutes) W alone take to make the chair?", "options": ["100", "90", "60", "120"], "correctIndex": 0, "explanation": "", "idealTimeSec": 30, "sourceFile": "Speed Booster/Mock_19.json", "isCustomLoaded": true},
     "M19-Q25": {"key": "M19-Q25", "mockNum": 19, "qNum": 25, "year": "Speed Booster", "shift": "Speed Booster · Mock 19", "sectionId": "quant", "chapterId": "arithmetic-time-work", "chapterName": "Time, Work & Pipes", "question": "In a company 2/3 of the workers are girls, 1/2 of the girls are married and 1/3 of the married girls live in hostel. If 3/4 of the boys are married and 2/3 of married boys live in hostel. Calculate the part of workers who don't live in hostel.", "options": ["11/18", "15/18", "17/18", "13/18"], "correctIndex": 3, "explanation": "", "idealTimeSec": 30, "sourceFile": "Speed Booster/Mock_19.json", "isCustomLoaded": true},
-    "M20-Q1": {"key": "M20-Q1", "mockNum": 20, "qNum": 1, "year": "Speed Booster", "shift": "Speed Booster · Mock 20", "sectionId": "quant", "chapterId": "number-system", "chapterName": "Number System & Simplification", "question": "If x = 15 √(15 √(15 √(15 ...))) and x > 0, then find the value of x² + 4.", "options": ["19", "129", "29", "229"], "correctIndex": 3, "explanation": "", "idealTimeSec": 30, "sourceFile": "Speed Booster/Mock_20.json", "isCustomLoaded": true},
+    "M20-Q1": {"key": "M20-Q1", "mockNum": 20, "qNum": 1, "year": "Speed Booster", "shift": "Speed Booster · Mock 20", "sectionId": "quant", "chapterId": "number-system", "chapterName": "Number System & Simplification", "question": "If $x = 15\\sqrt{15\\sqrt{15\\sqrt{15\\dots}}}$ and $x > 0$, then find the value of $x^{2} + 4$.", "options": ["19", "129", "29", "229"], "correctIndex": 3, "explanation": "", "idealTimeSec": 30, "sourceFile": "Speed Booster/Mock_20.json", "isCustomLoaded": true},
     "M20-Q2": {"key": "M20-Q2", "mockNum": 20, "qNum": 2, "year": "Speed Booster", "shift": "Speed Booster · Mock 20", "sectionId": "quant", "chapterId": "arithmetic-profit-loss", "chapterName": "Profit, Loss & Discount", "question": "If the ratio of marked price and selling price is 224 : 176, then what is the discount percentage?", "options": ["42.58", "21.42", "36.36", "33.33"], "correctIndex": 1, "explanation": "", "idealTimeSec": 30, "sourceFile": "Speed Booster/Mock_20.json", "isCustomLoaded": true},
     "M20-Q3": {"key": "M20-Q3", "mockNum": 20, "qNum": 3, "year": "Speed Booster", "shift": "Speed Booster · Mock 20", "sectionId": "quant", "chapterId": "arithmetic-interest", "chapterName": "Simple & Compound Interest", "question": "The simple interest on a sum of money is 9/49 of the principal. The number of years are equal to the rate of interest per annum. What is the rate (in percentage) of interest per annum?", "options": ["36/7", "27/7", "15/7", "30/7"], "correctIndex": 3, "explanation": "", "idealTimeSec": 30, "sourceFile": "Speed Booster/Mock_20.json", "isCustomLoaded": true},
     "M20-Q4": {"key": "M20-Q4", "mockNum": 20, "qNum": 4, "year": "Speed Booster", "shift": "Speed Booster · Mock 20", "sectionId": "quant", "chapterId": "trigonometry", "chapterName": "Trigonometry", "question": "If sin31° = α, then the value of cot59° is?", "options": ["√(1-α²) / 2α", "α / √(1-α²)", "√(1+α²) / α", "α / √(1+α²)"], "correctIndex": 1, "explanation": "", "idealTimeSec": 30, "sourceFile": "Speed Booster/Mock_20.json", "isCustomLoaded": true},
@@ -1374,7 +1374,69 @@ const zzExplain = (S) => {
 const ZZ_SOL_LS = "zzSpeedBooster.pastedSolutions.v1";
 function zzSolAll(){ try { const raw = localStorage.getItem(ZZ_SOL_LS); const o = raw ? JSON.parse(raw) : {}; return o && typeof o === "object" ? o : {}; } catch (e) { return {}; } }
 function zzSolGet(key){ const all = zzSolAll(); return typeof all[key] === "string" ? all[key] : ""; }
-function zzSolSave(key, html){ const all = zzSolAll(); const v = String(html == null ? "" : html); const plain = v.replace(/<[^>]*>/g, " ").replace(/&nbsp;/gi, " ").replace(/\s+/g, " ").trim(); if (plain) all[key] = v; else delete all[key]; try { localStorage.setItem(ZZ_SOL_LS, JSON.stringify(all)); } catch (e) {} try { window.dispatchEvent(new CustomEvent("zzSolChanged", { detail: { key: key } })); } catch (e) {} }
+function zzSolSave(key, html){ const all = zzSolAll(); const v = String(html == null ? "" : html); const plain = v.replace(/<[^>]*>/g, " ").replace(/&nbsp;/gi, " ").replace(/\s+/g, " ").trim(); if (plain || /<img\b/i.test(v)) all[key] = v; else delete all[key]; try { localStorage.setItem(ZZ_SOL_LS, JSON.stringify(all)); } catch (e) { try { alert("⚠️ Could not save this solution — browser storage for pasted solutions is full. Remove an image or export progress JSON to keep a backup."); } catch (e2) {} } try { window.dispatchEvent(new CustomEvent("zzSolChanged", { detail: { key: key } })); } catch (e) {} }
+/* Pasted images: shrink to a sane size so screenshots survive localStorage, then insert at the caret */
+function zzSolImageFile(file, done){
+  try {
+    const reader = new FileReader();
+    reader.onload = () => {
+      const src = String(reader.result || "");
+      if (!src) return;
+      const probe = new Image();
+      probe.onload = () => {
+        try {
+          const w = probe.naturalWidth || probe.width || 0, h = probe.naturalHeight || probe.height || 0;
+          const scale = w ? Math.min(1, 1400 / w) : 1;
+          if (scale >= 1 && src.length < 600000) return done(src);
+          const canvas = document.createElement("canvas");
+          canvas.width = Math.max(1, Math.round(w * scale));
+          canvas.height = Math.max(1, Math.round(h * scale));
+          const ctx = canvas.getContext("2d");
+          if (!ctx) return done(src);
+          ctx.fillStyle = "#ffffff";
+          ctx.fillRect(0, 0, canvas.width, canvas.height);
+          ctx.drawImage(probe, 0, 0, canvas.width, canvas.height);
+          const shrunk = canvas.toDataURL("image/jpeg", 0.85);
+          done(shrunk.length < src.length ? shrunk : src);
+        } catch (e) { done(src); }
+      };
+      probe.onerror = () => done(src);
+      probe.src = src;
+    };
+    reader.onerror = () => {};
+    reader.readAsDataURL(file);
+  } catch (e) {}
+}
+function zzSolInsertImage(src, range){
+  if (!src) return;
+  const img = '<img src="' + src + '" alt="pasted image">';
+  const inEditor = r => {
+    try {
+      const n = r && r.startContainer;
+      const host = n && (n.nodeType === 1 ? n : n.parentElement);
+      return !!(host && host.closest && host.closest('[contenteditable="true"]'));
+    } catch (e) { return false; }
+  };
+  try {
+    const sel = window.getSelection();
+    if (range && !inEditor(range)) range = null;
+    if (range && sel) { sel.removeAllRanges(); sel.addRange(range); }
+    if (!range && (!sel || !sel.rangeCount || !inEditor(sel.getRangeAt(0)))) return;
+    if (document.execCommand("insertHTML", false, img)) return;
+    if (!sel) return;
+    const r = sel.rangeCount ? sel.getRangeAt(0) : null;
+    if (!r) return;
+    const tpl = document.createElement("template");
+    tpl.innerHTML = img;
+    const node = tpl.content.firstChild;
+    r.deleteContents();
+    r.insertNode(node);
+    r.setStartAfter(node);
+    r.collapse(true);
+    sel.removeAllRanges();
+    sel.addRange(r);
+  } catch (e) {}
+}
 function zzSolClean(html){
   let s = String(html == null ? "" : html);
   s = s.replace(/<\s*(script|style|meta|link|title|base|iframe|object|embed|noscript)\b[\s\S]*?<\s*\/\s*\1\s*>/gi, "");
@@ -1486,12 +1548,25 @@ function ZzSolutionBox(props){
       i.jsxs("span", { className: "mono", style: { fontSize: "11px", color: "var(--text-muted)" }, children: ["Ideal Time: ", q.idealTimeSec, "s"] })
     ]}),
     zzEditing ? i.jsxs(i.Fragment, { children: [
-      i.jsx("div", { className: "zz-sol-editor inline", ref: el => { zzEd.current = el; if (el && el.dataset.ready !== "1") { el.dataset.ready = "1"; el.innerHTML = zzSolNormalize(zzHtml); setTimeout(() => { try { el.focus(); } catch (e) {} }, 30); } }, contentEditable: true, suppressContentEditableWarning: true, "data-ph": "Paste the solution here (Ctrl+V) — whatever format you paste is kept exactly", onPaste: e => {
+      i.jsx("div", { className: "zz-sol-editor inline", ref: el => { zzEd.current = el; if (el && el.dataset.ready !== "1") { el.dataset.ready = "1"; el.innerHTML = zzSolNormalize(zzHtml); setTimeout(() => { try { el.focus(); } catch (e) {} }, 30); } }, contentEditable: true, suppressContentEditableWarning: true, "data-ph": "Paste the solution here (Ctrl+V) — text, formatted content and images (screenshots) all work", onPaste: e => {
         const cd = e.clipboardData;
-        const html = cd ? cd.getData("text/html") : "";
-        const text = cd ? cd.getData("text/plain") : "";
-        if (!html && !text) return;
+        if (!cd) return;
+        const html = cd.getData("text/html") || "";
+        const text = cd.getData("text/plain") || "";
+        let imageFiles = Array.from(cd.files || []).filter(f => f && /^image\//i.test(f.type || ""));
+        if (!imageFiles.length) imageFiles = Array.from(cd.items || []).filter(it => it && it.kind === "file" && /^image\//i.test(it.type || "")).map(it => it.getAsFile()).filter(Boolean);
         e.preventDefault();
+        if (imageFiles.length && !/<img\b/i.test(html)) {
+          const sel = window.getSelection();
+          const savedRange = sel && sel.rangeCount ? sel.getRangeAt(0).cloneRange() : null;
+          let firstNew = true;
+          imageFiles.forEach(file => zzSolImageFile(file, src => {
+            zzSolInsertImage(src, firstNew ? savedRange : null);
+            firstNew = false;
+          }));
+          return;
+        }
+        if (!html && !text) return;
         document.execCommand("insertHTML", false, html ? zzSolClean(html) : zzSolMdHtml(text));
       } }),
       i.jsxs("div", { className: "zz-sol-tools", children: [
@@ -2676,7 +2751,7 @@ function bp(){
     la(null);
     zzSetExam(false);
     at(true);
-  }, zzOpenExam=(f,A,M,q,Vt="full")=>{const zzNm=Vt==="section"?"section":"full",zzS=zzNm==="section"?(el.find(x=>x.id===M)||el[0]):(el.find(x=>A>=x.qRange[0]&&A<=x.qRange[1])||el[0]);te({mockNum:f,qNum:A,secId:zzS.id,chIdx:q}),ll(!1),la(null),zzSetMode(zzNm),zzSetSecIdx(el.indexOf(zzS)),zzSetSub(!1),zzSetExam(!0),at(!0)}; window.zzOpenExam = zzOpenExam; window.zzGetProgress = () => U; window.SSC_PROGRESS = U; const Je=`M${F.mockNum}-Q${F.qNum}`,Ht=U[Je]||U["M1-Q1"],ee=ce(F.mockNum,F.qNum,F.secId,F.chIdx),ge=$.useMemo(()=>hp(Ht),[Ht,F.mockNum,F.qNum]),zzAns=$.useMemo(()=>{let n=0;for(let q=zzAnsFrom;q<=zzAnsTo;q++){const r=U[`M${F.mockNum}-Q${q}`];r&&r.selectedOption!=null&&n++}return n},[U,F.mockNum,zzAnsFrom,zzAnsTo]),zzCor=$.useMemo(()=>{let n=0;for(let q=zzAnsFrom;q<=zzAnsTo;q++){const r=U[`M${F.mockNum}-Q${q}`];r&&r.selectedOption!=null&&ce(F.mockNum,q,F.secId,0).correctIndex===r.selectedOption&&n++}return n},[U,k,F.mockNum,F.secId,zzAnsFrom,zzAnsTo]),Oi=f=>{if(Ht.status==="mastered"){const A=f===ee.correctIndex;G(M=>{const q=M[Je];return{...M,[Je]:{...q,selectedOption:f,lastAttemptedAt:Date.now(),autoTag:A?"right":(q.autoTag==="right"?"right":null),paceTag:elapsed>60?"slow":"fast",timeSpentSec:elapsed,due:!1,status:"mastered",diff:"easy",doubt:!1}}}),zzExam||ll(!0),Ue();return}if(Ht.selectedOption===f){G(M=>{const q=M[Je];return{...M,[Je]:{...q,selectedOption:null,status:"learning",due:!1,lastAttemptedAt:null,autoTag:null,paceTag:null}}}),zzExam||ll(studyMode),Ue();return}const A=f===ee.correctIndex,zzPace=elapsed>60?"slow":"fast";G(M=>{const q=M[Je];return{...M,[Je]:{...q,selectedOption:f,status:A?"learning":"weak",due:A?q.due:!0,lastAttemptedAt:Date.now(),autoTag:A?"right":"wrong",paceTag:zzPace,timeSpentSec:elapsed}}}),zzExam||ll(!0),Ue()},fl=(f,A)=>{G(M=>{const q={...M[Je]};if(f==="diff")return M;if(f==="status"&&A==="mastered"&&q.status==="mastered"){q.status="learning";q.diff=null;q.due=!1;return{...M,[Je]:q};}if(q.status==="mastered"){if(f==="status"&&A!=="mastered")return M;if(f==="diff"&&A!=="easy")return M;if(f==="autoTag"&&A!=="right")return M;if(f==="flag"&&A==="doubt")return M;}return f==="status"?(q.status=A,A==="mastered"&&(q.diff="easy",q.doubt=!1,q.autoTag=q.autoTag==="right"?"right":null)):f==="diff"?(q.diff=A):f==="autoTag"?q.autoTag=q.autoTag===A?null:A:f==="paceTag"?q.paceTag=q.paceTag===A?null:A:f==="flag"&&(A==="bookmark"&&(q.bookmark=!q.bookmark),A==="doubt"&&(q.doubt=!q.doubt)),{...M,[Je]:q}}),Ue()},fp=A=>{G(M=>{const q={...M[Je]};q.prio=A;return{...M,[Je]:q}}),Ue()},Ol=f=>{if(Ht.status==="mastered"&&f!=="easy")return;const A=pp(Ht,f);G(q=>({...q,[Je]:A})),Ue();const M={again:`🔴 Again — Scheduled for ${ge.againLabel} (Marked Weak & Due)`,hard:`🟠 Hard — Scheduled for ${ge.hardLabel} (Interval: ${A.srsIntervalDays}d)`,good:`🟢 Good — Scheduled for ${ge.goodLabel} (Interval: ${A.srsIntervalDays}d)`,easy:`🔵 Easy — Scheduled for ${ge.easyLabel} (Interval: ${A.srsIntervalDays}d)`};la(M[f]),fn&&setTimeout(()=>{ol(1)},420)},zzTagSkip=()=>{Ht.selectedOption==null&&Ht.status!=="mastered"&&G(M=>{const q=M[Je];return q.autoTag==="skipped"?M:{...M,[Je]:{...q,autoTag:"skipped"}}})},ol=f=>{zzTagSkip();const A=zzStepRef.current(f);te(q=>({...q,mockNum:A.mockNum,qNum:A.qNum,...(A.secId!=null?{secId:A.secId}:{})})),ll(studyMode),la(null)},du=async f=>{if(!f||f.length===0)return;wu("⏳ Reading "+f.length+" file(s)…");try{const{questionsMap:A,summary:M}=await Sp(f,k),Z=Object.keys(A).length,TT=Object.keys({...k,...A}).length;if(Z>0){_(q=>({...q,...A})),G(prev=>{const next={...prev};Object.keys(A).forEach(key=>{if(!next[key])next[key]=zzBlankMeta()});return next}),w({...M,totalQuestionsLoaded:TT}),Ue(),wu("✅ Folder loaded successfully — "+Z.toLocaleString()+" questions from "+M.totalFilesRead+" file(s)"+(M.yearsFound&&M.yearsFound.length?" · Years: "+M.yearsFound.join(", "):"")+" · "+M.loadedAt)}else{w(M),wu("❌ No questions found in those files. Pick a year folder that contains .json paper files.")}}catch(e){wu("❌ Could not read the folder: "+(e&&e.message?e.message:"unknown error"))}},mu=()=>{const f=Kd();_(f.questionsMap),w(f.summary),wu("⚡ Demo bank mounted — built-in sample questions, no folder was read"),Ue()},za=f=>{const A=f==="2025"?1:f==="2024"?9:17,M=Array.from({length:20},(Mt,Qt)=>{const Yt=Qt*5+1,mt=cn(A,Yt);return{key:mt.key,mockNum:mt.mockNum,qNum:mt.qNum,year:f,shift:`${f} Shift 1`,chapter:mt.chapterName,question:mt.question,options:mt.options,correctIndex:mt.correctIndex,explanation:mt.explanation}}),q=new Blob([JSON.stringify({year:f,questions:M},null,2)],{type:"application/json"}),I=URL.createObjectURL(q),J=document.createElement("a");J.href=I,J.download=`${f}_SSC_CGL_Questions_Sample.json`,J.click(),URL.revokeObjectURL(I)},hu=()=>{const f={app:"SSC CGL Tier-1 Command Center",version:"4.0-ram",exportedAt:new Date().toISOString(),marksScheme:{plus:ht,minus:m},stats:pt,progress:U,mockResults:window.SSC_MOCK_RESULTS||{},sprintDays:window.__ZZ_SPRINT_DONE__||{},customQuestionsCount:Object.keys(k).length,pastedSolutions:zzSolAll()},A=new Blob([JSON.stringify(f,null,2)],{type:"application/json"}),M=URL.createObjectURL(A),q=document.createElement("a");q.href=M,q.download=`SSC_CGL_Progress_${new Date().toISOString().slice(0,10)}.json`,q.style.display="none",document.body.appendChild(q),q.click(),q.remove(),setTimeout(()=>URL.revokeObjectURL(M),1500),tt(0);const I=new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"});_t(I),cl(`✅ Exported progress for ${Object.keys(U).length} questions to JSON & synced at ${I}!`)},pn=async f=>{if(!f||f.length===0)return;try{const A=await f[0].text();Ea(A)}catch(e){cl("❌ Could not read JSON file. Please verify the format."),zzSetProgMsg("❌ Could not read that file — progress was not restored.")}},Ea=f=>{
+  }, zzOpenExam=(f,A,M,q,Vt="full")=>{const zzNm=Vt==="section"?"section":"full",zzS=zzNm==="section"?(el.find(x=>x.id===M)||el[0]):(el.find(x=>A>=x.qRange[0]&&A<=x.qRange[1])||el[0]);te({mockNum:f,qNum:A,secId:zzS.id,chIdx:q}),ll(!1),la(null),zzSetMode(zzNm),zzSetSecIdx(el.indexOf(zzS)),zzSetSub(!1),zzSetExam(!0),at(!0)}; window.zzOpenExam = zzOpenExam; window.zzGetProgress = () => U; window.SSC_PROGRESS = U; window.zzOpenQuestionByKey = (zzKey) => { const zzM = /^M(\d+)-Q(\d+)$/i.exec(String(zzKey || "").trim()); if (!zzM) return false; const zzQn = Number(zzM[2]); const zzSec = el.find(s => zzQn >= s.qRange[0] && zzQn <= s.qRange[1]) || el[0]; Lt(Number(zzM[1]), zzQn, zzSec.id, 0); return true; }; window.zzOpenBackup = () => aa(!0); const Je=`M${F.mockNum}-Q${F.qNum}`,Ht=U[Je]||U["M1-Q1"],ee=ce(F.mockNum,F.qNum,F.secId,F.chIdx),ge=$.useMemo(()=>hp(Ht),[Ht,F.mockNum,F.qNum]),zzAns=$.useMemo(()=>{let n=0;for(let q=zzAnsFrom;q<=zzAnsTo;q++){const r=U[`M${F.mockNum}-Q${q}`];r&&r.selectedOption!=null&&n++}return n},[U,F.mockNum,zzAnsFrom,zzAnsTo]),zzCor=$.useMemo(()=>{let n=0;for(let q=zzAnsFrom;q<=zzAnsTo;q++){const r=U[`M${F.mockNum}-Q${q}`];r&&r.selectedOption!=null&&ce(F.mockNum,q,F.secId,0).correctIndex===r.selectedOption&&n++}return n},[U,k,F.mockNum,F.secId,zzAnsFrom,zzAnsTo]),Oi=f=>{if(Ht.status==="mastered"){const A=f===ee.correctIndex;G(M=>{const q=M[Je];return{...M,[Je]:{...q,selectedOption:f,lastAttemptedAt:Date.now(),autoTag:A?"right":(q.autoTag==="right"?"right":null),paceTag:elapsed>60?"slow":"fast",timeSpentSec:elapsed,due:!1,status:"mastered",diff:"easy",doubt:!1}}}),zzExam||ll(!0),Ue();return}if(Ht.selectedOption===f){G(M=>{const q=M[Je];return{...M,[Je]:{...q,selectedOption:null,status:"learning",due:!1,lastAttemptedAt:null,autoTag:null,paceTag:null}}}),zzExam||ll(studyMode),Ue();return}const A=f===ee.correctIndex,zzPace=elapsed>60?"slow":"fast";G(M=>{const q=M[Je];return{...M,[Je]:{...q,selectedOption:f,status:A?"learning":"weak",due:A?q.due:!0,lastAttemptedAt:Date.now(),autoTag:A?"right":"wrong",paceTag:zzPace,timeSpentSec:elapsed}}}),zzExam||ll(!0),Ue()},fl=(f,A)=>{G(M=>{const q={...M[Je]};if(f==="diff")return M;if(f==="status"&&A==="mastered"&&q.status==="mastered"){q.status="learning";q.diff=null;q.due=!1;return{...M,[Je]:q};}if(q.status==="mastered"){if(f==="status"&&A!=="mastered")return M;if(f==="diff"&&A!=="easy")return M;if(f==="autoTag"&&A!=="right")return M;if(f==="flag"&&A==="doubt")return M;}return f==="status"?(q.status=A,A==="mastered"&&(q.diff="easy",q.doubt=!1,q.autoTag=q.autoTag==="right"?"right":null)):f==="diff"?(q.diff=A):f==="autoTag"?q.autoTag=q.autoTag===A?null:A:f==="paceTag"?q.paceTag=q.paceTag===A?null:A:f==="flag"&&(A==="bookmark"&&(q.bookmark=!q.bookmark),A==="doubt"&&(q.doubt=!q.doubt)),{...M,[Je]:q}}),Ue()},fp=A=>{G(M=>{const q={...M[Je]};q.prio=A;return{...M,[Je]:q}}),Ue()},Ol=f=>{if(Ht.status==="mastered"&&f!=="easy")return;const A=pp(Ht,f);G(q=>({...q,[Je]:A})),Ue();const M={again:`🔴 Again — Scheduled for ${ge.againLabel} (Marked Weak & Due)`,hard:`🟠 Hard — Scheduled for ${ge.hardLabel} (Interval: ${A.srsIntervalDays}d)`,good:`🟢 Good — Scheduled for ${ge.goodLabel} (Interval: ${A.srsIntervalDays}d)`,easy:`🔵 Easy — Scheduled for ${ge.easyLabel} (Interval: ${A.srsIntervalDays}d)`};la(M[f]),fn&&setTimeout(()=>{ol(1)},420)},zzTagSkip=()=>{Ht.selectedOption==null&&Ht.status!=="mastered"&&G(M=>{const q=M[Je];return q.autoTag==="skipped"?M:{...M,[Je]:{...q,autoTag:"skipped"}}})},ol=f=>{zzTagSkip();const A=zzStepRef.current(f);te(q=>({...q,mockNum:A.mockNum,qNum:A.qNum,...(A.secId!=null?{secId:A.secId}:{})})),ll(studyMode),la(null)},du=async f=>{if(!f||f.length===0)return;wu("⏳ Reading "+f.length+" file(s)…");try{const{questionsMap:A,summary:M}=await Sp(f,k),Z=Object.keys(A).length,TT=Object.keys({...k,...A}).length;if(Z>0){_(q=>({...q,...A})),G(prev=>{const next={...prev};Object.keys(A).forEach(key=>{if(!next[key])next[key]=zzBlankMeta()});return next}),w({...M,totalQuestionsLoaded:TT}),Ue(),wu("✅ Folder loaded successfully — "+Z.toLocaleString()+" questions from "+M.totalFilesRead+" file(s)"+(M.yearsFound&&M.yearsFound.length?" · Years: "+M.yearsFound.join(", "):"")+" · "+M.loadedAt)}else{w(M),wu("❌ No questions found in those files. Pick a year folder that contains .json paper files.")}}catch(e){wu("❌ Could not read the folder: "+(e&&e.message?e.message:"unknown error"))}},mu=()=>{const f=Kd();_(f.questionsMap),w(f.summary),wu("⚡ Demo bank mounted — built-in sample questions, no folder was read"),Ue()},za=f=>{const A=f==="2025"?1:f==="2024"?9:17,M=Array.from({length:20},(Mt,Qt)=>{const Yt=Qt*5+1,mt=cn(A,Yt);return{key:mt.key,mockNum:mt.mockNum,qNum:mt.qNum,year:f,shift:`${f} Shift 1`,chapter:mt.chapterName,question:mt.question,options:mt.options,correctIndex:mt.correctIndex,explanation:mt.explanation}}),q=new Blob([JSON.stringify({year:f,questions:M},null,2)],{type:"application/json"}),I=URL.createObjectURL(q),J=document.createElement("a");J.href=I,J.download=`${f}_SSC_CGL_Questions_Sample.json`,J.click(),URL.revokeObjectURL(I)},hu=()=>{const f={app:"SSC CGL Tier-1 Command Center",version:"4.0-ram",exportedAt:new Date().toISOString(),marksScheme:{plus:ht,minus:m},stats:pt,progress:U,mockResults:window.SSC_MOCK_RESULTS||{},sprintDays:window.__ZZ_SPRINT_DONE__||{},customQuestionsCount:Object.keys(k).length,pastedSolutions:zzSolAll(),fixedSrs:(()=>{try{const zzFS=localStorage.getItem("speed_booster_fixed_srs_v1");return zzFS?JSON.parse(zzFS):null}catch(e){return null}})()},A=new Blob([JSON.stringify(f,null,2)],{type:"application/json"}),M=URL.createObjectURL(A),q=document.createElement("a");q.href=M,q.download=`SSC_CGL_Progress_${new Date().toISOString().slice(0,10)}.json`,q.style.display="none",document.body.appendChild(q),q.click(),q.remove(),setTimeout(()=>URL.revokeObjectURL(M),1500),tt(0);const I=new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"});_t(I),cl(`✅ Exported progress for ${Object.keys(U).length} questions to JSON & synced at ${I}!`)},pn=async f=>{if(!f||f.length===0)return;try{const A=await f[0].text();Ea(A)}catch(e){cl("❌ Could not read JSON file. Please verify the format."),zzSetProgMsg("❌ Could not read that file — progress was not restored.")}},Ea=f=>{
   try{
     const zzRaw=String(f==null?"":f).replace(/^\uFEFF+/,"").replace(/\u0000/g,"").trim(),
       A=JSON.parse(zzRaw),
@@ -2775,6 +2850,7 @@ function bp(){
       try{localStorage.setItem(ZZ_SOL_LS,JSON.stringify(zzSol))}catch(e){}
       try{window.dispatchEvent(new CustomEvent("zzSolChanged"))}catch(e){}
     }
+    if(zzIsRec(A.fixedSrs)&&A.fixedSrs&&zzIsRec(A.fixedSrs.questions)){try{localStorage.setItem("speed_booster_fixed_srs_v1",JSON.stringify(A.fixedSrs));window.dispatchEvent(new CustomEvent("zz:fixed-srs-imported"))}catch(e){}}
     tt(0);
     const zzTime=new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"}),
       zzMastered=zzEntries.filter(([,zzRec])=>zzRec.status==="mastered").length,
@@ -2844,7 +2920,7 @@ i.jsx("button",{type:"button",onClick:()=>zzSectionSet(sec.id,target+1),disabled
 i.jsx("div",{className:"zz-targets-tip",children:"Use − / + to adjust today's goal."})
 ]}),
 i.jsxs("div",{className:"zz-targets-footer",children:[i.jsx("span",{children:"Updates as you answer"}),i.jsx("span",{children:"Resets at midnight"})]})
-]});return i.jsxs("div",{children:[i.jsx("input",{ref:fu,type:"file",webkitdirectory:"",directory:"",multiple:!0,style:{display:"none"},onChange:f=>du(f.target.files)}),i.jsx("input",{ref:ou,type:"file",accept:".json,.js,.html,.htm,.csv,.txt",multiple:!0,style:{display:"none"},onChange:f=>du(f.target.files)}),i.jsx("input",{ref:_l,type:"file",accept:".json",style:{display:"none"},onChange:f=>{const zzEl=f.target;pn(zzEl.files).finally(()=>{zzEl.value=""})}}),i.jsx("header",{className:"top-header",children:i.jsxs("div",{className:"container row-between",children:[i.jsxs("div",{className:"row-wrap",children:[i.jsxs("div",{className:"mode-group",children:[i.jsxs("button",{className:`mode-btn ${lt==="mock"?"active":""}`,onClick:()=>Vt("mock"),children:[i.jsx("span",{children:"⏱️ Mock Type"}),i.jsx("span",{className:"mode-badge",children:(new Set(Object.values(k).map(q=>q.mockNum)).size||iu.length)+" sets"})]}),i.jsxs("button",{className:`mode-btn ${lt==="type"?"active":""}`,onClick:()=>Vt("type"),children:[i.jsx("span",{children:"⊞ Type Wise"}),i.jsx("span",{className:"mode-badge",children:(new Set(Object.values(k).map(q=>q.chapterName)).size||el.reduce((n,s)=>n+s.chapters.length,0))+" chapters"})]}),i.jsxs("button",{className:`mode-btn zz-time-tab ${lt==="time"?"active":""}`,onClick:()=>{Vt("time");window.zzShowTimetable&&window.zzShowTimetable()},children:[i.jsx("span",{className:"zz-live-dot",style:{display:"inline-block",width:"7px",height:"7px",borderRadius:"50%",background:"#22c55e",boxShadow:"0 0 0 3px rgba(34,197,94,.18)",flex:"0 0 7px"}}),i.jsx("span",{children:"🗓️ Timetable"}),i.jsx("span",{className:"mode-badge",children:"7 days · live"})]})]}),i.jsxs("div",{className:"telemetry-bar"+(Object.keys(k).length?"":" no-data"),children:[i.jsxs("span",{title:j?"Loaded question bank":"No questions loaded",children:[i.jsx("strong",{children:Object.keys(k).length.toLocaleString()})," Qs"]}),j&&i.jsxs("span",{style:{color:"var(--emerald)",fontWeight:800,fontSize:"11px"},title:"Last load: "+j.loadedAt+" · "+j.totalFilesRead+" file(s)",children:["✅ ",j.totalQuestionsLoaded.toLocaleString()," in RAM"]}),i.jsx("span",{style:{color:"var(--border-strong)"},children:"|"}),i.jsxs("span",{children:[i.jsx("strong",{style:{color:"var(--blue)"},children:pt.attempted.toLocaleString()})," ","attempted"]}),i.jsx("span",{style:{color:"var(--border-strong)"},children:"|"}),i.jsxs("span",{title:"Weak Questions",children:[i.jsx("span",{className:"dot dot-weak"}),i.jsx("strong",{children:pt.weak})]}),i.jsxs("span",{title:"Learning Questions",children:[i.jsx("span",{className:"dot dot-learn"}),i.jsx("strong",{children:pt.learning})]}),i.jsxs("span",{title:"Mastered Questions",children:[i.jsx("span",{className:"dot dot-master"}),i.jsx("strong",{children:pt.mastered})]})]})]}),i.jsxs("div",{className:"row-wrap",children:[zzDailyWidget,i.jsxs("div",{className:"cmd-search-wrap",children:[i.jsx("span",{className:"cmd-search-icon",children:"🔍"}),i.jsx("input",{type:"text",className:"cmd-search-input",placeholder:"Search questions...",value:ze,onChange:f=>Ke(f.target.value)})]}),i.jsxs("button",{className:"cmd-btn",onClick:()=>na(!0),title:"Upload 2023 / 2024 / 2025 Question Folders into RAM",children:[i.jsx("span",{className:"cmd-icon",children:"📁"}),i.jsx("span",{children:"Load Questions"})]}),i.jsxs("button",{className:"cmd-btn cmd-btn-sync",onClick:()=>{cl(null),aa(!0)},title:"Save your progress to a JSON backup",children:[i.jsx("span",{className:"cmd-icon",children:"☁️"}),i.jsx("span",{children:"Backup"})]}),i.jsxs("button",{className:"cmd-btn cmd-btn-theme",onClick:C,title:"Switch between Night and Day mode",children:[i.jsx("span",{className:"cmd-icon",children:S==="night"?"☀️":"🌙"}),i.jsx("span",{children:S==="night"?"Day":"Night"})]}),i.jsxs("button",{className:"ram-pill",onClick:()=>{cl(null),aa(!0)},title:"All progress is stored in high-speed RAM. Click to Export/Import JSON.",children:[i.jsx("span",{className:R>0?"ram-dot-unsynced":"ram-dot-synced"}),i.jsx("span",{children:"⚡"}),i.jsx("span",{children:R>0?"In RAM — unsynced":`In RAM — synced${Et?` (${Et})`:""}`})]})]})]})}),i.jsx("section",{className:"filter-bar"+(Object.keys(k).length?"":" no-data"),children:i.jsxs("div",{className:"container",children:[i.jsxs("div",{className:"row-between",children:[i.jsxs("div",{className:"row-wrap",children:[i.jsxs("select",{className:"select-box",value:ut,onChange:f=>{dt(f.target.value),Dt(0),Vt("type")},children:el.map(f=>i.jsx("option",{value:f.id,children:f.icon+" "+f.short+" ("+zzSecStats(f).qs.toLocaleString()+" Qs · "+f.chapters.length+" Chapters)"},f.id))}),i.jsxs("select",{className:"select-box",value:Pt,onChange:f=>x(f.target.value),children:[i.jsx("option",{value:"weight_desc",children:"Sort: Highest Weightage First"}),i.jsx("option",{value:"weight_asc",children:"Sort: Lowest Weightage First"}),i.jsx("option",{value:"weak_desc",children:"Sort: Most Weak Questions"}),i.jsx("option",{value:"az",children:"Sort: Alphabetical (A–Z)"})]}),i.jsxs("div",{className:"row-wrap",style:{background:"var(--surface-subtle)",border:"1px solid var(--border)",padding:"3px 6px",borderRadius:"8px",gap:"4px"},children:[i.jsx("span",{style:{fontSize:"10px",fontWeight:800,color:"var(--text-muted)",padding:"0 4px"},children:"FOLDERS:"}),zzYearOptions.map(f=>i.jsx("button",{className:`pill-btn ${St===f?"active":""}`,onClick:()=>Ot(f),children:f==="all"?`All Years · ${zzYearShiftCounts.all||0} shifts (${zzYearRangeLabel("all")})`:`📁 ${f} · ${zzYearShiftCounts[f]||0} shifts (${zzYearRangeLabel(f)})`},f))]}),i.jsxs("div",{className:"marks-box",children:[i.jsx("span",{style:{fontSize:"10px",color:"var(--text-muted)"},children:"MARKS"}),i.jsx("span",{style:{color:"var(--emerald)"},children:"+"}),i.jsx("input",{type:"number",value:ht,step:"0.5",onChange:f=>xt(parseFloat(f.target.value)||2),className:"marks-input"}),i.jsx("span",{style:{color:"var(--rose)"},children:"−"}),i.jsx("input",{type:"number",value:m,step:"0.25",onChange:f=>z(parseFloat(f.target.value)||.5),className:"marks-input"})]}),i.jsxs("button",{className:"btn-chip btn-review",onClick:fe,children:[i.jsx("span",{children:"🔄"}),i.jsx("span",{children:lt==="mock"?"Daily Review":`Review ${bt.short}`}),i.jsx("span",{className:"mono",style:{background:"#4f46e5",color:"#fff",padding:"1px 6px",borderRadius:"99px",fontSize:"10px"},children:pt.due})]}),i.jsxs("button",{className:"btn-chip",onClick:()=>K(f=>!f),children:[i.jsx("span",{children:"⚙️ Filters"}),He>0&&i.jsx("span",{style:{background:"var(--blue)",color:"#fff",padding:"1px 6px",borderRadius:"99px",fontSize:"10px"},children:He}),i.jsx("span",{style:{fontSize:"10px",color:"var(--text-muted)"},children:O?"▼":"▶"})]}),He>0&&i.jsx("button",{onClick:pu,style:{color:"var(--rose)",fontSize:"12px",fontWeight:700,padding:"4px 8px"},children:"✕ Clear Active Filters"})]}),]}),i.jsxs("div",{className:`filter-pills-grid ${O?"":"hidden"}`,children:[i.jsxs("div",{className:"filter-group-box",children:[i.jsx("span",{className:"filter-group-label",children:"Status"}),i.jsxs("div",{className:"row-wrap",children:[i.jsxs("button",{className:`pill-btn ${E.status==="weak"?"active":""}`,onClick:()=>he("status","weak"),children:[i.jsx("span",{className:"dot dot-weak"}),"Weak"," ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.weak})]}),i.jsxs("button",{className:`pill-btn ${E.status==="learning"?"active":""}`,onClick:()=>he("status","learning"),children:[i.jsx("span",{className:"dot dot-learn"}),"Learn"," ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.learning})]}),i.jsxs("button",{className:`pill-btn ${E.status==="mastered"?"active":""}`,onClick:()=>he("status","mastered"),children:[i.jsx("span",{className:"dot dot-master"}),"Master"," ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.mastered})]})]})]}),i.jsxs("div",{className:"filter-group-box",children:[i.jsx("span",{className:"filter-group-label",children:"Difficulty"}),i.jsxs("div",{className:"row-wrap",children:[i.jsxs("button",{className:`pill-btn ${E.diff==="easy"?"active":""}`,onClick:()=>he("diff","easy"),children:["🟢 Easy ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.easy})]}),i.jsxs("button",{className:`pill-btn ${E.diff==="good"?"active":""}`,onClick:()=>he("diff","good"),children:["🟡 Good ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.good})]}),i.jsxs("button",{className:`pill-btn ${E.diff==="hard"?"active":""}`,onClick:()=>he("diff","hard"),children:["🔴 Hard ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.hard})]})]})]}),i.jsxs("div",{className:"filter-group-box",children:[i.jsx("span",{className:"filter-group-label",children:"Priority"}),i.jsxs("div",{className:"row-wrap",children:[i.jsxs("button",{className:`pill-btn ${E.prio==="high"?"active":""}`,onClick:()=>he("prio","high"),children:["🔥 High ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.high})]}),i.jsxs("button",{className:`pill-btn ${E.prio==="med"?"active":""}`,onClick:()=>he("prio","med"),children:["⚡ Med ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.med})]}),i.jsxs("button",{className:`pill-btn ${E.prio==="low"?"active":""}`,onClick:()=>he("prio","low"),children:["🌱 Low ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.low})]})]})]}),i.jsxs("div",{className:"filter-group-box",children:[i.jsx("span",{className:"filter-group-label",children:"Result tag"}),i.jsxs("div",{className:"row-wrap",children:[i.jsxs("button",{className:`pill-btn ${E.autoTag==="right"?"active":""}`,onClick:()=>he("autoTag","right"),children:["✅ Right ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.right})]}),i.jsxs("button",{className:`pill-btn ${E.autoTag==="wrong"?"active":""}`,onClick:()=>he("autoTag","wrong"),children:["❌ Wrong ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.wrong})]}),i.jsxs("button",{className:`pill-btn ${E.autoTag==="skipped"?"active":""}`,onClick:()=>he("autoTag","skipped"),children:["⏭ Skipped ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.skipped})]})]})]}),i.jsxs("div",{className:"filter-group-box",children:[i.jsx("span",{className:"filter-group-label",children:"Time per question"}),i.jsxs("div",{className:"row-wrap",children:[i.jsxs("button",{className:`pill-btn ${E.paceTag==="slow"?"active":""}`,onClick:()=>he("paceTag","slow"),children:["🐢 >60s ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.slow})]}),i.jsxs("button",{className:`pill-btn ${E.paceTag==="fast"?"active":""}`,onClick:()=>he("paceTag","fast"),children:["⚡ <60s ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.fast})]})]})]}),i.jsxs("div",{className:"filter-group-box",children:[i.jsx("span",{className:"filter-group-label",children:"Flags & SRS"}),i.jsxs("div",{className:"row-wrap",children:[i.jsxs("button",{className:`pill-btn ${E.flag==="bookmark"?"active":""}`,onClick:()=>he("flag","bookmark"),children:["⭐ ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.bookmark})]}),i.jsxs("button",{className:`pill-btn ${E.flag==="doubt"?"active":""}`,onClick:()=>he("flag","doubt"),children:["❓ ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.doubt})]}),i.jsxs("button",{className:`pill-btn ${E.flag==="due"?"active":""}`,onClick:()=>he("flag","due"),children:["🔄 SRS Due ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.due})]})]})]})]})]})}),i.jsxs("main",{className:"main-stage container"+(Object.keys(k).length?"":" no-data"),children:[!Object.keys(k).length&&i.jsx("div",{className:"empty-bank",style:{margin:"20px 0",padding:"40px 24px",textAlign:"center",background:"var(--surface)",border:"1px dashed var(--border-strong)",borderRadius:"14px",color:"var(--text)"},children:i.jsxs("div",{style:{display:"flex",flexDirection:"column",alignItems:"center",gap:"10px"},children:[i.jsx("div",{style:{fontSize:"34px"},children:"📂"}),i.jsx("div",{style:{fontSize:"16px",fontWeight:800},children:"No questions loaded yet"}),i.jsx("div",{style:{fontSize:"13px",color:"var(--text-muted)",maxWidth:"520px",lineHeight:"1.6"},children:"Upload your year folder (or a parent folder containing year subfolders) to load the real questions, options, answers and solutions into RAM."}),i.jsx("button",{className:"btn-chip",style:{background:"var(--blue)",borderColor:"var(--blue)",color:"#fff",padding:"9px 16px",fontWeight:800},onClick:()=>na(!0),children:"📁 Load Questions"})]})}),lt==="type"&&i.jsx("div",{className:"section-ribbon",children:el.map(f=>{const A=f.id===ut,zzS=zzSecStats(f),zzTot=zzS.qs||1;let M=zzS.weak,q=zzS.mastered;const Mt=Math.round(q/zzTot*100);return i.jsxs("div",{className:`sec-card ${A?f.activeClass:""}`,onClick:()=>{dt(f.id);Dt(0);setTopicFilter("all");setSubFilter("all");},children:[i.jsxs("div",{className:"row-between",children:[i.jsxs("div",{className:"row-wrap",children:[i.jsx("div",{className:"sec-icon",children:f.icon}),i.jsxs("div",{children:[i.jsx("div",{className:"sec-title",children:f.name}),i.jsxs("div",{className:"sec-sub",children:[i.jsx("strong",{children:f.chapters.length})," chapters · ",i.jsx("strong",{children:zzS.shifts})," shifts"]})]})]}),i.jsx("span",{className:"badge-count",children:[zzS.qs.toLocaleString()," Qs"]})]}),i.jsxs("div",{style:{marginTop:"10px"},children:[i.jsxs("div",{className:"prog-track",children:[i.jsx("div",{className:"prog-master",style:{width:`${q/zzTot*100}%`}}),i.jsx("div",{className:"prog-weak",style:{width:`${M/zzTot*100}%`}})]}),i.jsxs("div",{className:"row-between",style:{fontSize:"11px",color:"var(--text-muted)"},children:[i.jsxs("span",{children:["Mastered:"," ",i.jsxs("strong",{style:{color:"var(--emerald)"},children:[Mt,"%"]})," (",q,")"]}),i.jsx("strong",{style:{color:"var(--blue)"},children:A?"● Active Section":"Select →"})]})]})]},f.id)})}),lt==="type"&&L==="split"&&i.jsxs("div",{className:"split-layout",children:[i.jsxs("div",{className:"panel",children:[i.jsxs("div",{className:"panel-header",children:[i.jsxs("div",{children:[i.jsxs("h2",{style:{fontSize:"15px",fontWeight:800},children:[bt.icon," ",bt.name," · ",Ee.length," ","Chapters"]}),i.jsx("p",{style:{fontSize:"12px",color:"var(--text-muted)"},children:"Click any chapter card on the left to inspect its questions & SRS schedule on the right →"})]}),i.jsx("span",{className:"badge-count",children:zzSecStats(bt).qs.toLocaleString()+" Qs · "+zzYearShifts+" shifts"})]}),i.jsx("div",{className:"cards-grid-compact zz-chapter-grid",children:Ee.map(f=>i.jsxs("div",{className:`item-card ${oe&&f.origIdx===oe.origIdx?"selected":""}`,onClick:()=>{Dt(f.origIdx);setTopicFilter("all");setSubFilter("all");},children:[i.jsxs("div",{children:[i.jsxs("div",{className:"row-between",children:[i.jsxs("span",{className:"yield-tag",children:[f.isHighYield?"🔥 ":"",f.weightPct,"% share"]}),i.jsxs("span",{className:"mono",style:{fontSize:"12px",fontWeight:800},children:[f.qs," Qs"]})]}),i.jsx("div",{className:"card-title",title:f.name,children:f.name}),i.jsxs("div",{className:"prog-track",children:[i.jsx("div",{className:"prog-master",style:{width:`${f.mastered/(f.qs||1)*100}%`}}),i.jsx("div",{className:"prog-weak",style:{width:`${f.weak/(f.qs||1)*100}%`}})]}),i.jsxs("div",{className:"card-meta-row",children:[i.jsxs("span",{children:["🔴 ",f.weak]}),i.jsxs("span",{children:["⚪ ",f.learning]}),i.jsxs("span",{style:{color:"var(--emerald)"},children:["✅ ",f.mastered]})]}),i.jsxs("div",{className:"card-meta-row",style:{fontSize:"10px",color:"var(--text-light)",marginBottom:"2px"},children:[i.jsxs("span",{children:[f.papers," papers · ~",f.avgPerShift,"/shift"]}),i.jsxs("span",{children:["⭐ ",f.bookmark]})]})]}),i.jsx("button",{className:"start-btn",onClick:A=>{A.stopPropagation(),zzOpenExam(1,bt.qRange[0],bt.id,f.origIdx,"section")},children:"⏱️ Start timed test"})]},f.origIdx))})]}),i.jsx("div",{className:"panel panel-sticky",children:oe?i.jsxs("div",{children:[i.jsxs("div",{className:"panel-header",children:[i.jsxs("div",{children:[i.jsxs("div",{className:"row-wrap",children:[i.jsx("h3",{style:{fontSize:"15px",fontWeight:800},children:oe.name}),i.jsxs("span",{className:"badge-count mono",children:[(subFilter!=="all"||topicFilter!=="all"?(filteredQList.length+" (filtered) / "):"")+oe.qList.length," / ",oe.qs," Qs"]})]}),i.jsxs("p",{style:{fontSize:"11px",color:"var(--text-muted)",marginTop:"3px"},children:["📁 ",bt.name," · Weightage:"," ",i.jsxs("strong",{children:[oe.weightPct,"%"]})," · Chip format:"," ",i.jsx("code",{className:"mono",children:"Mock#·Q#"})]})]}),i.jsx("button",{className:"btn-chip",style:{background:"var(--blue)",borderColor:"var(--blue)",color:"#fff"},onClick:()=>Lt(1,bt.qRange[0],bt.id,oe.origIdx),children:"⏱️ Drill Chapter"})]}),i.jsxs("div",{className:"legend-strip",children:[i.jsxs("div",{className:"row-wrap",style:{gap:"12px"},children:[i.jsxs("span",{children:[i.jsx("span",{className:"dot dot-weak"}),"Weak (",oe.weak,")"]}),i.jsxs("span",{children:[i.jsx("span",{className:"dot dot-learn"}),"Learn (",oe.learning,")"]}),i.jsxs("span",{children:[i.jsx("span",{className:"dot dot-master"}),"Mastered (",oe.mastered,")"]})]}),i.jsx("strong",{style:{color:"var(--blue)"},children:"Click any box to solve + SRS →"})]}),(() => {
+]});return i.jsxs("div",{children:[i.jsx("input",{ref:fu,type:"file",webkitdirectory:"",directory:"",multiple:!0,style:{display:"none"},onChange:f=>du(f.target.files)}),i.jsx("input",{ref:ou,type:"file",accept:".json,.js,.html,.htm,.csv,.txt",multiple:!0,style:{display:"none"},onChange:f=>du(f.target.files)}),i.jsx("input",{ref:_l,type:"file",accept:".json",style:{display:"none"},onChange:f=>{const zzEl=f.target;pn(zzEl.files).finally(()=>{zzEl.value=""})}}),i.jsx("header",{className:"top-header",children:i.jsxs("div",{className:"container row-between",children:[i.jsxs("div",{className:"row-wrap",children:[i.jsxs("div",{className:"mode-group",children:[i.jsxs("button",{className:`mode-btn ${lt==="mock"?"active":""}`,onClick:()=>Vt("mock"),children:[i.jsx("span",{children:"📝 Mock Sets"}),i.jsx("span",{className:"mode-badge",children:(new Set(Object.values(k).map(q=>q.mockNum)).size||iu.length)+" sets"})]}),i.jsxs("button",{className:`mode-btn ${lt==="type"?"active":""}`,onClick:()=>Vt("type"),children:[i.jsx("span",{children:"📚 By Chapter"}),i.jsx("span",{className:"mode-badge",children:(new Set(Object.values(k).map(q=>q.chapterName)).size||el.reduce((n,s)=>n+s.chapters.length,0))+" chapters"})]}),i.jsxs("button",{className:`mode-btn zz-time-tab ${lt==="time"?"active":""}`,onClick:()=>{Vt("time");window.zzShowTimetable&&window.zzShowTimetable()},children:[i.jsx("span",{className:"zz-live-dot",style:{display:"inline-block",width:"7px",height:"7px",borderRadius:"50%",background:"#22c55e",boxShadow:"0 0 0 3px rgba(34,197,94,.18)",flex:"0 0 7px"}}),i.jsx("span",{children:"🗓️ 6-Month Plan"}),i.jsx("span",{className:"mode-badge",children:"11× · 6 months"})]})]}),i.jsxs("div",{className:"telemetry-bar"+(Object.keys(k).length?"":" no-data"),children:[i.jsxs("span",{title:j?"Loaded question bank":"No questions loaded",children:[i.jsx("strong",{children:Object.keys(k).length.toLocaleString()})," Qs"]}),j&&i.jsxs("span",{style:{color:"var(--emerald)",fontWeight:800,fontSize:"11px"},title:"Last load: "+j.loadedAt+" · "+j.totalFilesRead+" file(s)",children:["✅ ",j.totalQuestionsLoaded.toLocaleString()," in RAM"]}),i.jsx("span",{style:{color:"var(--border-strong)"},children:"|"}),i.jsxs("span",{children:[i.jsx("strong",{style:{color:"var(--blue)"},children:pt.attempted.toLocaleString()})," ","attempted"]}),i.jsx("span",{style:{color:"var(--border-strong)"},children:"|"}),i.jsxs("span",{title:"Weak Questions",children:[i.jsx("span",{className:"dot dot-weak"}),i.jsx("strong",{children:pt.weak})]}),i.jsxs("span",{title:"Learning Questions",children:[i.jsx("span",{className:"dot dot-learn"}),i.jsx("strong",{children:pt.learning})]}),i.jsxs("span",{title:"Mastered Questions",children:[i.jsx("span",{className:"dot dot-master"}),i.jsx("strong",{children:pt.mastered})]})]})]}),i.jsxs("div",{className:"row-wrap",children:[zzDailyWidget,i.jsxs("div",{className:"cmd-search-wrap",children:[i.jsx("span",{className:"cmd-search-icon",children:"🔍"}),i.jsx("input",{type:"text",className:"cmd-search-input",placeholder:"Search questions...",value:ze,onChange:f=>Ke(f.target.value)})]}),i.jsxs("button",{className:"cmd-btn",onClick:()=>na(!0),title:"Upload 2023 / 2024 / 2025 Question Folders into RAM",children:[i.jsx("span",{className:"cmd-icon",children:"📁"}),i.jsx("span",{children:"Load Questions"})]}),i.jsxs("button",{className:"cmd-btn cmd-btn-sync",onClick:()=>{cl(null),aa(!0)},title:"Save your progress to a JSON backup",children:[i.jsx("span",{className:"cmd-icon",children:"☁️"}),i.jsx("span",{children:"Backup"})]}),i.jsxs("button",{className:"cmd-btn cmd-btn-theme",onClick:C,title:"Switch between Night and Day mode",children:[i.jsx("span",{className:"cmd-icon",children:S==="night"?"☀️":"🌙"}),i.jsx("span",{children:S==="night"?"Day":"Night"})]}),i.jsxs("button",{className:"ram-pill",onClick:()=>{cl(null),aa(!0)},title:"All progress is stored in high-speed RAM. Click to Export/Import JSON.",children:[i.jsx("span",{className:R>0?"ram-dot-unsynced":"ram-dot-synced"}),i.jsx("span",{children:"⚡"}),i.jsx("span",{children:R>0?"In RAM — unsynced":`In RAM — synced${Et?` (${Et})`:""}`})]})]})]})}),i.jsx("section",{className:"filter-bar"+(Object.keys(k).length?"":" no-data"),children:i.jsxs("div",{className:"container",children:[i.jsxs("div",{className:"row-between",children:[i.jsxs("div",{className:"row-wrap",children:[i.jsxs("select",{className:"select-box",value:ut,onChange:f=>{dt(f.target.value),Dt(0),Vt("type")},children:el.map(f=>i.jsx("option",{value:f.id,children:f.icon+" "+f.short+" ("+zzSecStats(f).qs.toLocaleString()+" Qs · "+f.chapters.length+" Chapters)"},f.id))}),i.jsxs("select",{className:"select-box",value:Pt,onChange:f=>x(f.target.value),children:[i.jsx("option",{value:"weight_desc",children:"Sort: Highest Weightage First"}),i.jsx("option",{value:"weight_asc",children:"Sort: Lowest Weightage First"}),i.jsx("option",{value:"weak_desc",children:"Sort: Most Weak Questions"}),i.jsx("option",{value:"az",children:"Sort: Alphabetical (A–Z)"})]}),i.jsxs("div",{className:"row-wrap",style:{background:"var(--surface-subtle)",border:"1px solid var(--border)",padding:"3px 6px",borderRadius:"8px",gap:"4px"},children:[i.jsx("span",{style:{fontSize:"10px",fontWeight:800,color:"var(--text-muted)",padding:"0 4px"},children:"FOLDERS:"}),zzYearOptions.map(f=>i.jsx("button",{className:`pill-btn ${St===f?"active":""}`,onClick:()=>Ot(f),children:f==="all"?`All Years · ${zzYearShiftCounts.all||0} shifts (${zzYearRangeLabel("all")})`:`📁 ${f} · ${zzYearShiftCounts[f]||0} shifts (${zzYearRangeLabel(f)})`},f))]}),i.jsxs("div",{className:"marks-box",children:[i.jsx("span",{style:{fontSize:"10px",color:"var(--text-muted)"},children:"MARKS"}),i.jsx("span",{style:{color:"var(--emerald)"},children:"+"}),i.jsx("input",{type:"number",value:ht,step:"0.5",onChange:f=>xt(parseFloat(f.target.value)||2),className:"marks-input"}),i.jsx("span",{style:{color:"var(--rose)"},children:"−"}),i.jsx("input",{type:"number",value:m,step:"0.25",onChange:f=>z(parseFloat(f.target.value)||.5),className:"marks-input"})]}),i.jsxs("button",{className:"btn-chip btn-review",onClick:fe,children:[i.jsx("span",{children:"🔄"}),i.jsx("span",{children:lt==="mock"?"Daily Review":`Review ${bt.short}`}),i.jsx("span",{className:"mono",style:{background:"#4f46e5",color:"#fff",padding:"1px 6px",borderRadius:"99px",fontSize:"10px"},children:pt.due})]}),i.jsxs("button",{className:"btn-chip",onClick:()=>K(f=>!f),children:[i.jsx("span",{children:"⚙️ Filters"}),He>0&&i.jsx("span",{style:{background:"var(--blue)",color:"#fff",padding:"1px 6px",borderRadius:"99px",fontSize:"10px"},children:He}),i.jsx("span",{style:{fontSize:"10px",color:"var(--text-muted)"},children:O?"▼":"▶"})]}),He>0&&i.jsx("button",{onClick:pu,style:{color:"var(--rose)",fontSize:"12px",fontWeight:700,padding:"4px 8px"},children:"✕ Clear Active Filters"})]}),]}),i.jsxs("div",{className:`filter-pills-grid ${O?"":"hidden"}`,children:[i.jsxs("div",{className:"filter-group-box",children:[i.jsx("span",{className:"filter-group-label",children:"Status"}),i.jsxs("div",{className:"row-wrap",children:[i.jsxs("button",{className:`pill-btn ${E.status==="weak"?"active":""}`,onClick:()=>he("status","weak"),children:[i.jsx("span",{className:"dot dot-weak"}),"Weak"," ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.weak})]}),i.jsxs("button",{className:`pill-btn ${E.status==="learning"?"active":""}`,onClick:()=>he("status","learning"),children:[i.jsx("span",{className:"dot dot-learn"}),"Learn"," ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.learning})]}),i.jsxs("button",{className:`pill-btn ${E.status==="mastered"?"active":""}`,onClick:()=>he("status","mastered"),children:[i.jsx("span",{className:"dot dot-master"}),"Master"," ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.mastered})]})]})]}),i.jsxs("div",{className:"filter-group-box",children:[i.jsx("span",{className:"filter-group-label",children:"Difficulty"}),i.jsxs("div",{className:"row-wrap",children:[i.jsxs("button",{className:`pill-btn ${E.diff==="easy"?"active":""}`,onClick:()=>he("diff","easy"),children:["🟢 Easy ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.easy})]}),i.jsxs("button",{className:`pill-btn ${E.diff==="good"?"active":""}`,onClick:()=>he("diff","good"),children:["🟡 Good ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.good})]}),i.jsxs("button",{className:`pill-btn ${E.diff==="hard"?"active":""}`,onClick:()=>he("diff","hard"),children:["🔴 Hard ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.hard})]})]})]}),i.jsxs("div",{className:"filter-group-box",children:[i.jsx("span",{className:"filter-group-label",children:"Priority"}),i.jsxs("div",{className:"row-wrap",children:[i.jsxs("button",{className:`pill-btn ${E.prio==="high"?"active":""}`,onClick:()=>he("prio","high"),children:["🔥 High ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.high})]}),i.jsxs("button",{className:`pill-btn ${E.prio==="med"?"active":""}`,onClick:()=>he("prio","med"),children:["⚡ Med ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.med})]}),i.jsxs("button",{className:`pill-btn ${E.prio==="low"?"active":""}`,onClick:()=>he("prio","low"),children:["🌱 Low ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.low})]})]})]}),i.jsxs("div",{className:"filter-group-box",children:[i.jsx("span",{className:"filter-group-label",children:"Result tag"}),i.jsxs("div",{className:"row-wrap",children:[i.jsxs("button",{className:`pill-btn ${E.autoTag==="right"?"active":""}`,onClick:()=>he("autoTag","right"),children:["✅ Right ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.right})]}),i.jsxs("button",{className:`pill-btn ${E.autoTag==="wrong"?"active":""}`,onClick:()=>he("autoTag","wrong"),children:["❌ Wrong ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.wrong})]}),i.jsxs("button",{className:`pill-btn ${E.autoTag==="skipped"?"active":""}`,onClick:()=>he("autoTag","skipped"),children:["⏭ Skipped ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.skipped})]})]})]}),i.jsxs("div",{className:"filter-group-box",children:[i.jsx("span",{className:"filter-group-label",children:"Time per question"}),i.jsxs("div",{className:"row-wrap",children:[i.jsxs("button",{className:`pill-btn ${E.paceTag==="slow"?"active":""}`,onClick:()=>he("paceTag","slow"),children:["🐢 >60s ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.slow})]}),i.jsxs("button",{className:`pill-btn ${E.paceTag==="fast"?"active":""}`,onClick:()=>he("paceTag","fast"),children:["⚡ <60s ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.fast})]})]})]}),i.jsxs("div",{className:"filter-group-box",children:[i.jsx("span",{className:"filter-group-label",children:"Flags & SRS"}),i.jsxs("div",{className:"row-wrap",children:[i.jsxs("button",{className:`pill-btn ${E.flag==="bookmark"?"active":""}`,onClick:()=>he("flag","bookmark"),children:["⭐ ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.bookmark})]}),i.jsxs("button",{className:`pill-btn ${E.flag==="doubt"?"active":""}`,onClick:()=>he("flag","doubt"),children:["❓ ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.doubt})]}),i.jsxs("button",{className:`pill-btn ${E.flag==="due"?"active":""}`,onClick:()=>he("flag","due"),children:["🔄 SRS Due ",i.jsx("span",{style:{color:"var(--text-light)"},children:pt.due})]})]})]})]})]})}),i.jsxs("main",{className:"main-stage container"+(Object.keys(k).length?"":" no-data"),children:[!Object.keys(k).length&&i.jsx("div",{className:"empty-bank",style:{margin:"20px 0",padding:"40px 24px",textAlign:"center",background:"var(--surface)",border:"1px dashed var(--border-strong)",borderRadius:"14px",color:"var(--text)"},children:i.jsxs("div",{style:{display:"flex",flexDirection:"column",alignItems:"center",gap:"10px"},children:[i.jsx("div",{style:{fontSize:"34px"},children:"📂"}),i.jsx("div",{style:{fontSize:"16px",fontWeight:800},children:"No questions loaded yet"}),i.jsx("div",{style:{fontSize:"13px",color:"var(--text-muted)",maxWidth:"520px",lineHeight:"1.6"},children:"Upload your year folder (or a parent folder containing year subfolders) to load the real questions, options, answers and solutions into RAM."}),i.jsx("button",{className:"btn-chip",style:{background:"var(--blue)",borderColor:"var(--blue)",color:"#fff",padding:"9px 16px",fontWeight:800},onClick:()=>na(!0),children:"📁 Load Questions"})]})}),lt==="type"&&i.jsx("div",{className:"section-ribbon",children:el.map(f=>{const A=f.id===ut,zzS=zzSecStats(f),zzTot=zzS.qs||1;let M=zzS.weak,q=zzS.mastered;const Mt=Math.round(q/zzTot*100);return i.jsxs("div",{className:`sec-card ${A?f.activeClass:""}`,onClick:()=>{dt(f.id);Dt(0);setTopicFilter("all");setSubFilter("all");},children:[i.jsxs("div",{className:"row-between",children:[i.jsxs("div",{className:"row-wrap",children:[i.jsx("div",{className:"sec-icon",children:f.icon}),i.jsxs("div",{children:[i.jsx("div",{className:"sec-title",children:f.name}),i.jsxs("div",{className:"sec-sub",children:[i.jsx("strong",{children:f.chapters.length})," chapters · ",i.jsx("strong",{children:zzS.shifts})," shifts"]})]})]}),i.jsx("span",{className:"badge-count",children:[zzS.qs.toLocaleString()," Qs"]})]}),i.jsxs("div",{style:{marginTop:"10px"},children:[i.jsxs("div",{className:"prog-track",children:[i.jsx("div",{className:"prog-master",style:{width:`${q/zzTot*100}%`}}),i.jsx("div",{className:"prog-weak",style:{width:`${M/zzTot*100}%`}})]}),i.jsxs("div",{className:"row-between",style:{fontSize:"11px",color:"var(--text-muted)"},children:[i.jsxs("span",{children:["Mastered:"," ",i.jsxs("strong",{style:{color:"var(--emerald)"},children:[Mt,"%"]})," (",q,")"]}),i.jsx("strong",{style:{color:"var(--blue)"},children:A?"● Active Section":"Select →"})]})]})]},f.id)})}),lt==="type"&&L==="split"&&i.jsxs("div",{className:"split-layout",children:[i.jsxs("div",{className:"panel",children:[i.jsxs("div",{className:"panel-header",children:[i.jsxs("div",{children:[i.jsxs("h2",{style:{fontSize:"15px",fontWeight:800},children:[bt.icon," ",bt.name," · ",Ee.length," ","Chapters"]}),i.jsx("p",{style:{fontSize:"12px",color:"var(--text-muted)"},children:"Click any chapter card on the left to inspect its questions & SRS schedule on the right →"})]}),i.jsx("span",{className:"badge-count",children:zzSecStats(bt).qs.toLocaleString()+" Qs · "+zzYearShifts+" shifts"})]}),i.jsx("div",{className:"cards-grid-compact zz-chapter-grid",children:Ee.map(f=>i.jsxs("div",{className:`item-card ${oe&&f.origIdx===oe.origIdx?"selected":""}`,onClick:()=>{Dt(f.origIdx);setTopicFilter("all");setSubFilter("all");},children:[i.jsxs("div",{children:[i.jsxs("div",{className:"row-between",children:[i.jsxs("span",{className:"yield-tag",children:[f.isHighYield?"🔥 ":"",f.weightPct,"% share"]}),i.jsxs("span",{className:"mono",style:{fontSize:"12px",fontWeight:800},children:[f.qs," Qs"]})]}),i.jsx("div",{className:"card-title",title:f.name,children:f.name}),i.jsxs("div",{className:"prog-track",children:[i.jsx("div",{className:"prog-master",style:{width:`${f.mastered/(f.qs||1)*100}%`}}),i.jsx("div",{className:"prog-weak",style:{width:`${f.weak/(f.qs||1)*100}%`}})]}),i.jsxs("div",{className:"card-meta-row",children:[i.jsxs("span",{children:["🔴 ",f.weak]}),i.jsxs("span",{children:["⚪ ",f.learning]}),i.jsxs("span",{style:{color:"var(--emerald)"},children:["✅ ",f.mastered]})]}),i.jsxs("div",{className:"card-meta-row",style:{fontSize:"10px",color:"var(--text-light)",marginBottom:"2px"},children:[i.jsxs("span",{children:[f.papers," papers · ~",f.avgPerShift,"/shift"]}),i.jsxs("span",{children:["⭐ ",f.bookmark]})]})]}),i.jsx("button",{className:"start-btn",onClick:A=>{A.stopPropagation(),zzOpenExam(1,bt.qRange[0],bt.id,f.origIdx,"section")},children:"⏱️ Start timed test"})]},f.origIdx))})]}),i.jsx("div",{className:"panel panel-sticky",children:oe?i.jsxs("div",{children:[i.jsxs("div",{className:"panel-header",children:[i.jsxs("div",{children:[i.jsxs("div",{className:"row-wrap",children:[i.jsx("h3",{style:{fontSize:"15px",fontWeight:800},children:oe.name}),i.jsxs("span",{className:"badge-count mono",children:[(subFilter!=="all"||topicFilter!=="all"?(filteredQList.length+" (filtered) / "):"")+oe.qList.length," / ",oe.qs," Qs"]})]}),i.jsxs("p",{style:{fontSize:"11px",color:"var(--text-muted)",marginTop:"3px"},children:["📁 ",bt.name," · Weightage:"," ",i.jsxs("strong",{children:[oe.weightPct,"%"]})," · Chip format:"," ",i.jsx("code",{className:"mono",children:"Mock#·Q#"})]})]}),i.jsx("button",{className:"btn-chip",style:{background:"var(--blue)",borderColor:"var(--blue)",color:"#fff"},onClick:()=>Lt(1,bt.qRange[0],bt.id,oe.origIdx),children:"⏱️ Drill Chapter"})]}),i.jsxs("div",{className:"legend-strip",children:[i.jsxs("div",{className:"row-wrap",style:{gap:"12px"},children:[i.jsxs("span",{children:[i.jsx("span",{className:"dot dot-weak"}),"Weak (",oe.weak,")"]}),i.jsxs("span",{children:[i.jsx("span",{className:"dot dot-learn"}),"Learn (",oe.learning,")"]}),i.jsxs("span",{children:[i.jsx("span",{className:"dot dot-master"}),"Mastered (",oe.mastered,")"]})]}),i.jsx("strong",{style:{color:"var(--blue)"},children:"Click any box to solve + SRS →"})]}),(() => {
     const secH = window.SSC_TAGS_INDEX?.hierarchy?.[bt.id];
     const zzAppKeySet = new Set((oe.qList || []).map(q => q && (q.key || (q.mockNum != null && q.qNum != null ? `M${q.mockNum}-Q${q.qNum}` : null))).filter(Boolean));
     const zzChCandidates = secH ? Object.values(secH.chapters) : [];
@@ -3279,6 +3355,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
 .zz-sol-editor{margin:0;padding:16px 18px;min-height:170px;max-height:none;overflow:auto;border:0;border-bottom:1px solid #e5e7eb;border-radius:0;background:#fff;outline:none;font-size:15px;line-height:1.75;color:#111827}
 .zz-sol-editor:focus{border-color:#2563eb;box-shadow:0 0 0 3px #2563eb1a}
 .zz-sol-editor:empty:before{content:attr(data-ph);color:#9ca3af;font-size:13px;font-weight:500}
+.zz-sol-editor img,.zz-gsol img,.solution-text img{max-width:100%;height:auto;display:block;margin:10px 0;border:1px solid #e5e7eb;border-radius:8px}
 .zz-gsol{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;font-size:15px;line-height:1.75;color:#1f1f1f;word-wrap:break-word}
 .zz-gsol p{margin:0 0 10px}
 .zz-gsol h1,.zz-gsol h2,.zz-gsol h3,.zz-gsol h4,.zz-gsol h5,.zz-gsol h6{margin:18px 0 8px;font-weight:700;line-height:1.35;color:#1f1f1f}
@@ -3296,6 +3373,11 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
 .zz-gsol img{max-width:100%;height:auto;max-height:min(360px,55vh);display:block;margin:10px 0}
 .zz-gsol .zz-math-display{text-align:center;margin:10px 0;overflow-x:auto}
 .zz-gsol .katex-display{margin:10px 0}
+/* Richer, darker solution text: thin KaTeX italic letters were reading as faded grey next to bold body text */
+.zz-gsol,.zz-sol-editor,.solution-text{color:#0b1220}
+.zz-gsol h1,.zz-gsol h2,.zz-gsol h3,.zz-gsol h4,.zz-gsol h5,.zz-gsol h6{color:#0b1220}
+.katex{-webkit-text-stroke:.016em currentColor}
+.zz-gsol .katex,.zz-sol-editor .katex,.solution-text .katex{color:#0b1220}
 .tb-img{width:auto!important;height:auto!important;max-width:100%!important;max-height:min(360px,55vh)!important;object-fit:contain;display:block;margin:10px auto}
 .solution-text img,.q-prompt-box img,.exam-qtext img,.opt-btn img{max-width:100%;max-height:min(360px,55vh);height:auto}
 @media (max-width:640px){.drawer-panel{max-width:100%}.drawer-body{padding:16px}.drawer-footer{flex-wrap:wrap;gap:8px}}
@@ -3769,6 +3851,9 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     background: linear-gradient(180deg, rgba(20, 30, 48, 0.92), rgba(12, 19, 32, 0.96));
     box-shadow: var(--shadow);
   }
+  #view-study { display: flex; flex-direction: column; }
+  #view-study .study-layout { order: 1; }
+  #view-study .dashboard { order: 2; margin-top: 16px; margin-bottom: 0; }
   .dashboard {
     display: grid;
     grid-template-columns: minmax(0, 1.02fr) minmax(0, 1.45fr);
@@ -3847,7 +3932,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   .seg-unseen { background: #334155; }
   .overview-grid {
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: 7px;
   }
   .ov-card {
@@ -3861,6 +3946,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   .ov-label { color: var(--faint); font-size: 9px; font-weight: 700; letter-spacing: 0.025em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .ov-card b { display: block; font-size: 19px; letter-spacing: -0.03em; margin-top: 2px; font-variant-numeric: tabular-nums; }
   .dot-unseen { background: #475569; }
+  .dot-revise { background: var(--blue); }
   .dot-mastered { background: var(--violet); }
   .dot-good { background: var(--green); }
   .dot-hard { background: var(--amber); }
@@ -3894,6 +3980,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   .track-table-row .tsteps { color: var(--faint); font-size: 9.5px; letter-spacing: 0.01em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; }
   .track-table-row .tcount { color: var(--muted); font-variant-numeric: tabular-nums; }
   .t-dot { width: 7px; height: 7px; border-radius: 50%; flex: 0 0 auto; }
+  .t-revise { background: var(--blue); }
   .t-mastered { background: var(--violet); }
   .t-good { background: var(--green); }
   .t-hard { background: var(--amber); }
@@ -3914,6 +4001,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     font-size: 9.5px; font-weight: 800; letter-spacing: 0.045em; text-transform: uppercase;
     white-space: nowrap;
   }
+  .badge-revise { color: #7dd3fc; background: rgba(56, 189, 248, 0.10); border-color: rgba(56, 189, 248, 0.28); }
   .badge-mastered { color: #c4b5fd; background: rgba(167, 139, 250, 0.12); border-color: rgba(167, 139, 250, 0.30); }
   .badge-good { color: #6ee7b7; background: rgba(52, 211, 153, 0.11); border-color: rgba(52, 211, 153, 0.28); }
   .badge-hard { color: #fcd34d; background: rgba(251, 191, 36, 0.10); border-color: rgba(251, 191, 36, 0.28); }
@@ -4078,7 +4166,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
 
   /* ---------- New question / start ---------- */
   .card-lead { margin: 17px 0 0; color: var(--muted); font-size: 12.5px; max-width: 580px; line-height: 1.6; }
-  .track-options { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; margin-top: 18px; }
+  .track-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 9px; margin-top: 18px; }
   .track-option {
     appearance: none; cursor: pointer; text-align: left;
     border: 1px solid var(--border);
@@ -4090,11 +4178,13 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     min-width: 0;
   }
   .track-option:hover { transform: translateY(-2px); background: rgba(255, 255, 255, 0.033); }
+  .track-option.to-revise:hover { border-color: rgba(56, 189, 248, 0.50); box-shadow: 0 8px 25px rgba(56, 189, 248, 0.07); }
   .track-option.to-mastered:hover { border-color: rgba(167, 139, 250, 0.55); box-shadow: 0 8px 25px rgba(167, 139, 250, 0.07); }
   .track-option.to-good:hover { border-color: rgba(52, 211, 153, 0.50); box-shadow: 0 8px 25px rgba(52, 211, 153, 0.07); }
   .track-option.to-hard:hover { border-color: rgba(251, 191, 36, 0.50); box-shadow: 0 8px 25px rgba(251, 191, 36, 0.07); }
   .track-option-top { display: flex; align-items: center; justify-content: space-between; gap: 6px; }
   .track-name { font-size: 10px; font-weight: 850; letter-spacing: 0.075em; text-transform: uppercase; }
+  .to-revise .track-name { color: var(--blue); }
   .to-mastered .track-name { color: var(--violet); }
   .to-good .track-name { color: var(--green); }
   .to-hard .track-name { color: var(--amber); }
@@ -4103,9 +4193,31 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   .track-chain i { color: #475569; font-style: normal; font-size: 8px; }
   .track-first { color: var(--faint); font-size: 9px; margin-top: auto; }
   .track-first b { color: var(--muted); font-weight: 650; }
-  .track-start { color: var(--text); font-size: 10.5px; font-weight: 750; display: inline-flex; align-items: center; gap: 5px; }
+  .track-start { margin-top: 3px; padding: 8px 10px; border: 1px solid var(--border-strong); border-radius: 8px; background: rgba(148, 163, 184, 0.08); color: var(--text); font-size: 10.5px; font-weight: 800; display: flex; align-items: center; justify-content: center; gap: 6px; }
   .track-start::after { content: "→"; color: var(--faint); transition: transform .15s; }
+  .track-option:hover .track-start { border-color: var(--accent); background: rgba(94, 234, 212, 0.10); color: #99f6e4; }
   .track-option:hover .track-start::after { transform: translateX(3px); color: var(--accent); }
+  .start-block { margin-top: 15px; padding: 14px 16px; border: 1px solid rgba(94, 234, 212, 0.28); border-left: 3px solid var(--accent); border-radius: 12px; background: rgba(94, 234, 212, 0.055); display: flex; flex-direction: column; gap: 6px; }
+  .start-block-row { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; }
+  .start-block-copy { display: flex; flex-direction: column; gap: 3px; flex: 1 1 240px; }
+  .start-step { font-size: 9.5px; font-weight: 850; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); }
+  .start-step-title { font-size: 14px; font-weight: 750; color: var(--text); }
+  .start-step-sub { font-size: 11.5px; color: var(--muted); line-height: 1.5; }
+  .start-step-sub b { color: var(--text); }
+  .btn-solve-q {
+    appearance: none; cursor: pointer; border: 0; border-radius: 10px;
+    padding: 11px 16px; font-size: 12.5px; font-weight: 800; letter-spacing: 0.01em;
+    background: var(--accent); color: #052e2b; white-space: nowrap;
+    box-shadow: 0 6px 20px rgba(94, 234, 212, 0.22);
+    transition: transform .15s, filter .15s, box-shadow .15s;
+  }
+  .btn-solve-q:hover { transform: translateY(-1px); filter: brightness(1.06); box-shadow: 0 8px 24px rgba(94, 234, 212, 0.30); }
+  .step2-head { margin-top: 18px; display: flex; align-items: baseline; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+  .step2-label { font-size: 10px; font-weight: 850; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+  .step2-hint { font-size: 11px; color: var(--faint); }
+  .track-hint { font-size: 10px; color: var(--muted); line-height: 1.35; }
+  .next-queue-bar { margin-top: 16px; padding: 12px 14px; border: 1px solid rgba(56, 189, 248, 0.25); border-radius: 11px; background: rgba(56, 189, 248, 0.055); display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .next-queue-bar p { margin: 0; font-size: 11.5px; color: var(--muted); line-height: 1.45; flex: 1 1 220px; }
 
   /* ---------- Empty / completed states ---------- */
   .state-card { min-height: 440px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 30px 20px; }
@@ -4146,6 +4258,15 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   .bank-search::placeholder { color: var(--faint); }
   .bank-search:focus { border-color: var(--accent); outline: none; box-shadow: 0 0 0 3px rgba(94, 234, 212, 0.07); }
   .filter-row { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 16px; }
+  .filter-row-meta { margin-top: 8px; padding-top: 10px; border-top: 1px dashed var(--border); gap: 7px; align-items: flex-start; }
+  .filter-group { display: flex; flex-direction: column; gap: 5px; border: 1px solid var(--border); border-radius: 10px; padding: 6px 8px 7px; background: rgba(255, 255, 255, 0.02); }
+  .filter-group-label { color: var(--faint); font-size: 8px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; margin: 0; }
+  .filter-group-values { display: flex; flex-wrap: wrap; gap: 5px; align-items: center; }
+  .filter-pill.meta-pill { font-size: 10px; padding: 4px 9px; }
+  .meta-clear-all { align-self: center; margin-top: 4px; }
+  .filter-pill .fdot { display: inline-block; width: 6px; height: 6px; border-radius: 50%; margin-right: 5px; vertical-align: 1px; }
+  .filter-pill.meta-clear { border-style: dashed; color: var(--faint); padding: 3px 8px; font-size: 9.5px; }
+  .filter-pill.meta-clear:hover { border-color: var(--border-strong); color: var(--text); }
   .filter-pill {
     appearance: none; cursor: pointer;
     border: 1px solid var(--border);
@@ -4191,6 +4312,8 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   .chip-due { border-color: rgba(251, 113, 133, 0.42); background: rgba(251, 113, 133, 0.055); }
   .chip-due .qc-dot { background: var(--rose); box-shadow: 0 0 5px rgba(251, 113, 133, 0.6); }
   .chip-due .qc-meta { color: #fda4af; }
+  .chip-revise { border-color: rgba(56, 189, 248, 0.22); }
+  .chip-revise .qc-dot { background: var(--blue); }
   .chip-mastered { border-color: rgba(167, 139, 250, 0.22); }
   .chip-mastered .qc-dot { background: var(--violet); }
   .chip-good { border-color: rgba(52, 211, 153, 0.18); }
@@ -4293,7 +4416,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   @media (max-width: 1080px) {
     .dashboard { grid-template-columns: 1fr; }
     .study-layout { grid-template-columns: minmax(0, 1fr) 300px; }
-    .overview-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    .overview-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   }
   @media (max-width: 900px) {
     .shell { padding: 0 15px 44px; }
@@ -4360,7 +4483,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     .today-stats { width: 100%; }
     .question-head h2 { font-size: 27px; }
     .overview-grid { grid-template-columns: repeat(3, 1fr); }
-    .ov-card:last-child { grid-column: span 2; }
+    .ov-card:last-child { grid-column: auto; }
   }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation-duration: .001ms !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
@@ -4373,6 +4496,56 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   }
   .btn-back:hover { border-color: var(--accent); color: var(--accent); }
 
+  /* ---------- Live question list in study view ---------- */
+  .study-main-col { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+  .live-list-panel { padding: 18px 20px; min-width: 0; }
+  .live-list-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  .live-list-title-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; margin-top: 3px; }
+  .live-list-title-row h3 { margin: 0; font-size: 16px; letter-spacing: -0.02em; }
+  .live-list-counts { font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .live-list-counts .llc-done b { color: var(--green); }
+  .live-list-counts .llc-left b { color: var(--text); }
+  .live-list-counts .llc-today b { color: var(--accent); }
+  .live-list-search-wrap { position: relative; flex: 0 1 220px; min-width: 155px; }
+  .live-list-search-wrap span { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); color: var(--faint); font-size: 12px; pointer-events: none; }
+  .live-list-search { padding: 7px 10px 7px 28px; font-size: 11.5px; border-radius: 8px; }
+  .live-filter-row { margin-top: 11px; margin-bottom: 10px; gap: 5px; }
+  .live-list-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 6px;
+    max-height: 320px;
+    overflow-y: auto;
+    padding: 3px 4px 4px 3px;
+    scrollbar-width: thin;
+  }
+  .q-chip.is-done { background: rgba(52, 211, 153, 0.045); }
+  .q-chip.is-done .qc-num { color: var(--text); }
+  .q-chip.chip-unseen { opacity: 0.72; }
+  .q-chip.chip-unseen:hover { opacity: 1; }
+  .q-chip.is-current {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+    border-color: var(--accent);
+    background: rgba(94, 234, 212, 0.09);
+    opacity: 1;
+    box-shadow: 0 0 14px rgba(94, 234, 212, 0.14);
+  }
+  .qc-right { display: inline-flex; align-items: center; gap: 4px; flex-shrink: 0; }
+  .qc-mark { font-size: 9.5px; font-weight: 850; line-height: 1; }
+  .qc-mark.is-pass { color: var(--green); }
+  .qc-mark.is-fail { color: var(--rose); }
+  .qc-mark.is-skip { color: var(--muted); }
+  .qc-now {
+    font-size: 8px; font-weight: 900; letter-spacing: 0.06em; line-height: 1;
+    padding: 2px 5px; border-radius: 999px;
+    background: var(--accent); color: #04201b;
+  }
+  @media (max-width: 680px) {
+    .live-list-panel { padding: 15px 14px; }
+    .live-list-grid { grid-template-columns: repeat(auto-fill, minmax(90px, 1fr)); max-height: 280px; }
+  }
+
     </style>
 <div class="fsrs-root" id="fsrsRoot">
 <div class="shell">
@@ -4380,12 +4553,12 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     <div class="brand">
       <div class="brand-mark" aria-hidden="true">Σ</div>
       <div class="brand-text">
-        <h1>Math SRS</h1>
-        <p>1,173 questions · fixed intervals</p>
+        <h1>Revision</h1>
+        <p>11× fixed rounds · 1,173 questions · session-only</p>
       </div>
     </div>
     <nav class="segmented" aria-label="Views">
-      <button type="button" class="seg-btn is-active" data-view="study" aria-selected="true">Study</button>
+      <button type="button" class="seg-btn is-active" data-view="study" aria-selected="true">Today</button>
       <button type="button" class="seg-btn" data-view="bank" aria-selected="false">Question bank</button>
     </nav>
     <div class="topbar-stats">
@@ -4394,9 +4567,8 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     </div>
     <div class="top-actions">
       <button type="button" class="btn btn-back" id="btnBackToPractice" title="Back to Speed Booster">← Practice</button>
-      <button type="button" class="btn btn-export" id="btnExport">Export</button>
-      <button type="button" class="btn" id="btnImport">Import</button>
-      <input type="file" id="fileImport" accept="application/json,.json" hidden>
+      <button type="button" class="btn" id="btnPlan" title="Open the 6-month revision plan">📅 Plan</button>
+      <button type="button" class="btn btn-export" id="btnBackup" title="Open the Booster progress backup">☁ Backup</button>
     </div>
   </header>
 
@@ -4428,7 +4600,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
           <div class="panel-head">
             <div>
               <p class="eyebrow">Overall progress</p>
-              <h2><span id="overallCompleted">0</span> <span class="muted">/ 1,173 completed</span></h2>
+              <h2><span id="overallCompleted">0</span> <span class="muted">/ 1,173 studied</span></h2>
             </div>
             <span class="due-badge" id="overallDue">0 due</span>
           </div>
@@ -4441,6 +4613,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
           </div>
           <div class="overview-grid">
             <div class="ov-card"><span class="ov-dot dot-unseen"></span><span class="ov-label">Unseen</span><b id="countUnseen">1173</b></div>
+            <div class="ov-card"><span class="ov-dot dot-revise"></span><span class="ov-label">Revise 11×</span><b id="countRevise">0</b></div>
             <div class="ov-card"><span class="ov-dot dot-mastered"></span><span class="ov-label">Mastered</span><b id="countMastered">0</b></div>
             <div class="ov-card"><span class="ov-dot dot-good"></span><span class="ov-label">Good</span><b id="countGood">0</b></div>
             <div class="ov-card"><span class="ov-dot dot-hard"></span><span class="ov-label">Hard</span><b id="countHard">0</b></div>
@@ -4450,7 +4623,27 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
       </div>
 
       <div class="study-layout">
-        <section class="panel study-panel" id="studyPanel" aria-live="polite"></section>
+        <div class="study-main-col">
+          <section class="panel study-panel" id="studyPanel" aria-live="polite"></section>
+          <section class="panel live-list-panel" id="liveListPanel" aria-label="Live question list">
+            <div class="live-list-head">
+              <div>
+                <p class="eyebrow">Live question list</p>
+                <div class="live-list-title-row">
+                  <h3>All questions</h3>
+                  <span class="live-list-counts" id="liveListCounts"></span>
+                </div>
+              </div>
+              <div class="live-list-search-wrap">
+                <span aria-hidden="true">⌕</span>
+                <input type="search" id="liveListSearch" class="bank-search live-list-search" placeholder="Search # or topic" autocomplete="off">
+              </div>
+            </div>
+            <div class="filter-row live-filter-row" id="liveFilterRow"></div>
+            <div class="live-list-grid" id="liveListGrid"></div>
+            <div class="empty-note is-hidden" id="liveListEmpty">No questions match this filter.</div>
+          </section>
+        </div>
         <aside class="panel rail" id="rail"></aside>
       </div>
     </section>
@@ -4468,6 +4661,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
           </div>
         </div>
         <div class="filter-row" id="filterRow"></div>
+        <div class="filter-row filter-row-meta" id="metaFilterRow"></div>
         <p class="bank-summary" id="bankSummary"></p>
         <div class="bank-grid" id="bankGrid"></div>
         <div class="empty-note is-hidden" id="bankEmpty">No questions match this search.</div>
@@ -4477,7 +4671,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
 
   <footer class="footer">
     <span>Progress autosaves in this browser. <b>Export a JSON backup regularly.</b></span>
-    <span>Fixed tracks only — no Anki / SM-2 scheduling.</span>
+    <span>11 fixed rounds only — no Anki / SM-2 scheduling.</span>
   </footer>
 </div>
 
@@ -4507,16 +4701,17 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   var TIMER_SECONDS = 180;
   var STORAGE_KEY = 'speed_booster_fixed_srs_v1';
   var APP_ID = 'speed-booster-fixed-srs';
-  var APP_NAME = 'Speed Booster Fixed-Interval Math SRS';
+  var APP_NAME = 'Speed Booster · Revision (11× fixed rounds)';
   var VERSION = 1;
   var MS_DAY = 86400000;
 
   var TRACKS = {
+    revise: { key: 'revise', name: 'Revise 11×', steps: [1, 3, 7, 15, 30, 45, 60, 75, 90, 105, 120] },
     mastered: { key: 'mastered', name: 'Mastered', steps: [30, 120, 180] },
     good: { key: 'good', name: 'Good', steps: [3, 15, 30, 60, 90, 150] },
     hard: { key: 'hard', name: 'Hard', steps: [1, 3, 7, 15, 30, 30, 60, 90, 120] }
   };
-  var TRACK_ORDER = ['mastered', 'good', 'hard'];
+  var TRACK_ORDER = ['revise', 'mastered', 'good', 'hard'];
 
   function pad2(n) { return String(n).padStart(2, '0'); }
 
@@ -4620,12 +4815,13 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
 
   function getCounts(state, today) {
     today = today || dateKey(new Date());
-    var c = { unseen: 0, mastered: 0, good: 0, hard: 0, completed: 0, due: 0, scheduled: 0 };
+    var c = { unseen: 0, revise: 0, mastered: 0, good: 0, hard: 0, completed: 0, due: 0, scheduled: 0 };
     for (var i = 1; i <= TOTAL_QUESTIONS; i++) {
       var q = state.questions[String(i)];
       if (!q) continue;
       if (q.completed) { c.completed++; continue; }
       if (!q.track || !TRACKS[q.track]) { c.unseen++; continue; }
+      if (c[q.track] == null) c[q.track] = 0;
       c[q.track]++;
       if (q.due && q.due <= today) c.due++;
       else c.scheduled++;
@@ -4723,7 +4919,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     if (!q) return { ok: false, message: 'Question #' + id + ' was not found.' };
     if (q.completed || q.track) return { ok: false, message: 'Question #' + id + ' has already been started.' };
     var def = TRACKS[track];
-    if (!def) return { ok: false, message: 'Choose one of the three fixed tracks.' };
+    if (!def) return { ok: false, message: 'Choose one of the fixed tracks.' };
 
     var daily = computeDaily(state, stamp);
     if (daily.done >= DAILY_LIMIT) return { ok: false, message: 'Your 50-question daily limit is already complete.' };
@@ -4883,6 +5079,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
 
   function normalizeTrack(value) {
     var v = String(value == null ? '' : value).trim().toLowerCase();
+    if (v === 'revise' || v === 'revision' || v === 'r11' || v === 'revise11') return 'revise';
     if (v === 'mastered' || v === 'master' || v === 'm') return 'mastered';
     if (v === 'good' || v === 'g') return 'good';
     if (v === 'hard' || v === 'h') return 'hard';
@@ -5087,8 +5284,13 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   var storageWarned = false;
   var currentView = 'study';
   var bankFilter = 'all';
+  var bankMeta = {};
   var bankQuery = '';
   var bankSearchTimer = null;
+  var liveListFilter = 'all';
+  var liveListQuery = '';
+  var liveListSearchTimer = null;
+  var lastScrolledFocusId = null;
   var currentCard = { type: 'empty', id: null };
   var lastKnownDay = M.dateKey(new Date());
   var modalQuestionId = null;
@@ -5105,13 +5307,25 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     notified: false
   };
 
+  // The Booster keeps progress in RAM and restores it only from a backup file.
+  // Revision must follow the same session lifecycle, otherwise it can show
+  // tracks that the Booster and the plan have no record of.
+  state = M.createState();
   try {
-    var saved = localStorage.getItem(M.STORAGE_KEY);
-    if (saved) state = M.normalizeImportedState(JSON.parse(saved)).state;
-    else state = M.createState();
+    // Keep the previous session recoverable instead of silently discarding it.
+    var zzPrev = localStorage.getItem(M.STORAGE_KEY);
+    if (zzPrev) {
+      try {
+        var zzPrevQs = JSON.parse(zzPrev).questions || {};
+        var zzHadWork = Object.keys(zzPrevQs).some(function (k) {
+          var r = zzPrevQs[k] || {};
+          return r.track || r.completed || Number(r.passes) > 0;
+        });
+        if (zzHadWork) localStorage.setItem('speed_booster_fixed_srs_prev_v1', zzPrev);
+      } catch (e) {}
+    }
+    localStorage.setItem(M.STORAGE_KEY, JSON.stringify(state));
   } catch (err) {
-    console.warn('Could not load saved progress:', err);
-    state = M.createState();
     loadIssue = true;
   }
 
@@ -5148,6 +5362,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   }
 
   function trackBadgeClass(track) {
+    if (track === 'revise') return 'badge-revise';
     if (track === 'mastered') return 'badge-mastered';
     if (track === 'good') return 'badge-good';
     return 'badge-hard';
@@ -5158,6 +5373,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     renderTop(daily);
     renderDashboard(daily);
     renderStudy(daily);
+    renderLiveList(daily);
     renderRail(daily);
     saveState();
     if (!$('#view-bank').classList.contains('is-hidden')) renderBank();
@@ -5169,7 +5385,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   }
 
   function renderDashboard(daily) {
-    var counts = M.getCounts(state, daily.today);
+    var counts = zzProgressCounts(daily.today);
     var pct = Math.min(100, (daily.done / M.DAILY_LIMIT) * 100);
     $('#progressRing').style.setProperty('--p', pct.toFixed(1));
     $('#doneToday').textContent = daily.done;
@@ -5202,9 +5418,14 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     $('#heroTitle').textContent = title;
     $('#heroSub').textContent = sub;
 
-    $('#overallCompleted').textContent = counts.completed;
+    // Overall progress = every question touched by either engine (Revision track) or Booster tag.
+    // counts.* already includes both sources, so the board matches the bank row exactly.
+    var studiedTotal = counts.touched;
+    var unseenLeft = counts.unseen;
+    $('#overallCompleted').textContent = studiedTotal.toLocaleString('en-US');
     $('#overallDue').textContent = counts.due + ' due';
-    $('#countUnseen').textContent = counts.unseen;
+    $('#countUnseen').textContent = unseenLeft.toLocaleString('en-US');
+    $('#countRevise').textContent = counts.revise;
     $('#countMastered').textContent = counts.mastered;
     $('#countGood').textContent = counts.good;
     $('#countHard').textContent = counts.hard;
@@ -5212,7 +5433,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
 
     var total = M.TOTAL_QUESTIONS;
     var segs = [
-      ['#segUnseen', counts.unseen],
+      ['#segUnseen', unseenLeft],
       ['#segMastered', counts.mastered],
       ['#segGood', counts.good],
       ['#segHard', counts.hard],
@@ -5300,7 +5521,20 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
         '<span>' + q.passes + ' pass' + (q.passes === 1 ? '' : 'es') + ' · ' + q.fails + ' fail' + (q.fails === 1 ? '' : 's') + '</span>' +
       '</div>' +
       stepList(q) +
+      (!zzFocus ? (
+        '<div class="start-block">' +
+          '<div class="start-block-row">' +
+            '<div class="start-block-copy">' +
+              '<span class="start-step">Step 1 · Solve first</span>' +
+              '<span class="start-step-title">Open Question #' + id + '</span>' +
+              '<span class="start-step-sub">View the question and solve it in Practice on the right before marking Pass or Fail.</span>' +
+            '</div>' +
+            '<button type="button" class="btn-solve-q" data-open-question="' + id + '">Solve Question #' + id + ' →</button>' +
+          '</div>' +
+        '</div>'
+      ) : '') +
       ((!zzFocus || !zzFutureDue) ? (
+      (!zzFocus ? '<div class="step2-head"><span class="step2-label">Step 2 · Mark result</span><span class="step2-hint">Did you solve Question #' + id + ' correctly?</span></div>' : '') +
       '<div class="review-actions">' +
         '<button type="button" class="action-btn pass" data-pass="1">' +
           '<span class="action-kicker">PASS</span>' +
@@ -5313,19 +5547,32 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
           '<small>Next review in 3 days · ' + M.fmtDate(M.addDaysKey(3)) + '</small>' +
         '</button>' +
       '</div>'
-      ) : '<p class="card-lead">PASS / FAIL unlock when this question is due in the fixed queue (' + M.fmtDate(q.due) + '). Use the popup on the right meanwhile.</p>') +
+      ) : (
+        '<div class="next-queue-bar">' +
+          '<p>Scheduled for <b>' + M.fmtDate(q.due) + '</b>. Finish solving Question #' + id + ' on the right, then move on.</p>' +
+          '<button type="button" class="btn-solve-q" data-next-queue="1">Next in Today\'s Queue →</button>' +
+        '</div>'
+      )) +
       upgradeHTML;
   }
 
   function newCardHTML(q, daily) {
     var id = Number(Object.keys(state.questions).find(function (key) { return state.questions[key] === q; }));
-    var options = M.TRACK_ORDER.map(function (key) {
+    var trackOrder = ['revise', 'hard', 'good', 'mastered'];
+    var trackHints = {
+      revise: 'Default · full 11-round schedule',
+      hard: 'Tough / missed · frequent early reviews',
+      good: 'Solved with effort · standard spacing',
+      mastered: 'Easy / instant · light 3-round check'
+    };
+    var options = trackOrder.map(function (key) {
       var track = M.TRACKS[key];
       var firstDue = M.addDaysKey(track.steps[0]);
       var chain = track.steps.map(function (d) { return '<span>' + d + 'd</span>'; }).join('<i>→</i>');
       return '' +
         '<button type="button" class="track-option to-' + key + '" data-start-track="' + key + '">' +
           '<span class="track-option-top"><span class="track-name">' + track.name + '</span><span class="track-reviews">' + track.steps.length + ' reviews</span></span>' +
+          '<span class="track-hint">' + trackHints[key] + '</span>' +
           '<span class="track-chain">' + chain + '</span>' +
           '<span class="track-first">First review <b>' + M.fmtDate(firstDue) + '</b> · in ' + track.steps[0] + ' day' + (track.steps[0] === 1 ? '' : 's') + '</span>' +
           '<span class="track-start">Start on ' + track.name + '</span>' +
@@ -5347,7 +5594,25 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
         timerMarkup() +
       '</div>' +
       (q.note ? '<p class="question-note">' + esc(q.note) + '</p>' : '') +
-      '<p class="card-lead">Solve this question for the first time, then commit it to one of the three fixed tracks. The track sets how many reviews it gets and exactly when each one is due.</p>' +
+      (!zzFocus ? (
+        '<div class="start-block">' +
+          '<div class="start-block-row">' +
+            '<div class="start-block-copy">' +
+              '<span class="start-step">Step 1 · Solve first</span>' +
+              '<span class="start-step-title">Open Question #' + id + ' in Practice</span>' +
+              '<span class="start-step-sub">Opens Question #' + id + ' side-by-side on the right so you can read and solve it before picking a track.</span>' +
+            '</div>' +
+            '<button type="button" class="btn-solve-q" data-open-question="' + id + '">Solve Question #' + id + ' →</button>' +
+          '</div>' +
+        '</div>' +
+        '<div class="step2-head"><span class="step2-label">Step 2 · Choose review track</span><span class="step2-hint">Or click a track to schedule &amp; open Question #' + id + '</span></div>'
+      ) : (
+        '<div class="start-block">' +
+          '<span class="start-step">Step 2 · Rate &amp; schedule</span>' +
+          '<span class="start-step-title">Choose a track for Question #' + id + '</span>' +
+          '<span class="start-step-sub">Solve Question #' + id + ' on the right, then click a track below to schedule its 3–11 future reviews.</span>' +
+        '</div>'
+      )) +
       '<div class="track-options">' + options + '</div>';
   }
 
@@ -5415,6 +5680,62 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   }
 
 
+  var zzBankKeyCache = null;
+  var zzBankCacheRef = null;
+  function zzBankSortedKeys() {
+    var bank = window.SSC_SPEED_BOOSTER && window.SSC_SPEED_BOOSTER.bank;
+    if (!bank) return null;
+    if (zzBankKeyCache && zzBankCacheRef === bank) return zzBankKeyCache;
+    zzBankCacheRef = bank;
+    zzBankKeyCache = Object.keys(bank).sort(function (a, b) {
+      var ma = /^M([0-9]+)-Q([0-9]+)$/i.exec(a), mb = /^M([0-9]+)-Q([0-9]+)$/i.exec(b);
+      if (!ma || !mb) return String(a).localeCompare(String(b));
+      return (Number(ma[1]) - Number(mb[1])) || (Number(ma[2]) - Number(mb[2]));
+    });
+    return zzBankKeyCache;
+  }
+  function zzBankKeyForId(id) {
+    var keys = zzBankSortedKeys();
+    return (keys && id >= 1 && id <= keys.length) ? keys[id - 1] : null;
+  }
+  function zzBankEntryForId(id) {
+    var key = zzBankKeyForId(id);
+    var bank = window.SSC_SPEED_BOOSTER && window.SSC_SPEED_BOOSTER.bank;
+    return (key && bank) ? (bank[key] || null) : null;
+  }
+
+  function zzMetaForId(id) {
+    var key = zzBankKeyForId(id);
+    var progress = window.SSC_PROGRESS;
+    return (key && progress) ? (progress[key] || null) : null;
+  }
+
+  function zzHasAnyMeta(meta) {
+    if (!meta) return false;
+    return !!((meta.status && meta.status !== 'learning') || meta.diff || meta.prio || meta.bookmark || meta.doubt || meta.due ||
+      meta.autoTag || meta.paceTag || meta.srsLastGrade || meta.expired ||
+      meta.selectedOption != null || meta.lastAttemptedAt || meta.timeSpentSec != null ||
+      Number(meta.srsReps) > 0);
+  }
+
+  function zzMetaHas(meta, field, value) {
+    var row = meta || {};
+    if (field === 'flag') return !!row[value];
+    if (field === 'srsLastGrade') return (row[field] || 'none') === value;
+    return row[field] === value;
+  }
+
+  function zzMetaMatch(meta, filters) {
+    var fields = filters ? Object.keys(filters) : [];
+    if (!fields.length) return true;
+    var blank = !zzHasAnyMeta(meta);
+    for (var i = 0; i < fields.length; i++) {
+      if (blank && fields[i] !== 'srsLastGrade') return false;
+      if (!zzMetaHas(meta, fields[i], filters[fields[i]])) return false;
+    }
+    return true;
+  }
+
   function zzMainMeta() {
     var progress = window.SSC_PROGRESS;
     return (zzDockMode && zzDockKey && progress) ? (progress[zzDockKey] || null) : null;
@@ -5431,10 +5752,18 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     return parts.length ? '<span class="badge badge-soft zz-main-srs">Popup: ' + esc(parts.join(' · ')) + '</span>' : '';
   }
 
-  function zzNotifyMainDecision(result) {
-    if (!zzDockMode || !zzDockKey) return;
+  function zzNotifyMainDecision(result, questionId) {
+    var zzKey = null;
+    if (questionId != null && typeof zzBankKeyForId === 'function') {
+      try { zzKey = zzBankKeyForId(questionId); } catch (err) {}
+    }
+    if (!zzKey) zzKey = zzDockKey;
+    if (!zzKey && currentCard && typeof zzBankKeyForId === 'function') {
+      try { zzKey = zzBankKeyForId(currentCard.id); } catch (err) {}
+    }
+    if (!zzKey) return;
     try {
-      window.dispatchEvent(new CustomEvent('zz:fixed-decision', { detail: { key: zzDockKey, result: result } }));
+      window.dispatchEvent(new CustomEvent('zz:fixed-decision', { detail: { key: zzKey, result: result } }));
     } catch (err) {}
   }
 
@@ -5453,7 +5782,10 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
         '<div class="question-sub"><span class="topic-chip">' + (q.topic ? esc(q.topic) : 'No topic yet') + '</span><button type="button" class="text-btn" data-edit-question="' + id + '">Edit topic / note</button></div>' +
       '</div>' + timerMarkup() + '</div>' +
       '<div class="due-strip"><span class="is-today">● Completed</span><span>' + q.passes + ' pass' + (q.passes === 1 ? '' : 'es') + ' · ' + q.fails + ' fail' + (q.fails === 1 ? '' : 's') + '</span></div>' +
-      '<p class="card-lead">This question is already complete in the fixed-interval queue. Solve it in the question popup on the right; the 3-minute timer and popup SRS badge stay linked.</p>';
+      '<div class="next-queue-bar">' +
+        '<p>This question is already complete in the fixed-interval queue. Solve it on the right, or jump to your next question.</p>' +
+        '<button type="button" class="btn-solve-q" data-next-queue="1">Next in Today\'s Queue →</button>' +
+      '</div>';
   }
 
   function renderStudy(daily) {
@@ -5484,6 +5816,29 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     updateTimerUI();
   }
 
+  function planInfo() {
+    try {
+      var startKey = localStorage.getItem('zz_plan_start_v1');
+      if (!startKey) {
+        var t0 = new Date(); t0.setHours(0, 0, 0, 0);
+        startKey = t0.getFullYear() + '-' + String(t0.getMonth() + 1).padStart(2, '0') + '-' + String(t0.getDate()).padStart(2, '0');
+        try { localStorage.setItem('zz_plan_start_v1', startKey); } catch (e) {}
+      }
+      var p = startKey.split('-');
+      var start = new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2]));
+      var now = new Date(); now.setHours(0, 0, 0, 0);
+      var day = Math.round((now - start) / 864e5) + 1;
+      if (day < 1) return { dayLabel: 'in ' + (1 - day) + 'd', round: 'starts soon' };
+      if (day > 180) return { dayLabel: 'day ' + day, round: 'finished' };
+      var steps = [1, 3, 7, 15, 30, 45, 60, 75, 90, 105, 120], active = [];
+      steps.forEach(function (o, i) { if (day >= o + 1 && day <= o + 60) active.push(i + 1); });
+      return {
+        dayLabel: 'day ' + day + '/180',
+        round: active.length ? ('R' + active[0] + (active.length > 1 ? '–R' + active[active.length - 1] : '')) : 'first pass'
+      };
+    } catch (e) { return { dayLabel: '—', round: '—' }; }
+  }
+
   function renderRail(daily) {
     var counts = M.getCounts(state, daily.today);
     var nextDue = M.nextDueDate(state);
@@ -5503,9 +5858,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
       '</div>';
     }).join('');
 
-    var lastBackup = state.settings && state.settings.lastBackupAt
-      ? 'Last export: ' + M.fmtDateTime(state.settings.lastBackupAt)
-      : 'No JSON backup exported yet.';
+    var zzPlan = planInfo();
 
     $('#rail').innerHTML = '' +
       '<div class="rail-block">' +
@@ -5515,6 +5868,8 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
         '<div class="rail-row"><span>Reviews done today</span><b>' + daily.reviewed.size + '</b></div>' +
         '<div class="rail-row"><span>New started today</span><b>' + daily.started.size + '</b></div>' +
         '<div class="rail-row"><span>New still unlocked</span><b>' + daily.newRemaining + '</b></div>' +
+        '<div class="rail-row"><span>Plan day</span><b>' + zzPlan.dayLabel + '</b></div>' +
+        '<div class="rail-row"><span>Plan round</span><b>' + zzPlan.round + '</b></div>' +
       '</div>' +
       '<div class="rail-block">' +
         '<div class="rail-head"><h3>Next up</h3><span class="rail-pill">' + (daily.dueAll.length ? 'reviews' : 'new') + '</span></div>' +
@@ -5525,11 +5880,6 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
         '<div class="rail-head"><h3>Fixed tracks</h3><span class="rail-pill">no SM-2</span></div>' +
         '<div class="track-table">' + trackRows + '</div>' +
         '<p class="rail-note">Pass → next fixed step. Fail → Hard track, Step 2, 3 days from today.</p>' +
-      '</div>' +
-      '<div class="rail-block">' +
-        '<div class="rail-head"><h3>Progress file</h3><span class="rail-pill">JSON</span></div>' +
-        '<div class="backup-time">' + esc(lastBackup) + '</div>' +
-        '<div class="backup-row"><button type="button" class="btn btn-sm btn-export" data-action="export">Export backup</button><button type="button" class="btn btn-sm" data-action="import">Import</button></div>' +
       '</div>';
   }
 
@@ -5541,21 +5891,217 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     return { label: track.name + ' · ' + M.fmtDate(q.due, false), cls: 'chip-' + q.track };
   }
 
-  function renderBank() {
-    var today = M.dateKey(new Date());
-    var counts = M.getCounts(state, today);
+  function zzProgressBucket(id, today) {
+    var q = state.questions[String(id)] || {};
+    var meta = zzMetaForId(id);
+    var completed = !!q.completed;
+    return {
+      touched: !!(q.track || completed || zzHasAnyMeta(meta)),
+      due: !!(q.track && !completed && q.due && q.due <= today),
+      revise: q.track === 'revise' && !completed,
+      mastered: (q.track === 'mastered' && !completed) || !!(meta && meta.status === 'mastered'),
+      good: (q.track === 'good' && !completed) || !!(meta && meta.srsLastGrade === 'good'),
+      hard: (q.track === 'hard' && !completed) || !!(meta && meta.srsLastGrade === 'hard'),
+      completed: completed
+    };
+  }
+
+  function zzProgressCounts(today) {
+    today = today || M.dateKey(new Date());
+    var c = { touched: 0, unseen: 0, due: 0, revise: 0, mastered: 0, good: 0, hard: 0, completed: 0 };
+    for (var i = 1; i <= M.TOTAL_QUESTIONS; i++) {
+      var b = zzProgressBucket(i, today);
+      if (b.touched) c.touched++; else c.unseen++;
+      if (b.due) c.due++;
+      if (b.revise) c.revise++;
+      if (b.mastered) c.mastered++;
+      if (b.good) c.good++;
+      if (b.hard) c.hard++;
+      if (b.completed) c.completed++;
+    }
+    return c;
+  }
+
+  function buildTodaySet(daily) {
+    var set = new Set();
+    if (!daily) return set;
+    if (daily.doneIds) daily.doneIds.forEach(function (id) { set.add(Number(id)); });
+    if (daily.dueQueue) daily.dueQueue.forEach(function (id) { set.add(Number(id)); });
+    if (daily.newQueue) daily.newQueue.forEach(function (id) { set.add(Number(id)); });
+    return set;
+  }
+
+  function liveStatusFor(q, meta, b, today) {
+    if (q.completed) return { label: 'Completed', cls: 'chip-completed', done: true, mark: '✓', markCls: 'is-pass' };
+    if (q.track) {
+      var track = M.TRACKS[q.track];
+      var mark = meta && meta.autoTag === 'wrong' ? '✗' : '✓';
+      var markCls = meta && meta.autoTag === 'wrong' ? 'is-fail' : 'is-pass';
+      if (q.due && q.due <= today) return { label: track.name + ' · due', cls: 'chip-due', done: true, mark: mark, markCls: markCls };
+      return { label: track.name + ' · ' + M.fmtDate(q.due, false), cls: 'chip-' + q.track, done: true, mark: mark, markCls: markCls };
+    }
+    if (meta && meta.status === 'mastered') return { label: 'Mastered', cls: 'chip-mastered', done: true, mark: '✓', markCls: 'is-pass' };
+    if (meta && meta.autoTag === 'right') return { label: 'Solved · Right', cls: 'chip-good', done: true, mark: '✓', markCls: 'is-pass' };
+    if (meta && meta.autoTag === 'wrong') return { label: 'Solved · Wrong', cls: 'chip-due', done: true, mark: '✗', markCls: 'is-fail' };
+    if (meta && meta.autoTag === 'skipped') return { label: 'Skipped', cls: 'chip-hard', done: true, mark: '–', markCls: 'is-skip' };
+    if (b.touched) return { label: 'Done', cls: 'chip-revise', done: true, mark: '✓', markCls: 'is-pass' };
+    return { label: 'Not done', cls: 'chip-unseen', done: false, mark: '', markCls: '' };
+  }
+
+  function renderLiveList(daily) {
+    var grid = $('#liveListGrid');
+    var filterRow = $('#liveFilterRow');
+    var countsEl = $('#liveListCounts');
+    if (!grid || !filterRow) return;
+
+    daily = daily || M.computeDaily(state, Date.now());
+    var today = daily.today;
+    var counts = zzProgressCounts(today);
+    var todayIds = buildTodaySet(daily);
+    var activeId = (zzDockMode && zzFocusId != null)
+      ? Number(zzFocusId)
+      : (currentCard && currentCard.id ? Number(currentCard.id) : null);
+
+    if (countsEl) {
+      countsEl.innerHTML =
+        '<span class="llc-done"><b>' + counts.touched.toLocaleString('en-US') + '</b> did</span> · ' +
+        '<span class="llc-left"><b>' + counts.unseen.toLocaleString('en-US') + '</b> not done</span> · ' +
+        '<span class="llc-today"><b>' + daily.done + '</b>/' + M.DAILY_LIMIT + ' today</span>';
+    }
+
     var filters = [
       { key: 'all', label: 'All', count: M.TOTAL_QUESTIONS },
-      { key: 'unseen', label: 'Unseen', count: counts.unseen },
-      { key: 'due', label: 'Due', count: counts.due },
-      { key: 'mastered', label: 'Mastered', count: counts.mastered },
-      { key: 'good', label: 'Good', count: counts.good },
-      { key: 'hard', label: 'Hard', count: counts.hard },
-      { key: 'completed', label: 'Completed', count: counts.completed }
+      { key: 'today', label: 'Today', count: todayIds.size },
+      { key: 'done', label: 'Did', count: counts.touched },
+      { key: 'not_done', label: 'Not done', count: counts.unseen },
+      { key: 'due', label: 'Due', count: counts.due }
+    ];
+    filterRow.innerHTML = filters.map(function (f) {
+      return '<button type="button" class="filter-pill' + (liveListFilter === f.key ? ' is-active' : '') + '" data-live-filter="' + f.key + '">' + f.label + ' <b>' + f.count.toLocaleString('en-US') + '</b></button>';
+    }).join('');
+
+    var query = liveListQuery.trim().toLowerCase();
+    var numeric = query.replace(/[^0-9]/g, '');
+    var matches = [];
+    for (var id = 1; id <= M.TOTAL_QUESTIONS; id++) {
+      var q = state.questions[String(id)];
+      if (!q) continue;
+      var b = zzProgressBucket(id, today);
+      if (liveListFilter === 'today' && !todayIds.has(id)) continue;
+      if (liveListFilter === 'done' && !b.touched) continue;
+      if (liveListFilter === 'not_done' && b.touched) continue;
+      if (liveListFilter === 'due' && !b.due) continue;
+
+      if (query) {
+        var keyText = zzBankKeyForId(id) || '';
+        var entry = zzBankEntryForId(id);
+        var haystack = (q.topic + ' ' + q.note + ' ' + keyText + ' ' + ((entry && entry.chapterName) || '')).toLowerCase();
+        var idText = String(id);
+        var idMatch = numeric ? idText.indexOf(numeric) !== -1 : idText.indexOf(query) !== -1;
+        if (!idMatch && haystack.indexOf(query) === -1) continue;
+      }
+      matches.push(id);
+    }
+
+    var emptyEl = $('#liveListEmpty');
+    if (emptyEl) emptyEl.classList.toggle('is-hidden', matches.length > 0);
+
+    var html = [];
+    for (var i = 0; i < matches.length; i++) {
+      var qid = matches[i];
+      var qq = state.questions[String(qid)];
+      var meta = zzMetaForId(qid);
+      var bucket = zzProgressBucket(qid, today);
+      var st = liveStatusFor(qq, meta, bucket, today);
+      var entry = zzBankEntryForId(qid);
+      var bankKey = zzBankKeyForId(qid);
+      var topicLabel = qq.topic || (entry && entry.chapterName) || '';
+      var isCurrent = activeId === qid;
+      var title = 'Question #' + qid + (bankKey ? ' · ' + bankKey : '') + ' · ' + st.label + (topicLabel ? ' · ' + topicLabel : '');
+      var nowHTML = isCurrent ? '<span class="qc-now">NOW</span>' : '';
+      var markHTML = st.mark ? '<span class="qc-mark ' + st.markCls + '">' + st.mark + '</span>' : '';
+      var subText = topicLabel || bankKey || '';
+
+      html.push(
+        '<button type="button" class="q-chip ' + st.cls + (st.done ? ' is-done' : '') + (isCurrent ? ' is-current' : '') + '" data-question-id="' + qid + '" title="' + esc(title) + '">' +
+          '<span class="qc-top"><span class="qc-num">#' + qid + '</span><span class="qc-right">' + nowHTML + markHTML + '<span class="qc-dot"></span></span></span>' +
+          '<span class="qc-meta">' + esc(st.label) + '</span>' +
+          (subText ? '<span class="qc-topic">' + esc(subText) + '</span>' : '') +
+        '</button>'
+      );
+    }
+    grid.innerHTML = html.join('');
+
+    if (activeId != null && activeId !== lastScrolledFocusId) {
+      lastScrolledFocusId = activeId;
+      requestAnimationFrame(function () {
+        var activeChip = grid.querySelector('[data-question-id="' + activeId + '"]');
+        if (!activeChip) return;
+        var top = activeChip.offsetTop - grid.offsetTop;
+        var bottom = top + activeChip.offsetHeight;
+        if (top < grid.scrollTop || bottom > grid.scrollTop + grid.clientHeight) {
+          grid.scrollTop = Math.max(0, top - grid.clientHeight / 2 + activeChip.offsetHeight / 2);
+        }
+      });
+    }
+  }
+
+  function renderBank() {
+    var today = M.dateKey(new Date());
+    var bankCounts = zzProgressCounts(today);
+
+    var filters = [
+      { key: 'all', label: 'All', count: M.TOTAL_QUESTIONS },
+      { key: 'unseen', label: 'Unseen', count: bankCounts.unseen },
+      { key: 'due', label: 'Review due', count: bankCounts.due },
+      { key: 'revise', label: 'Revise 11×', count: bankCounts.revise },
+      { key: 'mastered', label: 'Mastered', count: bankCounts.mastered },
+      { key: 'good', label: 'Good', count: bankCounts.good },
+      { key: 'hard', label: 'Hard', count: bankCounts.hard },
+      { key: 'completed', label: 'Completed', count: bankCounts.completed }
     ];
     $('#filterRow').innerHTML = filters.map(function (f) {
       return '<button type="button" class="filter-pill' + (bankFilter === f.key ? ' is-active' : '') + '" data-filter="' + f.key + '">' + f.label + ' <b>' + f.count + '</b></button>';
     }).join('');
+
+    var metaGroups = [
+      { key: 'status', label: 'Status', values: [['weak', 'Weak', '#ef4444'], ['learning', 'Learning', '#94a3b8'], ['mastered', 'Mastered', '#22c55e']] },
+      { key: 'diff', label: 'Diff', values: [['easy', 'Easy', '#22c55e'], ['good', 'Good', '#eab308'], ['hard', 'Hard', '#ef4444']] },
+      { key: 'srsLastGrade', label: 'Last SRS', values: [['none', 'Not rated', '#94a3b8'], ['again', 'Again', '#f87171'], ['hard', 'Hard', '#fb923c'], ['good', 'Good', '#4ade80'], ['easy', 'Easy', '#60a5fa']] },
+      { key: 'prio', label: 'Prio', values: [['high', 'High', '#ef4444'], ['med', 'Med', '#eab308'], ['low', 'Low', '#22c55e']] },
+      { key: 'flag', label: 'Flag', values: [['doubt', 'Doubt', '#7c3aed'], ['bookmark', 'Bookmark', '#f59e0b'], ['due', 'Due', '#fb7185']] },
+      { key: 'autoTag', label: 'Auto', values: [['right', 'Right', '#22c55e'], ['wrong', 'Wrong', '#ef4444'], ['skipped', 'Skipped', '#94a3b8']] },
+      { key: 'paceTag', label: 'Pace', values: [['slow', '&gt;60s', '#f97316'], ['fast', '&lt;60s', '#0ea5e9']] }
+    ];
+    var metaCounts = {};
+    for (var mid = 1; mid <= M.TOTAL_QUESTIONS; mid++) {
+      var metaForId = zzMetaForId(mid);
+      var blankMeta = !zzHasAnyMeta(metaForId);
+      metaGroups.forEach(function (group) {
+        group.values.forEach(function (v) {
+          if (blankMeta && group.key !== 'srsLastGrade') return;
+          if (zzMetaHas(metaForId, group.key, v[0])) {
+            var ck = group.key + ':' + v[0];
+            metaCounts[ck] = (metaCounts[ck] || 0) + 1;
+          }
+        });
+      });
+    }
+    var metaHTML = [];
+    metaGroups.forEach(function (group) {
+      var groupChips = [];
+      group.values.forEach(function (v) {
+        var ck = group.key + ':' + v[0];
+        var count = metaCounts[ck] || 0;
+        groupChips.push('<button type="button" title="' + (bankMeta[group.key] === v[0] ? 'Click again to deselect' : 'Click to filter') + '" class="filter-pill meta-pill' + (bankMeta[group.key] === v[0] ? ' is-active' : '') + '" data-meta="' + ck + '"><span class="fdot" style="background:' + v[2] + '"></span>' + v[1] + ' <b>' + count.toLocaleString('en-US') + '</b></button>');
+      });
+      metaHTML.push('<div class="filter-group"><span class="filter-group-label">' + group.label + '</span><div class="filter-group-values">' + groupChips.join('') + '</div></div>');
+    });
+    if (Object.keys(bankMeta).length > 1) {
+      metaHTML.push('<button type="button" class="filter-pill meta-pill meta-clear meta-clear-all" data-meta-clear="1">✕ clear all</button>');
+    }
+    var metaRow = $('#metaFilterRow');
+    if (metaRow) metaRow.innerHTML = metaHTML.join('');
 
     var query = bankQuery.trim().toLowerCase();
     var numeric = query.replace(/[^0-9]/g, '');
@@ -5563,12 +6109,15 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     for (var id = 1; id <= M.TOTAL_QUESTIONS; id++) {
       var q = state.questions[String(id)];
       if (!q) continue;
-      if (bankFilter === 'unseen' && (q.track || q.completed)) continue;
-      if (bankFilter === 'due' && !(q.track && !q.completed && q.due && q.due <= today)) continue;
-      if (bankFilter === 'mastered' && !(q.track === 'mastered' && !q.completed)) continue;
-      if (bankFilter === 'good' && !(q.track === 'good' && !q.completed)) continue;
-      if (bankFilter === 'hard' && !(q.track === 'hard' && !q.completed)) continue;
-      if (bankFilter === 'completed' && !q.completed) continue;
+      var b = zzProgressBucket(id, today);
+      if (bankFilter === 'unseen' && b.touched) continue;
+      if (bankFilter === 'due' && !b.due) continue;
+      if (bankFilter === 'revise' && !b.revise) continue;
+      if (bankFilter === 'mastered' && !b.mastered) continue;
+      if (bankFilter === 'good' && !b.good) continue;
+      if (bankFilter === 'hard' && !b.hard) continue;
+      if (bankFilter === 'completed' && !b.completed) continue;
+      if (!zzMetaMatch(zzMetaForId(id), bankMeta)) continue;
 
       if (query) {
         var haystack = (q.topic + ' ' + q.note).toLowerCase();
@@ -5579,7 +6128,9 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
       matches.push(id);
     }
 
-    $('#bankSummary').textContent = 'Showing ' + matches.length.toLocaleString('en-US') + ' of ' + M.TOTAL_QUESTIONS.toLocaleString('en-US') + ' questions' + (query ? ' matching “' + bankQuery.trim() + '”' : '') + '.';
+    var metaLabels = { status: 'Status', diff: 'Diff', srsLastGrade: 'Last SRS', prio: 'Prio', flag: 'Flag', autoTag: 'Auto', paceTag: 'Pace' };
+    var metaText = Object.keys(bankMeta).map(function (k) { return (metaLabels[k] || k) + ': ' + bankMeta[k]; }).join(' · ');
+    $('#bankSummary').textContent = 'Showing ' + matches.length.toLocaleString('en-US') + ' of ' + M.TOTAL_QUESTIONS.toLocaleString('en-US') + ' questions' + (query ? ' matching “' + bankQuery.trim() + '”' : '') + (metaText ? ' · ' + metaText : '') + '.';
     $('#bankEmpty').classList.toggle('is-hidden', matches.length > 0);
 
     var html = [];
@@ -5587,11 +6138,13 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
       var qid = matches[i];
       var qq = state.questions[String(qid)];
       var st = statusFor(qq, today);
-      var title = 'Question #' + qid + ' · ' + st.label + (qq.topic ? ' · ' + qq.topic : '') + (qq.note ? ' · ' + qq.note : '');
+      var entry = zzBankEntryForId(qid);
+      var topicLabel = qq.topic || (entry && entry.chapterName) || '';
+      var title = 'Question #' + qid + (zzBankKeyForId(qid) ? ' · ' + zzBankKeyForId(qid) : '') + ' · ' + st.label + (topicLabel ? ' · ' + topicLabel : '') + (qq.note ? ' · ' + qq.note : '');
       html.push('<button type="button" class="q-chip ' + st.cls + '" data-question-id="' + qid + '" title="' + esc(title) + '">' +
         '<span class="qc-top"><span class="qc-num">#' + qid + '</span><span class="qc-dot"></span></span>' +
         '<span class="qc-meta">' + esc(st.label) + '</span>' +
-        (qq.topic ? '<span class="qc-topic">' + esc(qq.topic) + '</span>' : '') +
+        (topicLabel ? '<span class="qc-topic">' + esc(topicLabel) + '</span>' : '') +
       '</button>');
     }
     $('#bankGrid').innerHTML = html.join('');
@@ -5693,6 +6246,16 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     renderAll();
   }
 
+  function openQuestionInPractice(id) {
+    var key = zzBankKeyForId(id);
+    if (key && typeof window.zzOpenQuestionByKey === 'function' && window.zzOpenQuestionByKey(key)) {
+      document.body.classList.add('zz-srs-bank-open');
+      return true;
+    }
+    openQuestionModal(id);
+    return false;
+  }
+
   function handleStudyClick(event) {
     var button = event.target.closest('button');
     if (!button) return;
@@ -5700,21 +6263,44 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     if (timerAction === 'toggle') { toggleTimer(); return; }
     if (timerAction === 'reset') { resetTimer(); return; }
 
+    var openId = button.getAttribute('data-open-question');
+    if (openId) {
+      openQuestionInPractice(Number(openId));
+      return;
+    }
+
+    if (button.hasAttribute('data-next-queue')) {
+      var nextCard = M.pickCard(M.computeDaily(state, Date.now()));
+      if (nextCard && (nextCard.type === 'review' || nextCard.type === 'new')) {
+        openQuestionInPractice(nextCard.id);
+      } else {
+        closeDockedStudy();
+        openStudy('study');
+      }
+      return;
+    }
+
     var track = button.getAttribute('data-start-track');
     if (track) {
-      finishAction(M.startQuestion(state, currentCard.id, track));
+      var startedId = currentCard.id;
+      var wasDocked = zzDockMode;
+      var startResult = M.startQuestion(state, startedId, track);
+      finishAction(startResult);
+      if (startResult.ok && !wasDocked) openQuestionInPractice(startedId);
       return;
     }
     if (button.hasAttribute('data-pass')) {
-      var passResult = M.passReview(state, currentCard.id);
+      var passId = currentCard.id;
+      var passResult = M.passReview(state, passId);
       finishAction(passResult);
-      if (passResult.ok) zzNotifyMainDecision('pass');
+      if (passResult.ok) zzNotifyMainDecision('pass', passId);
       return;
     }
     if (button.hasAttribute('data-fail')) {
-      var failResult = M.failReview(state, currentCard.id);
+      var failId = currentCard.id;
+      var failResult = M.failReview(state, failId);
       finishAction(failResult);
-      if (failResult.ok) zzNotifyMainDecision('fail');
+      if (failResult.ok) zzNotifyMainDecision('fail', failId);
       return;
     }
     var target = button.getAttribute('data-upgrade');
@@ -5800,49 +6386,6 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     showToast('Topic and note saved for Question #' + savedId + '.', 'success');
   }
 
-  function downloadBlob(filename, text) {
-    var blob = new Blob([text], { type: 'application/json' });
-    var url = URL.createObjectURL(blob);
-    var a = document.createElement('a');
-    a.href = url;
-    a.download = filename;
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
-  }
-
-  function exportBackup() {
-    state.settings.lastBackupAt = new Date().toISOString();
-    var payload = M.exportPayload(state);
-    downloadBlob('Speed Booster Math Progress ' + M.dateKey(new Date()) + '.json', JSON.stringify(payload, null, 2));
-    saveState();
-    renderAll();
-    showToast('Progress JSON exported. Store it somewhere safe as your backup.', 'success');
-  }
-
-  async function importBackupFile(file) {
-    if (!file) return;
-    try {
-      var raw = JSON.parse(await file.text());
-      var result = M.normalizeImportedState(raw);
-      var ok = window.confirm('Import ' + result.count + ' question record(s) from this JSON file?\n\nThis will replace your current progress in this browser.');
-      if (!ok) return;
-      state = result.state;
-      saveState();
-      closeModal();
-      lastKnownDay = M.dateKey(new Date());
-      renderAll();
-      if (!$('#view-bank').classList.contains('is-hidden')) renderBank();
-      showToast('Imported ' + result.count + ' question record(s) from the progress file.', 'success');
-    } catch (err) {
-      console.error(err);
-      showToast('Import failed: ' + err.message, 'error');
-    } finally {
-      $('#fileImport').value = '';
-    }
-  }
-
   function switchView(view) {
     currentView = view === 'bank' ? 'bank' : 'study';
     SHADOW.querySelectorAll('.seg-btn').forEach(function (btn) {
@@ -5869,16 +6412,55 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
       btn.addEventListener('click', function () { switchView(btn.getAttribute('data-view')); });
     });
 
-    $('#btnExport').addEventListener('click', exportBackup);
     var backButton = $('#btnBackToPractice');
     if (backButton) backButton.addEventListener('click', closeStudy);
-    $('#btnImport').addEventListener('click', function () { $('#fileImport').click(); });
-    $('#fileImport').addEventListener('change', function (event) {
-      var file = event.target.files && event.target.files[0];
-      if (file) importBackupFile(file);
+    var planButton = $('#btnPlan');
+    if (planButton) planButton.addEventListener('click', function () {
+      closeStudy();
+      setTimeout(function () {
+        if (typeof window.zzShowTimetable === 'function') window.zzShowTimetable('revision');
+      }, 80);
+    });
+    var backupButton = $('#btnBackup');
+    if (backupButton) backupButton.addEventListener('click', function () {
+      closeStudy();
+      setTimeout(function () {
+        if (typeof window.zzOpenBackup === 'function') window.zzOpenBackup();
+      }, 80);
     });
 
     $('#studyPanel').addEventListener('click', handleStudyClick);
+
+    var liveSearch = $('#liveListSearch');
+    if (liveSearch) {
+      liveSearch.addEventListener('input', function (event) {
+        var value = event.target.value;
+        clearTimeout(liveListSearchTimer);
+        liveListSearchTimer = setTimeout(function () {
+          liveListQuery = value;
+          renderLiveList();
+        }, 110);
+      });
+    }
+
+    var liveFilterRow = $('#liveFilterRow');
+    if (liveFilterRow) {
+      liveFilterRow.addEventListener('click', function (event) {
+        var btn = event.target.closest('[data-live-filter]');
+        if (!btn) return;
+        liveListFilter = btn.getAttribute('data-live-filter');
+        renderLiveList();
+      });
+    }
+
+    var liveListGrid = $('#liveListGrid');
+    if (liveListGrid) {
+      liveListGrid.addEventListener('click', function (event) {
+        var btn = event.target.closest('[data-question-id]');
+        if (!btn) return;
+        openQuestionInPractice(Number(btn.getAttribute('data-question-id')));
+      });
+    }
 
     $('#bankSearch').addEventListener('input', function (event) {
       var value = event.target.value;
@@ -5896,10 +6478,31 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
       renderBank();
     });
 
+    $('#metaFilterRow').addEventListener('click', function (event) {
+      if (event.target.closest('[data-meta-clear]')) {
+        bankMeta = {};
+        renderBank();
+        return;
+      }
+      var btn = event.target.closest('[data-meta]');
+      if (!btn) return;
+      var parts = btn.getAttribute('data-meta').split(':');
+      var field = parts[0], value = parts.slice(1).join(':');
+      if (bankMeta[field] === value) delete bankMeta[field];
+      else bankMeta[field] = value;
+      renderBank();
+    });
+
     $('#bankGrid').addEventListener('click', function (event) {
       var btn = event.target.closest('[data-question-id]');
       if (!btn) return;
-      openQuestionModal(Number(btn.getAttribute('data-question-id')));
+      var id = Number(btn.getAttribute('data-question-id'));
+      var key = zzBankKeyForId(id);
+      if (key && typeof window.zzOpenQuestionByKey === 'function' && window.zzOpenQuestionByKey(key)) {
+        document.body.classList.add('zz-srs-bank-open');
+        return;
+      }
+      openQuestionModal(id);
     });
 
     $('#modalClose').addEventListener('click', closeModal);
@@ -5916,12 +6519,6 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
       event.stopPropagation();
       var jump = event.target.closest('[data-view-jump]');
       if (jump) switchView(jump.getAttribute('data-view-jump'));
-      var action = event.target.closest('[data-action]');
-      if (action) {
-        var kind = action.getAttribute('data-action');
-        if (kind === 'export') exportBackup();
-        if (kind === 'import') $('#fileImport').click();
-      }
     });
 
     SHADOW.addEventListener('keydown', function (event) {
@@ -5960,13 +6557,13 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     timer.card = null;
     renderAll();
     switchView(view === 'bank' ? 'bank' : 'study');
-    updateQuantTabState();
     var back = $('#btnBackToPractice');
     if (back) back.focus();
   }
 
   function closeStudy() {
     closeModal();
+    document.body.classList.remove('zz-srs-bank-open');
     timer.running = false;
     timer.deadline = null;
     HOST.removeAttribute('data-open');
@@ -5974,55 +6571,30 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     OVERLAY.style.width = '';
     document.body.style.overflow = previousBodyOverflow || '';
     updateTimerUI();
-    updateQuantTabState();
-    var tab = document.querySelector('.zz-quant-tab[data-study-view="study"]');
-    if (tab) tab.focus();
   }
 
-  function updateQuantTabState() {
-    document.querySelectorAll('.zz-quant-tab').forEach(function (btn) {
-      btn.classList.toggle('is-open', isStudyOpen());
-    });
-  }
-
-  function ensureQuantTabs() {
-    var target = document.querySelector('.filter-bar .row-between');
-    if (!target) return;
-
-    var bar = document.getElementById('zzQuantSrsTabs');
-    if (!bar) {
-      bar = document.createElement('div');
-      bar.id = 'zzQuantSrsTabs';
-      bar.className = 'zz-quant-tabs';
-      bar.setAttribute('role', 'tablist');
-      bar.setAttribute('aria-label', 'Fixed-interval SRS tabs');
-            bar.innerHTML = '<span class="zz-quant-tabs-label">Fixed-interval SRS</span>' +
-        '<button type="button" role="tab" class="zz-quant-tab" data-study-view="study" title="Open the fixed-interval study queue"><span class="zz-qt-icon">Σ</span> Study</button>' +
-        '<button type="button" role="tab" class="zz-quant-tab" data-study-view="bank" title="Open the fixed-interval question bank"><span class="zz-qt-icon">☰</span> Question bank</button>' +
-        '<span class="zz-qt-divider" aria-hidden="true"></span>' +
-        '<span class="zz-qt-view-label">View</span>' +
-        '<button type="button" class="layout-btn zz-layout-btn" data-layout="split" title="Study table + question popup side by side">⚡ Split Explorer</button>' +
-        '<button type="button" class="layout-btn zz-layout-btn" data-layout="stacked" title="Cards and question matrix">⊞ Cards + Matrix</button>' +
-        '<button type="button" class="layout-btn zz-layout-btn" data-layout="table" title="High-yield table view">📊 High-Yield Table</button>';
-      bar.addEventListener('click', function (event) {
-        var layoutBtn = event.target.closest('[data-layout]');
-        if (layoutBtn) {
-          event.preventDefault();
-          event.stopPropagation();
-          if (typeof window.zzSetLayout === 'function') window.zzSetLayout(layoutBtn.getAttribute('data-layout'));
-          return;
-        }
-        var btn = event.target.closest('[data-study-view]');
-        if (!btn) return;
+  function ensureSrsBankButton() {
+    var group = document.querySelector('.top-header .mode-group');
+    if (!group) return;
+    var btn = group.querySelector('[data-zz-srs-bank]');
+    if (!btn) {
+      btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'mode-btn';
+      btn.setAttribute('data-zz-srs-bank', '1');
+      btn.title = 'Open Revision — 11× fixed-interval rounds';
+      var total = (window.SSC_SPEED_BOOSTER && window.SSC_SPEED_BOOSTER.questionCount) || M.TOTAL_QUESTIONS;
+      btn.innerHTML = '<span>🔁 Revision</span><span class="mode-badge">' + Number(total).toLocaleString('en-US') + ' Qs</span>';
+      btn.addEventListener('click', function (event) {
         event.preventDefault();
         event.stopPropagation();
-        openStudy(btn.getAttribute('data-study-view'));
+        if (typeof window.fixedSrsOpen === 'function') window.fixedSrsOpen('bank');
       });
     }
-    if (bar.previousElementSibling !== target || bar.parentElement !== target.parentElement) {
-      target.insertAdjacentElement('afterend', bar);
+    if (btn.parentElement !== group) {
+      var zzTimeTab = group.querySelector('.zz-time-tab');
+      if (zzTimeTab) group.insertBefore(btn, zzTimeTab); else group.appendChild(btn);
     }
-    updateQuantTabState();
   }
 
   var quantTabFrame = null;
@@ -6030,11 +6602,12 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     if (quantTabFrame) return;
     quantTabFrame = requestAnimationFrame(function () {
       quantTabFrame = null;
-      ensureQuantTabs();
+      ensureSrsBankButton();
     });
   }
 
   window.fixedSrsOpen = openStudy;
+  window.zzBankKeyForId = zzBankKeyForId;
   window.fixedSrsClose = closeStudy;
   window.addEventListener('resize', function () {
     if (isStudyOpen()) OVERLAY.style.width = document.documentElement.clientWidth + 'px';
@@ -6063,7 +6636,10 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
       ':host([data-docked]) .rail-block:last-child { border-bottom: 1px solid var(--border); margin-bottom: 15px; padding-bottom: 15px; }' +
       ':host([data-docked]) .question-head { gap: 10px; flex-wrap: wrap; }' +
       ':host([data-docked]) .question-head h2 { font-size: 27px; }' +
-      ':host([data-docked]) .track-options { grid-template-columns: 1fr; }';
+      ':host([data-docked]) .track-options { grid-template-columns: 1fr; }' +
+      ':host([data-docked]) .study-main-col { gap: 12px; }' +
+      ':host([data-docked]) .live-list-panel { padding: 14px 14px; }' +
+      ':host([data-docked]) .live-list-grid { max-height: 290px; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); }';
     SHADOW.appendChild(st);
   }
 
@@ -6092,6 +6668,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     zzDockMode = false;
     zzFocusId = null;
     zzDockKey = null;
+    lastScrolledFocusId = null;
     OVERLAY.classList.remove('zz-docked-left');
     HOST.removeAttribute('data-docked');
     var back = $('#btnBackToPractice');
@@ -6105,10 +6682,28 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     else if (zzDockMode) closeDockedStudy();
   });
 
+  window.addEventListener('zz:fixed-srs-imported', function () {
+    try {
+      var raw = localStorage.getItem(M.STORAGE_KEY);
+      if (!raw) return;
+      state = M.normalizeImportedState(JSON.parse(raw)).state;
+      lastKnownDay = M.dateKey(new Date());
+      renderAll();
+      showToast('Fixed SRS progress restored from the backup file.', 'success');
+    } catch (err) {}
+  });
+
   window.addEventListener('zz:progress-updated', function () {
-    if (zzDockMode && isStudyOpen()) {
-      try { renderStudy(M.computeDaily(state, Date.now())); } catch (err) {}
-    }
+    if (!isStudyOpen()) return;
+    var daily = M.computeDaily(state, Date.now());
+    try {
+      renderTop(daily);
+      renderDashboard(daily);
+      if (zzDockMode) renderStudy(daily);
+      renderLiveList(daily);
+      renderRail(daily);
+      if (!$('#view-bank').classList.contains('is-hidden')) renderBank();
+    } catch (err) {}
   });
 
   window.addEventListener('resize', function () {
@@ -6116,12 +6711,12 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   });
 
   injectIntegrationStyles();
-  ensureQuantTabs();
+  ensureSrsBankButton();
   if (window.MutationObserver) {
     new MutationObserver(scheduleQuantTabs).observe(document.body, { childList: true, subtree: true });
   }
-  setTimeout(ensureQuantTabs, 300);
-  setTimeout(ensureQuantTabs, 1200);
+  setTimeout(ensureSrsBankButton, 300);
+  setTimeout(ensureSrsBankButton, 1200);
 
   bindEvents();
   renderAll();
@@ -6137,6 +6732,8 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
 
   <style id="zz-study-split-style">
     :root { --zz-split-w: 50vw; }
+    body.zz-srs-bank-open .drawer-backdrop { z-index: 100000 !important; }
+    body.zz-srs-bank-open .drawer-panel { z-index: 100001 !important; }
     .zz-quant-tabs { flex-wrap: wrap; }
     .zz-qt-divider { width: 1px; height: 18px; background: var(--border-strong); margin: 0 2px; }
     .zz-qt-view-label { font-size: 9.5px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--text-muted); padding: 0 2px; }
@@ -6404,6 +7001,454 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
       if (btn) btn.disabled = false;
     }
   };
+})();
+</script>
+
+<style id="zz-plan-style">
+  #zzPlan{position:fixed;inset:0;z-index:9600;display:none;background:rgba(3,8,18,.8);backdrop-filter:blur(6px);padding:22px;overflow:auto}
+  #zzPlan[data-open]{display:block}
+  .zzp-card{max-width:1180px;margin:0 auto;background:#0d1526;border:1px solid #22314b;border-radius:18px;color:#e6eefc;font-family:inherit;box-shadow:0 30px 80px rgba(0,0,0,.55);overflow:hidden}
+  .zzp-head{display:flex;gap:16px;justify-content:space-between;align-items:flex-start;padding:22px 24px;border-bottom:1px solid #1d2a41;background:linear-gradient(135deg,#101c31,#0d1526 60%)}
+  .zzp-eyebrow{margin:0 0 5px;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:#7c8db0;font-weight:800}
+  .zzp-title{margin:0;font-size:23px;line-height:1.15;font-weight:800}
+  .zzp-sub{margin:6px 0 0;font-size:13px;color:#93a4c1}
+  .zzp-actions{display:flex;gap:8px;flex-shrink:0}
+  .zzp-btn{appearance:none;border:1px solid #2b3b57;background:#152138;color:#dbe6f8;border-radius:10px;padding:8px 13px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
+  .zzp-btn:hover{border-color:#3d5378;background:#1a2842}
+  .zzp-btn.primary{background:#14351f;border-color:#1f6b37;color:#8ef0b0}
+  .zzp-x{width:34px;padding:0;font-size:16px;line-height:34px}
+  .zzp-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#1a2639;border-bottom:1px solid #1a2639}
+  .zzp-stat{background:#0f1a2c;padding:14px 18px}
+  .zzp-stat span{display:block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#7c8db0;font-weight:800;margin-bottom:5px}
+  .zzp-stat b{font-size:18px;font-weight:800;line-height:1.15}
+  .zzp-stat small{display:block;margin-top:3px;font-size:11px;color:#8fa2c2}
+  .zzp-sync{margin:18px 24px 0;padding:13px 16px;border:1px solid #23405f;border-radius:12px;background:linear-gradient(120deg,#0e1d2f,#0d1728)}
+  .zzp-sync-top{display:flex;align-items:center;gap:9px;font-size:12px;flex-wrap:wrap}
+  .zzp-dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.15);flex:0 0 8px}
+  .zzp-sync-top strong{font-size:12px;color:#c8f7d8}
+  .zzp-sync-top span{color:#9fb2d1}
+  .zzp-progress{height:7px;border-radius:99px;background:#16243a;margin:10px 0 7px;overflow:hidden}
+  .zzp-progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,#22c55e,#38bdf8);border-radius:99px;transition:width .35s ease}
+  .zzp-sync-sub{font-size:11px;color:#8ea2c1}
+  .zzp-sec{padding:20px 24px 4px}
+  .zzp-sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:12px}
+  .zzp-sec-head h3{margin:0;font-size:14px;letter-spacing:.02em}
+  .zzp-sec-head p{margin:0;font-size:11px;color:#8094b3}
+  .zzp-rounds{display:grid;grid-template-columns:repeat(auto-fill,minmax(208px,1fr));gap:10px}
+  .zzp-round{border:1px solid #22314b;border-radius:12px;background:#101b2d;padding:12px 13px;position:relative;overflow:hidden}
+  .zzp-round::before{content:'';position:absolute;inset:0 auto 0 0;width:3px;background:#2b3b57}
+  .zzp-round[data-state="active"]{border-color:#1f6b37;background:#0f2019}
+  .zzp-round[data-state="active"]::before{background:#22c55e}
+  .zzp-round[data-state="done"]{opacity:.62}
+  .zzp-round[data-state="done"]::before{background:#38bdf8}
+  .zzp-round[data-first]{border-color:#3b4d6e;background:linear-gradient(135deg,#132139,#101b2d)}
+  .zzp-round-top{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:7px}
+  .zzp-round-id{font-size:10px;font-weight:900;letter-spacing:.1em;color:#9fb6d8;text-transform:uppercase}
+  .zzp-round-gap{font-size:10px;font-weight:800;color:#7fe0a5;background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.28);border-radius:99px;padding:2px 7px}
+  .zzp-round h4{margin:0 0 4px;font-size:13px;font-weight:800}
+  .zzp-round p{margin:0;font-size:11px;color:#8ea2c1;line-height:1.45}
+  .zzp-round-bar{height:5px;border-radius:99px;background:#1b2940;margin-top:9px;overflow:hidden}
+  .zzp-round-bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,#22c55e,#38bdf8)}
+  .zzp-round-meta{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:9px;font-size:10.5px;color:#9db0cd}
+  .zzp-state{font-size:9px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;color:#7c8db0}
+  .zzp-round[data-state="active"] .zzp-state{color:#7fe0a5}
+  .zzp-weeks{margin:6px 24px 0;border:1px solid #22314b;border-radius:12px;overflow:auto;max-height:430px}
+  .zzp-table{width:100%;border-collapse:collapse;font-size:12px;min-width:640px}
+  .zzp-table thead th{position:sticky;top:0;background:#132139;color:#8fa6c8;text-align:left;font-size:10px;letter-spacing:.1em;text-transform:uppercase;padding:9px 12px;border-bottom:1px solid #22314b;z-index:1}
+  .zzp-table td{padding:8px 12px;border-bottom:1px solid #17233a;vertical-align:middle}
+  .zzp-table tr:last-child td{border-bottom:0}
+  .zzp-table tr.zzp-now td{background:rgba(34,197,94,.09)}
+  .zzp-table tr.zzp-now td:first-child{box-shadow:inset 3px 0 0 #22c55e}
+  .zzp-wk{font-weight:800;color:#cfe0fa}
+  .zzp-dates{color:#8ea2c1;white-space:nowrap}
+  .zzp-focus{font-weight:700;color:#c7d7ef;font-size:11.5px}
+  .zzp-rounds-cell{color:#8ea2c1;font-size:11px}
+  .zzp-num{font-variant-numeric:tabular-nums;font-weight:800;color:#d9e7fb;text-align:right}
+  .zzp-num.zzp-zero{color:#4d5f7d;font-weight:600}
+  .zzp-load{display:flex;align-items:center;gap:8px;min-width:110px}
+  .zzp-load i{display:block;height:6px;border-radius:99px;background:linear-gradient(90deg,#38bdf8,#818cf8);min-width:2px}
+  .zzp-load span{font-size:10px;color:#8ea2c1;font-variant-numeric:tabular-nums}
+  .zzp-foot{padding:16px 24px 22px;font-size:11px;color:#8094b3;line-height:1.6}
+  .zzp-foot b{color:#9db0cd}
+  .zzp-card{position:relative}
+  .zzp-toast{position:absolute;left:50%;bottom:18px;transform:translate(-50%,10px);background:#16233c;border:1px solid #2a3d5c;color:#dbe9ff;font-size:12px;font-weight:700;padding:9px 16px;border-radius:99px;box-shadow:0 12px 30px rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;z-index:2}
+  .zzp-toast.is-on{opacity:1;transform:translate(-50%,0)}
+  @media(max-width:860px){
+    .zzp-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .zzp-head{padding:18px}
+    .zzp-sync{margin:14px 16px 0}
+    .zzp-sec{padding:16px 16px 2px}
+    .zzp-weeks{margin:4px 16px 0}
+    .zzp-foot{padding:14px 16px 18px}
+  }
+</style>
+
+<script id="zz-quant-plan">
+(function () {
+  'use strict';
+  var START_KEY = 'zz_plan_start_v1';
+  var SRS_KEY = 'speed_booster_fixed_srs_v1';
+  var STEPS = [1, 3, 7, 15, 30, 45, 60, 75, 90, 105, 120];
+  var FIRST_DAYS = 60;
+  var WEEKS = 26;
+  var TOTAL = (window.SSC_SPEED_BOOSTER && window.SSC_SPEED_BOOSTER.questionCount) || 1173;
+  var DAILY_NEW = TOTAL / FIRST_DAYS;
+  var REVISION_TARGET = TOTAL * STEPS.length;
+  var root = null;
+  var lastModeBtn = null;
+  var prevOverflow = '';
+  var returnToRevision = false;
+
+  function pad(n) { return String(n).padStart(2, '0'); }
+  function keyOf(d) { return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
+  function parseKey(k) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(k || ''));
+    return m ? new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3])) : null;
+  }
+  function startDate() {
+    var saved = null;
+    try { saved = localStorage.getItem(START_KEY); } catch (e) {}
+    var d = parseKey(saved);
+    if (!d) {
+      d = new Date();
+      d.setHours(0, 0, 0, 0);
+      try { localStorage.setItem(START_KEY, keyOf(d)); } catch (e) {}
+    }
+    return d;
+  }
+  function addDays(d, n) { var x = new Date(d.getTime()); x.setDate(x.getDate() + n); return x; }
+  function fmt(d) { return d.toLocaleDateString('en-GB', { day: '2-digit', month: 'short', year: 'numeric' }); }
+  function fmtShort(d) { return d.toLocaleDateString('en-GB', { day: '2-digit', month: 'short' }); }
+
+  function hasMeta(meta) {
+    if (!meta) return false;
+    return !!((meta.status && meta.status !== 'learning') || meta.diff || meta.prio || meta.bookmark || meta.doubt || meta.due ||
+      meta.autoTag || meta.paceTag || meta.srsLastGrade || meta.expired ||
+      meta.selectedOption != null || meta.lastAttemptedAt || meta.timeSpentSec != null ||
+      Number(meta.srsReps) > 0);
+  }
+
+  function live() {
+    var qs = {}, passes = 0, done = 0, startedKeys = {};
+    var reached = STEPS.map(function () { return 0; });
+    var bank = (window.SSC_SPEED_BOOSTER && window.SSC_SPEED_BOOSTER.bank) || {};
+    var hasBank = Object.keys(bank).length > 0;
+    try {
+      var st = JSON.parse(localStorage.getItem(SRS_KEY) || 'null');
+      if (st && st.questions) qs = st.questions;
+    } catch (e) {}
+    Object.keys(qs).forEach(function (k) {
+      var r = qs[k] || {};
+      if (r.track || r.completed) {
+        var mapped = null;
+        try { mapped = window.zzBankKeyForId ? window.zzBankKeyForId(Number(k)) : null; } catch (e) {}
+        if (!hasBank || bank[mapped]) startedKeys[mapped || ('#' + k)] = 1;
+      }
+      if (r.completed) done++;
+      var pass = Number(r.passes) || 0;
+      passes += pass;
+      for (var i = 0; i < reached.length; i++) { if (pass >= i + 1) reached[i]++; }
+    });
+    var prog = window.SSC_PROGRESS || {};
+    Object.keys(prog).forEach(function (k) {
+      if (!/^M\d+-Q\d+$/i.test(k)) return;
+      if (hasBank && !bank[k]) return;
+      if (hasMeta(prog[k])) startedKeys[k] = 1;
+    });
+    return { started: Object.keys(startedKeys).length, passes: passes, done: done, reached: reached };
+  }
+
+  function weekRows() {
+    var rows = [], max = 1;
+    for (var w = 1; w <= WEEKS; w++) {
+      var d1 = (w - 1) * 7 + 1, d2 = w * 7;
+      var newDays = Math.max(0, Math.min(d2, FIRST_DAYS) - Math.max(d1, 1) + 1);
+      var newQ = Math.round(newDays * DAILY_NEW);
+      var rounds = [], revs = 0;
+      STEPS.forEach(function (o, i) {
+        var s1 = o + 1, s2 = o + FIRST_DAYS;
+        var ov = Math.max(0, Math.min(d2, s2) - Math.max(d1, s1) + 1);
+        if (ov > 0) { rounds.push(i + 1); revs += ov * DAILY_NEW; }
+      });
+      revs = Math.round(revs);
+      if (revs > max) max = revs;
+      rows.push({ w: w, d1: d1, d2: d2, newQ: newQ, rounds: rounds, revs: revs });
+    }
+    rows.max = max;
+    return rows;
+  }
+
+  function roundRange(i) {
+    var o = STEPS[i];
+    return { from: o + 1, to: o + FIRST_DAYS };
+  }
+
+  function ensure() {
+    if (root) return root;
+    if (!document.getElementById('zzPlan')) {
+      var div = document.createElement('div');
+      div.id = 'zzPlan';
+      div.innerHTML =
+        '<div class="zzp-card" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="zzpTitle">' +
+          '<header class="zzp-head">' +
+            '<div>' +
+              '<p class="zzp-eyebrow">6-month schedule</p>' +
+              '<h2 class="zzp-title" id="zzpTitle">11× Revision Plan</h2>' +
+              '<p class="zzp-sub" id="zzpSub"></p>' +
+            '</div>' +
+            '<div class="zzp-actions">' +
+              '<button type="button" class="zzp-btn primary" id="zzpOpenRevision" title="Open the Revision view">Revision →</button>' +
+              '<button type="button" class="zzp-btn" id="zzpReset" title="Restart the schedule from today (does not clear revision progress)">Start today</button>' +
+              '<button type="button" class="zzp-btn zzp-x" id="zzpClose" aria-label="Close plan">✕</button>' +
+            '</div>' +
+          '</header>' +
+          '<div class="zzp-stats" id="zzpStats"></div>' +
+          '<div class="zzp-sync">' +
+            '<div class="zzp-sync-top"><span class="zzp-dot"></span><strong>In sync with Revision</strong><span id="zzpSyncText"></span></div>' +
+            '<div class="zzp-progress"><i id="zzpBar"></i></div>' +
+            '<div class="zzp-sync-sub" id="zzpSyncSub"></div>' +
+          '</div>' +
+          '<section class="zzp-sec">' +
+            '<div class="zzp-sec-head"><h3>Rounds</h3><p>Every question: first solve, then 11 fixed revisions</p></div>' +
+            '<div class="zzp-rounds" id="zzpRounds"></div>' +
+          '</section>' +
+          '<section class="zzp-sec">' +
+            '<div class="zzp-sec-head"><h3>Week by week</h3><p>New questions for 60 days, revisions run to day 180</p></div>' +
+            '<div class="zzp-weeks">' +
+              '<table class="zzp-table">' +
+                '<thead><tr><th>Week</th><th>Dates</th><th>Focus</th><th>New / day</th><th>Rounds</th><th>Revisions</th></tr></thead>' +
+                '<tbody id="zzpWeeks"></tbody>' +
+              '</table>' +
+            '</div>' +
+          '</section>' +
+          '<footer class="zzp-foot" id="zzpFoot"></footer>' +
+          '<div class="zzp-toast" id="zzpToast" role="status" aria-live="polite"></div>' +
+        '</div>';
+      document.body.appendChild(div);
+    }
+    root = document.getElementById('zzPlan');
+    root.querySelector('#zzpClose').addEventListener('click', function () { close(); });
+    root.querySelector('#zzpOpenRevision').addEventListener('click', function () {
+      close(true);
+      setTimeout(function () { if (typeof window.fixedSrsOpen === 'function') window.fixedSrsOpen('study'); }, 80);
+    });
+    root.querySelector('#zzpReset').addEventListener('click', function () {
+      var d = new Date(); d.setHours(0, 0, 0, 0);
+      var was = null;
+      try { was = localStorage.getItem(START_KEY); } catch (e) {}
+      try { localStorage.setItem(START_KEY, keyOf(d)); } catch (e) {}
+      render();
+      flashPlan(was === keyOf(d) ? 'Plan already starts today · day 1 of 180' : 'Plan restarted from today · day 1 of 180');
+    });
+    root.addEventListener('click', function (e) { if (e.target === root) close(); });
+    return root;
+  }
+
+  var toastTimer = null;
+  function flashPlan(msg) {
+    var toast = root && root.querySelector('#zzpToast');
+    if (!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('is-on');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('is-on'); }, 2400);
+  }
+
+  function render() {
+    ensure();
+    var start = startDate();
+    var end = addDays(start, 179);
+    var today = new Date(); today.setHours(0, 0, 0, 0);
+    var dayIndex = Math.round((today - start) / 864e5) + 1;
+
+    root.querySelector('#zzpSub').textContent =
+      'Start ' + fmt(start) + ' · ' + fmt(end) + ' · 26 weeks · ' + TOTAL.toLocaleString('en-US') + ' questions';
+    root.querySelector('#zzpStats').innerHTML =
+      '<div class="zzp-stat"><span>Plan window</span><b>180 days</b><small>≈26 weeks · ' + fmt(start) + ' → ' + fmt(end) + '</small></div>' +
+      '<div class="zzp-stat"><span>Questions</span><b>' + TOTAL.toLocaleString('en-US') + '</b><small>' + STEPS.length + ' revision rounds each</small></div>' +
+      '<div class="zzp-stat"><span>Total revisions</span><b>' + REVISION_TARGET.toLocaleString('en-US') + '</b><small>' + STEPS.length + ' × ' + TOTAL.toLocaleString('en-US') + ' passes</small></div>' +
+      '<div class="zzp-stat"><span>Daily load</span><b>≈' + Math.round(DAILY_NEW) + ' new</b><small>for first ' + FIRST_DAYS + ' days · ≈' + Math.round(REVISION_TARGET / 180) + ' revisions/day avg</small></div>';
+
+    var L = live();
+    var pct = L.passes > 0 ? Math.max(1, Math.min(100, Math.round(L.passes / REVISION_TARGET * 100))) : 0;
+    root.querySelector('#zzpSyncText').textContent =
+      L.started.toLocaleString('en-US') + ' of ' + TOTAL.toLocaleString('en-US') + ' questions started · ' +
+      L.passes.toLocaleString('en-US') + ' revision passes logged';
+    root.querySelector('#zzpBar').style.width = pct + '%';
+    root.querySelector('#zzpSyncSub').textContent =
+      L.done.toLocaleString('en-US') + ' completed · ' +
+      (REVISION_TARGET - L.passes > 0 ? (REVISION_TARGET - L.passes).toLocaleString('en-US') : '0') + ' passes left · ' +
+      pct + '% of the 12,903 target · same bank and tags as Mock Sets / By Chapter';
+
+    function stateFor(from, to) {
+      if (dayIndex < 1) return 'upcoming';
+      if (dayIndex > to) return 'done';
+      if (dayIndex >= from) return 'active';
+      return 'upcoming';
+    }
+
+    var cards = [];
+    cards.push(
+      '<article class="zzp-round" data-first="1" data-state="' + stateFor(1, FIRST_DAYS) + '">' +
+        '<div class="zzp-round-top"><span class="zzp-round-id">First pass</span><span class="zzp-round-gap">day 1</span></div>' +
+        '<h4>' + TOTAL.toLocaleString('en-US') + ' questions</h4>' +
+        '<p>Day 1–' + FIRST_DAYS + ' · new questions, no revision yet</p>' +
+        '<div class="zzp-round-bar"><i style="width:' + Math.round(L.started / TOTAL * 100) + '%"></i></div>' +
+        '<div class="zzp-round-meta"><span>' + L.started.toLocaleString('en-US') + ' / ' + TOTAL.toLocaleString('en-US') + ' started</span><span class="zzp-state">' + stateFor(1, FIRST_DAYS) + '</span></div>' +
+      '</article>'
+    );
+    STEPS.forEach(function (o, i) {
+      var r = roundRange(i);
+      cards.push(
+        '<article class="zzp-round" data-state="' + stateFor(r.from, r.to) + '">' +
+          '<div class="zzp-round-top"><span class="zzp-round-id">R' + (i + 1) + '</span><span class="zzp-round-gap">+' + o + ' day' + (o === 1 ? '' : 's') + '</span></div>' +
+          '<h4>Revision ' + (i + 1) + '</h4>' +
+          '<p>Day ' + r.from + '–' + r.to + ' · after each first solve</p>' +
+          '<div class="zzp-round-bar"><i style="width:' + Math.round(L.reached[i] / TOTAL * 100) + '%"></i></div>' +
+          '<div class="zzp-round-meta"><span>' + L.reached[i].toLocaleString('en-US') + ' / ' + TOTAL.toLocaleString('en-US') + ' passed</span><span class="zzp-state">' + stateFor(r.from, r.to) + '</span></div>' +
+        '</article>'
+      );
+    });
+    root.querySelector('#zzpRounds').innerHTML = cards.join('');
+
+    var rows = weekRows(), html = [];
+    rows.forEach(function (row) {
+      var isNow = dayIndex >= row.d1 && dayIndex <= row.d2;
+      var focus, roundsTxt = '—';
+      if (row.newQ > 0) {
+        focus = 'First pass';
+        if (row.rounds.length === 1) roundsTxt = 'R' + row.rounds[0];
+        else if (row.rounds.length > 1) roundsTxt = 'R' + row.rounds[0] + '–R' + row.rounds[row.rounds.length - 1];
+      } else {
+        focus = row.rounds.length ? 'Revisions' : 'Consolidate';
+        if (row.rounds.length === 1) roundsTxt = 'R' + row.rounds[0];
+        else if (row.rounds.length > 1) roundsTxt = 'R' + row.rounds[0] + '–R' + row.rounds[row.rounds.length - 1];
+      }
+      var barW = Math.max(2, Math.round(row.revs / rows.max * 100));
+      html.push(
+        '<tr class="' + (isNow ? 'zzp-now' : '') + '">' +
+          '<td class="zzp-wk">W' + row.w + '</td>' +
+          '<td class="zzp-dates">' + fmtShort(addDays(start, row.d1 - 1)) + ' – ' + fmtShort(addDays(start, row.d2 - 1)) + '</td>' +
+          '<td class="zzp-focus">' + focus + '</td>' +
+          '<td class="zzp-num' + (row.newQ ? '' : ' zzp-zero') + '">' + (row.newQ ? '≈' + Math.round(row.newQ / 7) : '—') + '</td>' +
+          '<td class="zzp-rounds-cell">' + roundsTxt + '</td>' +
+          '<td><div class="zzp-load"><i style="width:' + barW + 'px"></i><span>' + (row.revs ? row.revs.toLocaleString('en-US') : '—') + '</span></div></td>' +
+        '</tr>'
+      );
+    });
+    root.querySelector('#zzpWeeks').innerHTML = html.join('');
+
+    var where = dayIndex < 1 ? 'Plan starts in ' + Math.abs(dayIndex - 1) + ' day(s)'
+      : dayIndex > 180 ? 'Plan window finished — reset to today to restart'
+      : 'Today is day ' + dayIndex + ' of 180 · week ' + Math.ceil(dayIndex / 7);
+    root.querySelector('#zzpFoot').innerHTML =
+      '<b>' + where + '.</b> Each question keeps one fixed 1 → 120-day track, so all 11 rounds land by day 180. ' +
+      'New questions are spaced ≈' + Math.round(DAILY_NEW) + '/day for the first 60 days; after that the calendar is revision-only. ' +
+      'Revision passes come from the same store the Revision view and the Booster backup use.';
+  }
+
+  function open(origin) {
+    ensure();
+    returnToRevision = origin === 'revision';
+    prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    render();
+    root.setAttribute('data-open', '');
+    var card = root.querySelector('.zzp-card');
+    if (card && card.focus) card.focus();
+  }
+  function close(skipReturn) {
+    if (!root) return;
+    root.removeAttribute('data-open');
+    document.body.style.overflow = prevOverflow || '';
+    if (skipReturn === true) return;
+    if (returnToRevision) {
+      returnToRevision = false;
+      if (typeof window.fixedSrsOpen === 'function') window.fixedSrsOpen('study');
+      return;
+    }
+    if (lastModeBtn && document.contains(lastModeBtn)) { lastModeBtn.click(); return; }
+    var zzpFallback = document.querySelector('.top-header .mode-btn:not(.zz-time-tab):not([data-zz-srs-bank])');
+    if (zzpFallback) zzpFallback.click();
+  }
+  function isOpen() { return !!(root && root.hasAttribute('data-open')); }
+
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest && e.target.closest('.mode-btn');
+    if (!btn || btn.classList.contains('zz-time-tab') || btn.hasAttribute('data-zz-srs-bank')) return;
+    lastModeBtn = btn;
+  }, true);
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && isOpen()) close();
+  });
+
+  window.zzShowTimetable = function (origin) { open(origin); };
+  window.zzPlanOpen = open;
+  window.zzPlanClose = close;
+  window.zzPlanRender = function () { if (isOpen()) render(); };
+
+  window.addEventListener('zz:progress-updated', function () { if (isOpen()) render(); });
+  window.addEventListener('zz:fixed-srs-imported', function () { if (isOpen()) render(); });
+})();
+</script>
+<style id="zz-start-style">
+  .zz-start-band{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin:0 0 16px;padding:18px 20px;border:1px solid var(--border-strong);border-radius:14px;background:linear-gradient(120deg,rgba(37,99,235,.16),var(--surface) 62%);}
+  .zz-start-copy{min-width:260px;flex:1 1 420px;}
+  .zz-start-eyebrow{margin:0 0 4px;font-size:10px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);}
+  .zz-start-title{margin:0;font-size:20px;line-height:1.25;font-weight:900;color:var(--text);}
+  .zz-start-sub{margin:6px 0 0;font-size:12.5px;line-height:1.5;color:var(--text-muted);max-width:640px;}
+  .zz-start-sub b{color:var(--text);}
+  .zz-start-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
+  .zz-start-primary{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:10px;padding:12px 18px;background:var(--blue);color:#fff;font-size:13.5px;font-weight:900;cursor:pointer;box-shadow:0 6px 18px rgba(37,99,235,.28);}
+  .zz-start-primary:hover{filter:brightness(1.08);}
+  .zz-start-ghost{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--border-strong);border-radius:10px;padding:11px 16px;background:var(--surface);color:var(--text);font-size:12.5px;font-weight:800;cursor:pointer;}
+  .zz-start-ghost:hover{border-color:var(--blue);color:var(--blue);}
+  @media (max-width:720px){.zz-start-band{padding:14px 16px;}.zz-start-title{font-size:17px;}.zz-start-actions{width:100%;}.zz-start-primary,.zz-start-ghost{justify-content:center;flex:1 1 auto;}}
+</style>
+<script id="zz-start-band">
+(function () {
+  function ensureStartBand() {
+    var main = document.querySelector('main.main-stage');
+    var ribbon = main ? main.querySelector('.section-ribbon') : null;
+    var existing = document.getElementById('zzStartBand');
+    if (!ribbon) { if (existing) existing.remove(); return; }
+    if (existing && existing.parentElement === main && existing.nextElementSibling === ribbon) return;
+    if (existing) existing.remove();
+    var band = document.createElement('section');
+    band.id = 'zzStartBand';
+    band.className = 'zz-start-band';
+    band.setAttribute('aria-label', "Today's starting point");
+    band.innerHTML =
+      '<div class="zz-start-copy">' +
+        '<p class="zz-start-eyebrow">Start here · Daily 50</p>' +
+        "<h2 class=\"zz-start-title\">Begin with today's 50 questions</h2>" +
+        '<p class="zz-start-sub">One daily loop: <b>due reviews first, then new questions</b>. ' +
+        "The chapter cards below are for targeted practice only — they don't count toward today's quota.</p>" +
+      '</div>' +
+      '<div class="zz-start-actions">' +
+        "<button type=\"button\" class=\"zz-start-primary\" id=\"zzStartToday\">▶ Start today's 50</button>" +
+        '<button type="button" class="zz-start-ghost" id="zzStartPlan">🗓 6-Month plan</button>' +
+      '</div>';
+    main.insertBefore(band, ribbon);
+    var today = band.querySelector('#zzStartToday');
+    if (today) today.addEventListener('click', function (event) {
+      event.preventDefault();
+      if (typeof window.fixedSrsOpen === 'function') window.fixedSrsOpen('study');
+    });
+    var plan = band.querySelector('#zzStartPlan');
+    if (plan) plan.addEventListener('click', function (event) {
+      event.preventDefault();
+      var tab = document.querySelector('.top-header .zz-time-tab');
+      if (tab) tab.click();
+    });
+  }
+  function boot() {
+    ensureStartBand();
+    var mo = new MutationObserver(ensureStartBand);
+    mo.observe(document.body, { childList: true, subtree: true });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
+  else boot();
 })();
 </script>
 </body></html>

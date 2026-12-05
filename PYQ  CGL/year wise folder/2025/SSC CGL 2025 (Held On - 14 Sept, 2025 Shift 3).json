@@ -158,13 +158,13 @@
         "mockNum": 9,
         "qNum": 4,
         "subjectId": "reasoning",
-        "chapterId": "mathematical-operations-logic",
-        "topicId": "matching-word-formation",
-        "microTopicId": "rea-misc",
-        "chapterName": "Mathematical Operations & Logic",
-        "topicName": "Matching & Word Formation",
-        "microTopicName": "Other / Unclassified Reasoning",
-        "format": "standard",
+        "chapterId": "analogy-classification",
+        "topicId": "classification-odd-one",
+        "microTopicId": "odd-word",
+        "chapterName": "Analogy & Classification",
+        "topicName": "Odd One Out (Classification)",
+        "microTopicName": "Semantic Word Classification",
+        "format": "odd-one-out",
         "exam": {
           "year": 2025,
           "shiftLabel": "14 Sept 2025 · Shift 3",
@@ -173,7 +173,7 @@
         },
         "tagging": {
           "method": "rules-engine-v2",
-          "confidence": 0.4
+          "confidence": 0.9
         }
       }
     },

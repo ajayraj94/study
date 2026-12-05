@@ -361,11 +361,11 @@
         "subjectId": "reasoning",
         "chapterId": "mathematical-operations-logic",
         "topicId": "matching-word-formation",
-        "microTopicId": "rea-misc",
+        "microTopicId": "rea-matching",
         "chapterName": "Mathematical Operations & Logic",
         "topicName": "Matching & Word Formation",
-        "microTopicName": "Other / Unclassified Reasoning",
-        "format": "standard",
+        "microTopicName": "Address, Symbol & Similarity Matching",
+        "format": "matching",
         "exam": {
           "year": 2025,
           "shiftLabel": "21 Sept 2025 · Shift 3",
@@ -374,7 +374,7 @@
         },
         "tagging": {
           "method": "rules-engine-v2",
-          "confidence": 0.4
+          "confidence": 0.9
         }
       }
     },
@@ -565,12 +565,12 @@
         "qNum": 14,
         "subjectId": "reasoning",
         "chapterId": "mathematical-operations-logic",
-        "topicId": "matching-word-formation",
-        "microTopicId": "rea-misc",
+        "topicId": "critical-reasoning",
+        "microTopicId": "crit-situation-decision",
         "chapterName": "Mathematical Operations & Logic",
-        "topicName": "Matching & Word Formation",
-        "microTopicName": "Other / Unclassified Reasoning",
-        "format": "standard",
+        "topicName": "Critical Reasoning",
+        "microTopicName": "Situation, Conditions & Decision Making",
+        "format": "deductive-statements",
         "exam": {
           "year": 2025,
           "shiftLabel": "21 Sept 2025 · Shift 3",
@@ -579,7 +579,7 @@
         },
         "tagging": {
           "method": "rules-engine-v2",
-          "confidence": 0.4
+          "confidence": 0.9
         }
       }
     },

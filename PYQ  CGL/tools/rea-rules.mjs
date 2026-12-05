@@ -25,11 +25,15 @@ export function classifyReasoning({ stem = "", options = {} } = {}) {
   if (has(s, /mirror image|water image/))
     return out(/letter|number|alphanumeric/.test(s) ? "nv-mirror-text" : "nv-mirror-figure", "image-reflection");
   if (has(s, /paper.*(fold|cut)|folded.*(cut|punch)|unfold/)) return out("nv-paper-fold-cut", "non-verbal-paper");
-  if (has(s, /embedded|hidden|figure is embedded/)) return out("nv-embedded-figure", "non-verbal-embedded");
+  if (has(s, /embedded|hidden|figure is embedded|embeds? the following figure/)) return out("nv-embedded-figure", "non-verbal-embedded");
   if (has(s, /dice|opposite face|open sheet/))
     return out(has(s, /sheet|open/) ? "nv-dice-open-sheet" : "nv-dice-opposite-standard", "cubes-dice");
   if (has(s, /figure series|series of figures|next figure/)) return out("nv-fig-series-rot", "figure-series");
   if (has(s, /venn/)) return out(/\d/.test(s) ? "venn-geometric-overlap" : "venn-logical-classes", "venn-diagram");
+  if (has(s, /how many (triangles|squares|rectangles|circles|straight lines)/)) return out("nv-figure-counting", "figure-counting");
+  if (has(s, /complete the pattern|pattern in fig|complete the figure/)) return out("nv-pattern-complete", "figure-series");
+  if (has(s, /(four|five) figures marked|one figure is not like|figure which is different/))
+    return out("nv-figure-odd-one", "non-verbal-classification");
 
   // Deductive
   if (has(s, /assumption/)) return out("crit-statement-assumption", "deductive-statements");
@@ -41,6 +45,13 @@ export function classifyReasoning({ stem = "", options = {} } = {}) {
     }
     return out("crit-statement-conclusion", "deductive-statements");
   }
+
+  // Situation / condition / decision making (2025-26 format: behavioural & judgement items)
+  if (has(s, /given situation|given conditions|appropriate (outcome|course of action|decision)|decision based solely/))
+    return out("crit-situation-decision", "deductive-statements");
+  if (!has(s, /\u20b9|\brs\.?\b|percent|ratio|profit|interest/) &&
+      has(s, /course of action|scenario|most appropriate (action|decision|response)|appropriate (action|decision)|what (should|would) (the|you|he|she|they|a|an)\b|should (take|do|be done|be taken|be referred)|\b(you|your)\b[^.]{0,70}(notice|superior|colleague|manager|team lead|department head)|as (a|the) (team lead|manager|nurse|teacher|officer)|team misses|misses a (major )?deadline|ethical|what (do|should) you do/))
+    return out("crit-situation-decision", "deductive-statements");
 
   // Blood relations
   if (has(s, /blood relation|pointing|photo|portrait|mother|father|brother|sister|daughter|son|wife|husband|uncle|aunt|nephew|niece|grandfather|grandmother|in-law/)) {
@@ -79,8 +90,12 @@ export function classifyReasoning({ stem = "", options = {} } = {}) {
     return out("math-bodmas-equation", "equation-balance");
   }
 
+  // Number matrix / row-column pattern (2026 format; before series)
+  if (has(s, /matrix of numbers|rows?\s*\/\s*columns?|numbers follow a certain pattern/))
+    return out("math-number-matrix", "number-matrix");
+
   // Alphabet test (must precede the series rules)
-  if (has(s, /alphabetical order|how many (such )?letters|how many letters/))
+  if (has(s, /alphabetical order|how many (such )?letters|how many letters|how many such [a-z] (are|is) there|immediately preceded|immediately followed/))
     return out("let-ser-single", "series");
 
   // Series
@@ -97,7 +112,8 @@ export function classifyReasoning({ stem = "", options = {} } = {}) {
   }
 
   // Odd one out
-  if (has(s, /odd one|odd one out|does not belong|are alike|dissimilar|not belong|choose the odd/)) {
+  if (has(s, /odd (number )?pair/)) return out("odd-number", "odd-one-out");
+  if (has(s, /odd one|odd one out|does not belong|are alike|dissimilar|not belong|choose the odd|three are similar|one is different|different from the others/)) {
     if (/\d/.test(clean(stem)) || /\d/.test(optText)) return out("odd-number", "odd-one-out");
     if (clustersInOpts || lettersOnly(opts)) return out("odd-letter", "odd-one-out");
     if (/[#@$%&*]/.test(optText) || /\d/.test(optText)) return out("odd-number", "odd-one-out");
@@ -120,11 +136,17 @@ export function classifyReasoning({ stem = "", options = {} } = {}) {
   if (has(s, /opposite letter|reverse alphabet/)) return out("let-opposite-pairs", "analogy");
 
   // Address / symbol / string matching blocks
-  if (has(s, /identical|exactly the same|exactly same|same as the|same address|address(es)? that is|similar(ly)? written/))
+  if (has(s, /identical|exactly the same|exactly same|same as the|same address|address(es)? that is|similar(ly)? written|matches? the given address|given address|address below/))
+    return out("rea-matching", "matching");
+  if (has(s, /exactly similar to/) && has(s, /flat|plot|house|sector|road|street|nagar|marg|colony|apartment|residency|dept|prof\.|mr\.|ms\./))
+    return out("rea-matching", "matching");
+
+  // Roll number / centre code format verification
+  if (has(s, /roll number|roll no|centre code|center code|casing code|code format/))
     return out("rea-matching", "matching");
 
   // Word formation / jumbled letters
-  if (has(s, /meaningful (word|four-letter|english word)|word (can|which can) be formed|form a meaningful|jumbled letters|unscramble|letters can be rearranged/))
+  if (has(s, /meaningful (word|four-letter|english word)|word (can|which can) be formed|form a meaningful|jumbled letters|unscramble|letters can be rearranged|formed using the letters|which cannot be formed|using the letters of the given word/))
     return out("rea-word-formation", "word-formation");
 
   // "What comes at the place of the question mark" — decide by option type
@@ -134,6 +156,25 @@ export function classifyReasoning({ stem = "", options = {} } = {}) {
     if (clustersInOpts) return out("let-ser-cluster", "series");
     return out("nv-pattern-complete", "figure-series");
   }
+
+  // Defined-operator arithmetic ("If A ★ B = (A + B) × (A - B), find 6 ★ 2")
+  if (has(s, /with symbols and mathematical relations|provided below with symbols/))
+    return out("math-bodmas-equation", "equation-balance");
+  if (/\bif\b[^.]{0,40}=[^.]{0,40}(find|then|value|calculate)/.test(s) && /[^\w\s=+\-*\/(),.]/.test(clean(stem)))
+    return out("math-bodmas-equation", "equation-balance");
+  // Symbol redefinition ("If '★' means +, '△' means -, find ...")
+  if (has(s, /means/) && has(s, /(plus|minus|multiplied by|divided by|addition|subtraction|multiplication|division)/) && digitsInStem >= 1)
+    return out("math-bodmas-equation", "equation-balance");
+  // Equation pattern / faulty-combination checks
+  if (has(s, /pattern followed in the given equations|one has error|wrong equation|incorrect equation|correct combination/))
+    return out("math-bodmas-equation", "equation-balance");
+
+  // Letter-value coding in another language ("ECONOMIC = 56")
+  if (/[A-Z]{4,}\s*=\s*\d+/.test(clean(stem))) return out("code-pos-sum", "coding-decoding");
+
+  // Set-overlap counting (2-set Venn word problems)
+  if (has(s, /how many .*(like|prefer|speak|read) only/) || (has(s, /(like|prefer)/) && has(s, /both/) && digitsInStem >= 2))
+    return out("venn-geometric-overlap", "venn-count");
 
   // Operator / symbol substitution ("if + means divided by", "# = x, @ = -")
   if ((/[#@$%&*]/.test(clean(stem)) || has(s, /special character/)) && has(s, /=|means|stands for|denotes|evaluate|replace/))
@@ -146,7 +187,7 @@ export function classifyReasoning({ stem = "", options = {} } = {}) {
     return out("math-bodmas-equation", "equation-balance");
 
   // Group-based classification / odd one out (other phrasings)
-  if (has(s, /a group of|group of three|does not belong|not like the others|odd one|dissimilar|are alike/))
+  if (has(s, /a group of|group of three|does not belong|not like the others|odd one|dissimilar|are alike|three are similar|one is different|different from the others/))
     return out(/\d/.test(s) ? "odd-number" : "odd-word", "odd-one-out");
 
   // Alternative-word questions

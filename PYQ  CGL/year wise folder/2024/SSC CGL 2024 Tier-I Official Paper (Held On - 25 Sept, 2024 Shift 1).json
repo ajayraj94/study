@@ -400,13 +400,13 @@
         "mockNum": 76,
         "qNum": 10,
         "subjectId": "reasoning",
-        "chapterId": "mathematical-operations-logic",
-        "topicId": "matching-word-formation",
-        "microTopicId": "rea-misc",
-        "chapterName": "Mathematical Operations & Logic",
-        "topicName": "Matching & Word Formation",
-        "microTopicName": "Other / Unclassified Reasoning",
-        "format": "standard",
+        "chapterId": "analogy-classification",
+        "topicId": "classification-odd-one",
+        "microTopicId": "odd-number",
+        "chapterName": "Analogy & Classification",
+        "topicName": "Odd One Out (Classification)",
+        "microTopicName": "Number Classification (Prime, Square, Divisibility)",
+        "format": "odd-one-out",
         "exam": {
           "year": 2024,
           "shiftLabel": "25 Sept 2024 · Shift 1",
@@ -415,7 +415,7 @@
         },
         "tagging": {
           "method": "rules-engine-v2",
-          "confidence": 0.4
+          "confidence": 0.9
         }
       }
     },
@@ -482,13 +482,13 @@
         "mockNum": 76,
         "qNum": 12,
         "subjectId": "reasoning",
-        "chapterId": "mathematical-operations-logic",
-        "topicId": "matching-word-formation",
-        "microTopicId": "rea-misc",
-        "chapterName": "Mathematical Operations & Logic",
-        "topicName": "Matching & Word Formation",
-        "microTopicName": "Other / Unclassified Reasoning",
-        "format": "standard",
+        "chapterId": "non-verbal-reasoning",
+        "topicId": "figure-classification-counting",
+        "microTopicId": "nv-figure-counting",
+        "chapterName": "Non-Verbal Reasoning",
+        "topicName": "Figure Classification & Counting",
+        "microTopicName": "Counting Triangles, Squares & Shapes",
+        "format": "figure-counting",
         "exam": {
           "year": 2024,
           "shiftLabel": "25 Sept 2024 · Shift 1",
@@ -497,7 +497,7 @@
         },
         "tagging": {
           "method": "rules-engine-v2",
-          "confidence": 0.4
+          "confidence": 0.9
         }
       }
     },
@@ -564,13 +564,13 @@
         "mockNum": 76,
         "qNum": 14,
         "subjectId": "reasoning",
-        "chapterId": "series-completion",
-        "topicId": "number-series",
-        "microTopicId": "num-ser-mult-alt",
-        "chapterName": "Series Completion",
-        "topicName": "Number Series",
-        "microTopicName": "Multiplicative & Alternating Series",
-        "format": "series",
+        "chapterId": "non-verbal-reasoning",
+        "topicId": "figure-completion-embedded",
+        "microTopicId": "nv-pattern-complete",
+        "chapterName": "Non-Verbal Reasoning",
+        "topicName": "Embedded Figures & Pattern Completion",
+        "microTopicName": "Matrix / Incomplete Pattern Fill",
+        "format": "figure-series",
         "exam": {
           "year": 2024,
           "shiftLabel": "25 Sept 2024 · Shift 1",
@@ -688,12 +688,12 @@
         "qNum": 17,
         "subjectId": "reasoning",
         "chapterId": "mathematical-operations-logic",
-        "topicId": "matching-word-formation",
-        "microTopicId": "rea-misc",
+        "topicId": "math-operators",
+        "microTopicId": "math-bodmas-equation",
         "chapterName": "Mathematical Operations & Logic",
-        "topicName": "Matching & Word Formation",
-        "microTopicName": "Other / Unclassified Reasoning",
-        "format": "standard",
+        "topicName": "Mathematical Operations",
+        "microTopicName": "Direct Operator Substitution & BODMAS",
+        "format": "equation-balance",
         "exam": {
           "year": 2024,
           "shiftLabel": "25 Sept 2024 · Shift 1",
@@ -702,7 +702,7 @@
         },
         "tagging": {
           "method": "rules-engine-v2",
-          "confidence": 0.4
+          "confidence": 0.9
         }
       }
     },
@@ -3639,13 +3639,13 @@
         "mockNum": 76,
         "qNum": 89,
         "subjectId": "english",
-        "chapterId": "vocabulary",
-        "topicId": "spelling-check",
-        "microTopicId": "eng-spell-double-consonant",
-        "chapterName": "Vocabulary",
-        "topicName": "Spelling Correction",
-        "microTopicName": "Double Letters & Confusing Vowels",
-        "format": "spelling",
+        "chapterId": "grammar-rules",
+        "topicId": "parts-of-speech",
+        "microTopicId": "eng-modifiers-conjunctions",
+        "chapterName": "Grammar Rules",
+        "topicName": "Parts of Speech & Modifiers",
+        "microTopicName": "Correlative Conjunctions, Adjective vs Adverb",
+        "format": "spotting-error",
         "exam": {
           "year": 2024,
           "shiftLabel": "25 Sept 2024 · Shift 1",

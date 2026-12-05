@@ -8,7 +8,7 @@ const TAXONOMY = JSON.parse(taxonomyRaw);
 const ROOT = path.resolve("year wise folder");
 // Newest year first so the already-tagged 2025 mock IDs (M1–M45) stay stable.
 // New years are appended at the end; never reorder this list.
-const YEARS = ["2025", "2024"];
+const YEARS = ["2025", "2024", "2026"];
 
 const papers = [];
 for (const year of YEARS) {

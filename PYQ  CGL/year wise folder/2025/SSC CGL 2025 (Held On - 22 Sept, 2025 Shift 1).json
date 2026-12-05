@@ -402,11 +402,11 @@
         "subjectId": "reasoning",
         "chapterId": "mathematical-operations-logic",
         "topicId": "matching-word-formation",
-        "microTopicId": "rea-misc",
+        "microTopicId": "rea-word-formation",
         "chapterName": "Mathematical Operations & Logic",
         "topicName": "Matching & Word Formation",
-        "microTopicName": "Other / Unclassified Reasoning",
-        "format": "standard",
+        "microTopicName": "Word Formation & Jumbled Letters",
+        "format": "word-formation",
         "exam": {
           "year": 2025,
           "shiftLabel": "22 Sept 2025 · Shift 1",
@@ -415,7 +415,7 @@
         },
         "tagging": {
           "method": "rules-engine-v2",
-          "confidence": 0.4
+          "confidence": 0.9
         }
       }
     },
