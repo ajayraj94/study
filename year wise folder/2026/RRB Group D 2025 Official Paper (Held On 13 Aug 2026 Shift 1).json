@@ -1,0 +1,1713 @@
+{
+  "test_id": "6a9fe25d52b45ef498d9cd4e",
+  "test_title": "RRB Group D 2025 Official Paper (Held On 13 Aug 2026 Shift 1)",
+  "total_questions": 100,
+  "sections": [
+    "General Science",
+    "Mathematics",
+    "General Intelligence & Reasoning",
+    "General Awareness and Current Affairs"
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "section": "General Science",
+      "section_question_number": 1,
+      "id": "6a9edd266297e8d56bc87ca3",
+      "passage": "",
+      "question": "A student builds a circuit by connecting a 12 V battery and two resistors of 6 ohms and 4 ohms in series. According to Ohm's law, what will be the total current flowing in the circuit?",
+      "options": {
+        "A": "1.2 A",
+        "B": "1.0 A",
+        "C": "2.0 A",
+        "D": "0.6 A"
+      },
+      "correct_option": "A",
+      "correct_answer": "1.2 A",
+      "solution": "Concept:\n\nOhm's Law: It states that the current flowing through a conductor is directly proportional to the potential difference across its ends, provided physical conditions remain constant. The formula is V = I × R.\n\nSeries Combination: When resistors are connected in series, the same current flows through each resistor, and the equivalent resistance is the sum of individual resistances.\n\nEquivalent Resistance (Req): For resistors in series, \\(R_{eq} = R_{1} + R_{2} + ... + R_{n}\\).\n\nCurrent (I): The flow of electric charge per unit time. Its SI unit is Ampere (A).\n\nVoltage (V): The electric potential difference. Its SI unit is Volt (V).\n\nResistance (R): The opposition to the flow of current. Its SI unit is Ohm (Ω).\n\nCalculation:\n\nGiven Data:\n\nVoltage of the battery, V = 12 V\n\nResistance of first resistor, R1 = 6 Ω\n\nResistance of second resistor, R2 = 4 Ω\n\nSolution:\n\nFirst, calculate the total equivalent resistance:\n\n\\(R_{eq} = R_{1} + R_{2}\\)\n\n⇒ Req = 6 + 4\n\n⇒ Req = 10 Ω\n\nNow, apply Ohm's Law to find the total current:\n\n\\(I = \\frac{V}{R_{eq}}\\)\n\n⇒ I = 12 ÷ 10\n\n⇒ I = 1.2 A\n\nHence, the total current flowing in the circuit is 1.2 A."
+    },
+    {
+      "number": 2,
+      "section": "General Science",
+      "section_question_number": 2,
+      "id": "6a9edd295a4f728d1fd4ff76",
+      "passage": "",
+      "question": "Which acid does our stomach produce and what is its pH?",
+      "options": {
+        "A": "Acetic acid; pH 6.0-7.0",
+        "B": "Hydrochloric acid (HCl); pH 1.5-3.5",
+        "C": "Lactic acid; pH 3.5-4.5",
+        "D": "Citric acid; pH 6.5-7.0"
+      },
+      "correct_option": "B",
+      "correct_answer": "Hydrochloric acid (HCl); pH 1.5-3.5",
+      "solution": "The correct answer is - Hydrochloric acid (HCl); pH 1.5-3.5\n\n📌 📌 Key Points\n\nHydrochloric acid (HCl)\n\nThe human stomach produces Hydrochloric acid (HCl), which is secreted by the parietal cells (also known as oxyntic cells) located in the gastric glands of the stomach lining.\n\nThe primary function of HCl is to create an acidic environment necessary for the activation of digestive enzymes and the breakdown of food.\n\nThe pH level of the stomach acid typically ranges from 1.5 to 3.5, making it highly acidic.\n\n📌 📌 Additional Information\n\nFunctions of Stomach Acid\n\nActivation of Pepsin: The acidic environment converts inactive pepsinogen into the active enzyme pepsin, which is essential for protein digestion.\n\nSterilization: The high acidity helps in killing bacteria and other pathogens that may enter the body through ingested food or water.\n\nDenaturation: It helps in denaturing proteins, making them easier for enzymes to act upon during the digestive process.\n\nProtection of Stomach Lining\n\nTo prevent the HCl from damaging the stomach wall itself, the stomach secretes a thick layer of mucus and bicarbonate.\n\nThis protective barrier ensures that the gastric mucosa is not eroded by the low pH of the gastric juice.\n\npH Scale Context\n\nThe pH scale ranges from 0 to 14, where 7 is neutral. A pH of 1.5-3.5 is considered strongly acidic, which is vital for the chemical breakdown of complex food particles into chyme."
+    },
+    {
+      "number": 3,
+      "section": "General Science",
+      "section_question_number": 3,
+      "id": "6a9edd2d68b5f82f80f9d02d",
+      "passage": "",
+      "question": "Complete the analogy.\n\nMeristematic tissue : Division capacity :: Simple permanent tissue : _________",
+      "options": {
+        "A": "Loss of ability to divide",
+        "B": "Active movement",
+        "C": "Rapid stimulus transmission",
+        "D": "Protective epidermis"
+      },
+      "correct_option": "A",
+      "correct_answer": "Loss of ability to divide",
+      "solution": "The correct answer is - Loss of ability to divide\n\n📌 📌 Key Points\n\nMeristematic Tissue\n\nThese are tissues composed of actively dividing cells found in the growing regions of plants, such as the tips of roots and stems.\n\nTheir primary characteristic is the capacity for continuous cell division, which leads to the growth of the plant body.\n\nSimple Permanent Tissue\n\nWhen cells produced by meristematic tissue take up a specific role and lose their ability to divide, they form permanent tissue.\n\nThis process of taking up a permanent shape, size, and function is called differentiation.\n\nTherefore, the defining characteristic of simple permanent tissue in this analogy is the loss of ability to divide.\n\n📌 📌 Additional Information\n\nTypes of Simple Permanent Tissues\n\nParenchyma: Consists of relatively unspecialized cells with thin cell walls; they are live cells and usually provide support and store food.\n\nCollenchyma: Provides flexibility and mechanical support to plant parts like leaf stalks, allowing them to bend without breaking.\n\nSclerenchyma: Consists of long, narrow, dead cells with thickened lignified walls, making the plant hard and stiff (e.g., husk of a coconut).\n\nAnalogy Logic\n\nThe analogy compares a tissue type with its functional state regarding cell division.\n\nSince Meristematic tissue is defined by its Division capacity, the Simple permanent tissue must be defined by its lack thereof, which is the Loss of ability to divide."
+    },
+    {
+      "number": 4,
+      "section": "General Science",
+      "section_question_number": 4,
+      "id": "6a9edd30dab090ddf970b61d",
+      "passage": "",
+      "question": "Why do we \"drool\" when we see or think of delicious food?",
+      "options": {
+        "A": "Stomach acid increases rapidly",
+        "B": "Salivary glands secrete saliva",
+        "C": "Taste buds start moving rapidly",
+        "D": "Digestive enzymes are released"
+      },
+      "correct_option": "B",
+      "correct_answer": "Salivary glands secrete saliva",
+      "solution": "The correct answer is - Salivary glands secrete saliva\n\n📌 📌 Key Points\n\nSalivary Glands and Saliva\n\nWhen we see, smell, or even think about delicious food, the brain sends signals to the salivary glands.\n\nThese glands respond by secreting saliva, a process commonly referred to as 'drooling' or mouth-watering.\n\nThis is a conditioned reflex (specifically a cephalic phase of digestion) that prepares the mouth and digestive system for the incoming food.\n\n📌 📌 Additional Information\n\nMechanism of Salivation\n\nThe autonomic nervous system controls salivation. Parasympathetic stimulation leads to a high flow of watery saliva.\n\nSaliva contains the enzyme salivary amylase (ptyalin), which begins the chemical breakdown of carbohydrates (starch) into maltose.\n\nIt also acts as a lubricant, making it easier to swallow the food bolus.\n\nThe Cephalic Phase\n\nThe cephalic phase of digestion occurs even before food enters the stomach.\n\nSensory inputs like sight, smell, and thought trigger the vagus nerve, stimulating both gastric secretions and salivary flow to optimize the digestive process."
+    },
+    {
+      "number": 5,
+      "section": "General Science",
+      "section_question_number": 5,
+      "id": "6a9edd344d8c1bb8ea37c652",
+      "passage": "",
+      "question": "Which of the following mixtures is not homogeneous?",
+      "options": {
+        "A": "Oil and water",
+        "B": "Vinegar",
+        "C": "Air",
+        "D": "Salt-water"
+      },
+      "correct_option": "A",
+      "correct_answer": "Oil and water",
+      "solution": "CONCEPT:\n\nMixtures are substances composed of two or more different types of matter that can be separated by physical means. They are classified into two main categories:\n\nHomogeneous Mixture: A mixture that has a uniform composition and appearance throughout. The components are distributed evenly at a molecular level and are not visible as separate phases (e.g., solutions).\n\nHeterogeneous Mixture: A mixture that does not have a uniform composition. The individual substances remain physically separate and can often be seen as distinct phases or layers.\n\nEXPLANATION:\n\nOil and water: These two substances are immiscible, meaning they do not dissolve in each other. When mixed, they form two distinct layers due to differences in polarity (water is polar, while oil is non-polar) and density. Because the composition is not uniform, it is a heterogeneous mixture.\n\nVinegar: This is a homogeneous mixture consisting primarily of acetic acid dissolved in water. It appears as a single clear phase.\n\nAir: This is a homogeneous mixture of various gases like nitrogen, oxygen, argon, and carbon dioxide. The gases are spread evenly throughout the atmosphere.\n\nSalt-water: When salt (sodium chloride) dissolves in water, it creates a homogeneous mixture (a solution) where the salt particles are distributed uniformly at the ionic level.\n\nTherefore, the mixture that is not homogeneous is Oil and water."
+    },
+    {
+      "number": 6,
+      "section": "General Science",
+      "section_question_number": 6,
+      "id": "6a9edd38e3ccc29b27138447",
+      "passage": "",
+      "question": "A zoologist finds two organisms that have the same order but different families. What conclusion does this indicate about their classification?",
+      "options": {
+        "A": "They share the same species but not the order",
+        "B": "They share the same family but not the class",
+        "C": "They share all higher levels up to the order",
+        "D": "They share the same genus but not the family"
+      },
+      "correct_option": "C",
+      "correct_answer": "They share all higher levels up to the order",
+      "solution": "The correct answer is - They share all higher levels up to the order\n\n📌 📌 Key Points\n\nTaxonomic Hierarchy\n\nBiological classification follows a hierarchical system where organisms are grouped into increasingly specific categories.\n\nThe standard sequence from broadest to most specific is: Kingdom → Phylum → Class → Order → Family → Genus → Species.\n\nIf two organisms belong to the same Order, they must necessarily belong to all the taxonomic ranks above it in the hierarchy.\n\nShared Classification\n\nSince the organisms share the same Order, they automatically share the same Class, Phylum, and Kingdom.\n\nThese are referred to as the higher levels of classification.\n\nThe fact that they have different Families indicates that their paths of classification diverge at the level immediately below the Order.\n\n📌 📌 Additional Information\n\nRelationship Logic\n\nOrganisms in the same Family would also share the same Order, Class, etc., but organisms in the same Order do not necessarily share the same Family.\n\nAs we move down the hierarchy from Kingdom to Species, the similarities between organisms increase while the number of organisms in each group decreases.\n\nIn this specific case, the zoologist concludes that the organisms are related at a broad level (up to Order) but are distinct enough to be placed in different Families, Genera, and Species."
+    },
+    {
+      "number": 7,
+      "section": "General Science",
+      "section_question_number": 7,
+      "id": "6a9edd3cf63843e4ceab4bed",
+      "passage": "",
+      "question": "Chlorine-35 and chlorine-37 are two isotopes of chlorine found in nature. Which statement best explains their chemical behavior?",
+      "options": {
+        "A": "They form identical compounds.",
+        "B": "They cannot form bonds with hydrogen.",
+        "C": "They react differently with sodium.",
+        "D": "They have different valencies."
+      },
+      "correct_option": "A",
+      "correct_answer": "They form identical compounds.",
+      "solution": "CONCEPT:\n\nIsotopes and Chemical Properties\n\nIsotopes are atoms of the same element that have the same atomic number (number of protons) but different mass numbers (number of neutrons).\n\nThe chemical properties of an element are determined by the number of electrons and their arrangement (electronic configuration), especially the valence electrons.\n\nSince isotopes of the same element have the same number of protons, they also have the same number of electrons in a neutral state.\n\nEXPLANATION:\n\nChlorine-35 and Chlorine-37 both have the atomic number 17. This means both isotopes have 17 protons and 17 electrons.\n\nThe electronic configuration for both isotopes is 2, 8, 7. Both have 7 valence electrons.\n\nBecause they have the same number of valence electrons, they exhibit identical chemical behavior. They undergo the same types of chemical reactions and form the same types of bonds.\n\nWhen reacting with other elements, such as sodium or hydrogen, both isotopes will form the same compounds (e.g., NaCl or HCl) with the same chemical formulas and bonding characteristics.\n\nThe difference in the number of neutrons only affects physical properties such as mass, density, and boiling point, but does not change the valency or the nature of the compounds formed.\n\nTherefore, chlorine-35 and chlorine-37 exhibit the same chemical behavior because they form identical compounds."
+    },
+    {
+      "number": 8,
+      "section": "General Science",
+      "section_question_number": 8,
+      "id": "6a9edd3fdab090ddf970b718",
+      "passage": "",
+      "question": "In a comparative study, angiosperms may be more diverse than gymnosperms in various environments because _________.",
+      "options": {
+        "A": "Needle-like leaves help increase species diversity",
+        "B": "Gymnosperms rely on efficient water transport",
+        "C": "Aquatic fertilization events increase variation",
+        "D": "Angiosperms use flowers and fruits for reproduction"
+      },
+      "correct_option": "D",
+      "correct_answer": "Angiosperms use flowers and fruits for reproduction",
+      "solution": "The correct answer is - Angiosperms use flowers and fruits for reproduction\n\n📌 📌 Key Points\n\nReproductive Diversity in Angiosperms\n\nAngiosperms (flowering plants) have evolved specialized structures called flowers and fruits, which provide a significant evolutionary advantage over gymnosperms.\n\nFlowers attract a wide variety of pollinators (insects, birds, bats), allowing for targeted and efficient cross-pollination even in diverse or isolated environments.\n\nThe development of fruits protects the seeds and facilitates seed dispersal through various agents like animals, wind, and water, enabling them to colonize new and varied habitats.\n\n📌 📌 Additional Information\n\nComparison with Gymnosperms\n\nGymnosperms produce naked seeds (usually in cones) and rely primarily on wind pollination, which is less targeted and requires large amounts of pollen.\n\nWhile gymnosperms are well-adapted to cold or dry climates (often having needle-like leaves), they lack the complex co-evolutionary relationships with animals that drive rapid speciation in angiosperms.\n\nVascular Efficiency\n\nAngiosperms possess more advanced xylem vessels compared to the tracheids found in most gymnosperms, allowing for more efficient water transport and supporting faster growth rates in competitive environments.\n\nDouble Fertilization\n\nA unique feature of angiosperms is double fertilization, which leads to the formation of endosperm, providing a rich food source for the developing embryo, further increasing survival rates."
+    },
+    {
+      "number": 9,
+      "section": "General Science",
+      "section_question_number": 9,
+      "id": "6a9edd42e13c2f8aa41faa69",
+      "passage": "",
+      "question": "A distance-time graph for an object moving at uniform speed is characterized by which of the following features?",
+      "options": {
+        "A": "A straight line with a constant positive slope",
+        "B": "A horizontal straight line",
+        "C": "A straight line with a negative slope",
+        "D": "A curved line with changing slope"
+      },
+      "correct_option": "A",
+      "correct_answer": "A straight line with a constant positive slope",
+      "solution": "The correct answer is Option 1 — A straight line with a constant positive slope.\n\n📌 📌 Key Points\n\nA distance-time graph represents the change in the position of an object with respect to time, where distance is plotted on the y-axis and time is plotted on the x-axis.\n\nUniform speed is defined as the motion of an object wherein it covers equal distances in equal intervals of time.\n\nThe slope of a distance-time graph represents the speed of the object. Mathematically, Speed = Distance / Time.\n\nFor uniform speed, the ratio of distance to time remains constant throughout the motion. This results in a straight line passing through the origin (if starting from zero).\n\nSince distance always increases or remains constant (it cannot be negative) as time progresses, the slope for an object in motion at a uniform speed is a constant positive value.\n\nA straight line indicates that the rate of change of distance with respect to time is uniform, which is the fundamental characteristic of uniform motion.\n\n📌 📌 Additional Information\n\nA horizontal straight line (slope = 0) on a distance-time graph indicates that the object is at rest, as the distance does not change with time.\n\nA curved line on a distance-time graph indicates non-uniform speed (acceleration or deceleration), where the speed changes at different points in time.\n\nA negative slope is not possible on a distance-time graph because total distance covered by a moving object can never decrease over time.\n\nThe steeper the slope of the straight line, the higher the uniform speed of the object."
+    },
+    {
+      "number": 10,
+      "section": "General Science",
+      "section_question_number": 10,
+      "id": "6a9edd465aeee664f5b353bf",
+      "passage": "",
+      "question": "The work done in increasing the kinetic energy of a 4 kg object from 50 J to 98 J is __________.",
+      "options": {
+        "A": "48 J",
+        "B": "148 J",
+        "C": "52 J",
+        "D": "24.5 J"
+      },
+      "correct_option": "A",
+      "correct_answer": "48 J",
+      "solution": "Concept:\n\nWork-Energy Theorem: This theorem states that the net work done by all the forces acting on an object is equal to the change in its kinetic energy.\n\nKinetic Energy (K.E.): It is the energy possessed by an object due to its motion.\n\nWork Done (W): In terms of energy change, it is defined as the difference between the final kinetic energy and the initial kinetic energy.\n\nSI Unit: The SI unit for both work and energy is the Joule (J).\n\nDimensional Formula: [M1L2T−2].\n\nCalculation:\n\nGiven Data:\n\nMass of the object, m = 4 kg\n\nInitial Kinetic Energy, K.E.initial = 50 J\n\nFinal Kinetic Energy, K.E.final = 98 J\n\nSolution:\n\nAccording to the Work-Energy Theorem:\n\nWork Done (W) = ΔK.E.\n\nW = K.E.final − K.E.initial\n\nSubstituting the given values:\n\nW = 98 J − 50 J\n\n⇒ W = 48 J\nHence, the work done in increasing the kinetic energy is 48 J."
+    },
+    {
+      "number": 11,
+      "section": "General Science",
+      "section_question_number": 11,
+      "id": "6a9edd4a84cd2904540a81c0",
+      "passage": "",
+      "question": "A student places an object 20 cm in front of a concave mirror with a focal length of 10 cm, using sign convention for spherical mirrors. What is the correct value and sign for the image distance?",
+      "options": {
+        "A": "+10 cm",
+        "B": "-20 cm",
+        "C": "+20 cm",
+        "D": "-10 cm"
+      },
+      "correct_option": "B",
+      "correct_answer": "-20 cm",
+      "solution": "Concept:\n\nConcave Mirror: A spherical mirror with a reflecting surface that curves inward. It is also known as a converging mirror.\n\nMirror Formula: The relationship between the object distance (u), image distance (v), and focal length (f) is given by:\n\n\\( \\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u} \\)\n\nNew Cartesian Sign Convention:\n\nThe object is always placed to the left of the mirror, so object distance (u) is always negative.\n\nThe focal length (f) of a concave mirror is always negative.\n\nDistances measured in the direction of incident light are positive, and those opposite are negative.\n\nSI Unit: The standard unit for distance in this context is centimeter (cm).\n\nCalculation:\n\nGiven Data:\n\nObject distance, u = −20 cm\n\nFocal length, f = −10 cm\n\nSolution:\n\nUsing the mirror formula:\n\n\\( \\frac{1}{v} = \\frac{1}{f} - \\frac{1}{u} \\)\n\nSubstitute the given values:\n\n⇒ \\( \\frac{1}{v} = \\frac{1}{-10} - \\frac{1}{-20} \\)\n\n⇒ \\( \\frac{1}{v} = -\\frac{1}{10} + \\frac{1}{20} \\)\n\n⇒ \\( \\frac{1}{v} = \\frac{-2 + 1}{20} \\)\n\n⇒ \\( \\frac{1}{v} = \\frac{-1}{20} \\)\n\n⇒ v = −20 cm\n\nHence, the image distance is -20 cm, indicating the image is formed at the center of curvature on the same side as the object."
+    },
+    {
+      "number": 12,
+      "section": "General Science",
+      "section_question_number": 12,
+      "id": "6a9edd4d9c72fe5f3153580f",
+      "passage": "",
+      "question": "A box is raised to the same height either by lifting it vertically or by pushing it up an ideal inclined plane. Which quantity remains the same in both situations?",
+      "options": {
+        "A": "Potential energy gained by the box",
+        "B": "Applied effort",
+        "C": "Mechanical advantage of the method used",
+        "D": "Distance traveled by the box"
+      },
+      "correct_option": "A",
+      "correct_answer": "Potential energy gained by the box",
+      "solution": "The correct answer is Potential energy gained by the box.\n\n📌 📌 Key Points\n\nGravitational Potential Energy is the energy possessed by an object due to its position or height relative to a reference point.\n\nThe formula for gravitational potential energy is P.E. = mgh, where m is the mass, g is the acceleration due to gravity, and h is the vertical height.\n\nPotential energy is a state function, meaning it depends only on the initial and final positions of the object, not on the path taken to reach that height.\n\nIn both cases (lifting vertically or pushing up an ideal inclined plane), the vertical height (h) reached by the box is the same.\n\nSince the mass of the box and the vertical height remain constant, the potential energy gained remains identical regardless of the method used.\n\nAn ideal inclined plane is assumed to be frictionless, meaning no energy is lost to heat, ensuring the work done against gravity equals the potential energy gain.\n\n📌 📌 Additional Information\n\nApplied Effort: This changes between the two methods. Pushing a box up an inclined plane requires less effort (force) compared to lifting it vertically.\n\nDistance Traveled: The distance is greater along the inclined plane (the hypotenuse) than the vertical lift (the height).\n\nMechanical Advantage: The inclined plane provides a mechanical advantage greater than 1, whereas a direct vertical lift has a mechanical advantage of 1.\n\nWork Done: In an ideal scenario (no friction), the total work done is the same in both cases because work done equals the change in potential energy."
+    },
+    {
+      "number": 13,
+      "section": "General Science",
+      "section_question_number": 13,
+      "id": "6a9edd515a4f728d1fd50332",
+      "passage": "",
+      "question": "During a histological examination of a plant’s leaf stalk, elongated cells with irregularly thickened corners and very little intercellular space are observed. Which simple permanent tissue is present and what is its primary function in this region?",
+      "options": {
+        "A": "Chlorenchyma",
+        "B": "Sclerenchyma",
+        "C": "Parenchyma",
+        "D": "Collenchyma"
+      },
+      "correct_option": "D",
+      "correct_answer": "Collenchyma",
+      "solution": "The correct answer is - Collenchyma\n\n📌 📌 Key Points\n\nCollenchyma\n\nCollenchyma is a simple permanent tissue composed of living cells that are characterized by elongated shapes and irregularly thickened cell walls at the corners.\n\nThe thickening of the cell walls is primarily due to the deposition of cellulose, hemicellulose, and pectin.\n\nThese cells have very little intercellular space, providing a compact structural arrangement.\n\nIts primary function is to provide mechanical support and flexibility to various parts of the plant, such as the leaf stalk (petiole) and young stems, allowing them to bend without breaking.\n\n📌 📌 Additional Information\n\nParenchyma\n\nConsists of relatively unspecialized cells with thin cell walls and large intercellular spaces. It is mainly involved in storage and photosynthesis.\n\nSclerenchyma\n\nComposed of dead cells with very thick, lignified walls. It provides extreme rigidity and strength but lacks the flexibility found in collenchyma.\n\nChlorenchyma\n\nA specialized type of parenchyma that contains chlorophyll and performs photosynthesis.\n\nLocation in Plants\n\nCollenchyma is typically found in the hypodermis of dicot stems and the petioles of leaves, facilitating growth and movement in response to environmental factors like wind."
+    },
+    {
+      "number": 14,
+      "section": "General Science",
+      "section_question_number": 14,
+      "id": "6a9edd54011c821bef18d1a4",
+      "passage": "",
+      "question": "A student tries to balance the equation Fe + H2O → Fe3O4 + H2 and writes the following step:\n\nFe + H2O4 → Fe3O4 + H2\n\nWhich statement best describes why this step is incorrect?",
+      "options": {
+        "A": "It maintains the law of conservation of mass",
+        "B": "It changes the composition of water",
+        "C": "It correctly increases the oxygen atoms",
+        "D": "It balances the oxygen atoms directly"
+      },
+      "correct_option": "B",
+      "correct_answer": "It changes the composition of water",
+      "solution": "CONCEPT:\n\nBalancing Chemical Equations\n\nA chemical equation must be balanced to satisfy the Law of Conservation of Mass, which states that atoms are neither created nor destroyed during a chemical reaction.\n\nWhen balancing an equation, only the coefficients (the numbers in front of the formulas) can be changed.\n\nThe subscripts within a chemical formula represent the specific chemical identity and composition of that substance.\n\nEXPLANATION:\n\nThe original reactants provided are Iron (Fe) and Water (H2O).\n\nIn the student's step, the formula for water was changed from H2O to H2O4.\n\nH2O consists of two hydrogen atoms and one oxygen atom, representing the molecule water.\n\nH2O4 is a completely different chemical species (hypothetical in this context) and is not water.\n\nChanging the subscripts alters the chemical composition and the identity of the substance itself.\n\nTo correctly balance the oxygen atoms in the reaction \\( Fe + H_{2}O \\rightarrow Fe_{3}O_{4} + H_{2} \\), one must place a coefficient of 4 before H2O (i.e., 4H2O) rather than changing the subscript of oxygen.\n\nTherefore, the student's action is incorrect because it changes the composition of water, violating the fundamental rules of chemical notation and stoichiometry.\n\nThe step is incorrect because it changes the composition of water by altering its chemical formula."
+    },
+    {
+      "number": 15,
+      "section": "General Science",
+      "section_question_number": 15,
+      "id": "6a9edd58956bb461ca3ec5f1",
+      "passage": "",
+      "question": "What are the main components of nervous tissue?",
+      "options": {
+        "A": "Neurons",
+        "B": "Muscles",
+        "C": "Bones",
+        "D": "Glands"
+      },
+      "correct_option": "A",
+      "correct_answer": "Neurons",
+      "solution": "The correct answer is - Neurons\n\n📌 📌 Key Points\n\nNeurons\n\nNeurons, also known as nerve cells, are the fundamental structural and functional units of the nervous system.\n\nThey are specialized cells designed to receive, process, and transmit information through electrical and chemical signals.\n\nA typical neuron consists of three main parts: the cell body (soma), dendrites (which receive signals), and an axon (which sends signals to other neurons or effector organs).\n\nNeuroglia\n\nIn addition to neurons, nervous tissue contains neuroglial cells (or glia), which provide support, protection, and nourishment to the neurons.\n\nWhile neurons conduct impulses, glial cells maintain the environment necessary for neural signaling.\n\n📌 📌 Additional Information\n\nNervous Tissue Function\n\nThe primary role of nervous tissue is to allow the body to respond to stimuli and coordinate bodily functions.\n\nIt is found in the brain, spinal cord, and peripheral nerves throughout the body.\n\nOther Tissue Types\n\nMuscles: Composed of muscle tissue, responsible for movement and locomotion.\n\nBones: Composed of connective tissue (osseous tissue), providing structural support and protection.\n\nGlands: Primarily composed of epithelial tissue, specialized for secretion of hormones or enzymes."
+    },
+    {
+      "number": 16,
+      "section": "General Science",
+      "section_question_number": 16,
+      "id": "6a9edd5b3ed28e7aa26ceb32",
+      "passage": "",
+      "question": "In what form are moderately reactive metals generally found?",
+      "options": {
+        "A": "Oxides, sulphides or carbonates",
+        "B": "Nitrides, fluorides or bromides",
+        "C": "Peroxides, hydrides or cyanides",
+        "D": "Chlorides, silicates or phosphates"
+      },
+      "correct_option": "A",
+      "correct_answer": "Oxides, sulphides or carbonates",
+      "solution": "CONCEPT:\n\nReactivity Series and Occurrence of Metals\n\nMetals are found in the earth's crust in the form of minerals. The reactivity of a metal determines the chemical form in which it occurs in nature.\n\nHighly reactive metals (like Potassium, Sodium, Calcium) are never found in a free state; they are usually found as chlorides or oxides.\n\nModerately reactive metals (like Zinc, Iron, Lead, Copper) are found in the earth's crust mainly as oxides, sulphides, or carbonates.\n\nLeast reactive metals (like Gold, Silver, Platinum) are often found in their native (free) state.\n\nEXPLANATION:\n\nMetals in the middle of the reactivity series, such as Zinc (Zn), Iron (Fe), and Lead (Pb), possess a moderate level of chemical reactivity.\n\nThese metals react with atmospheric oxygen, sulphur, and carbon dioxide over geological timescales to form stable compounds.\n\nOxides: Many metals are found as oxides because oxygen is a very reactive element and is very abundant in the earth's crust (e.g., Fe2O3).\n\nSulphides: Metals like Zinc and Copper are frequently found as sulphide ores (e.g., ZnS - Zinc Blende, CuFeS2 - Copper Pyrites).\n\nCarbonates: Some metals occur as carbonates due to the reaction with carbonate ions in the environment (e.g., ZnCO3 - Calamine, FeCO3 - Siderite).\n\nThe extraction process for these metals usually involves Roasting (for sulphides) or Calcination (for carbonates) to convert them into oxides, followed by reduction using carbon.\n\nTherefore, moderately reactive metals are generally found in the form of oxides, sulphides or carbonates."
+    },
+    {
+      "number": 17,
+      "section": "General Science",
+      "section_question_number": 17,
+      "id": "6a9edd5f336149ffd9a17e1d",
+      "passage": "",
+      "question": "If the electric power consumed by a bulb is 60 W and the voltage across it is 120 V, find the resistance of the bulb.",
+      "options": {
+        "A": "2 Ω",
+        "B": "60 Ω",
+        "C": "0.5 Ω",
+        "D": "240 Ω"
+      },
+      "correct_option": "D",
+      "correct_answer": "240 Ω",
+      "solution": "Concept:\n\nElectric Power (P): It is the rate at which electrical energy is consumed or dissipated in an electrical circuit. The SI unit of power is the Watt (W).\n\nVoltage (V): It is the electric potential difference between two points in a circuit. The SI unit of voltage is the Volt (V).\n\nResistance (R): It is the property of a conductor to oppose the flow of electric current through it. The SI unit of resistance is the Ohm (Ω).\n\nDimensional Formula: The dimensional formula for resistance is [M1L2T−3I−2].\n\nRelationship: The relationship between power, voltage, and resistance is given by the formula:\n\\(P = \\frac{V^{2}}{R}\\)\n\nCalculation:\n\nGiven Data:\n\nElectric Power, P = 60 W\n\nVoltage, V = 120 V\n\nSolution:\n\nWe use the formula for electric power:\n\n\\(P = \\frac{V^{2}}{R}\\)\n\nRearranging the formula to find resistance (R):\n\n⇒ \\(R = \\frac{V^{2}}{P}\\)\n\nSubstitute the given values:\n\n⇒ \\(R = \\frac{120 \\times 120}{60}\\)\n\n⇒ \\(R = \\frac{14400}{60}\\)\n\n⇒ \\(R = 240\\) Ω\n\n∴ The resistance of the bulb is 240 Ω."
+    },
+    {
+      "number": 18,
+      "section": "General Science",
+      "section_question_number": 18,
+      "id": "6a9edd6211b50a92e83f7293",
+      "passage": "",
+      "question": "A student observes that the image formed by a lens is virtual, erect, and magnified. Which lens and position of the object are responsible for this observation?",
+      "options": {
+        "A": "Concave lens, with the object in any position",
+        "B": "Concave lens, with the object beyond twice the focal length",
+        "C": "Convex lens, with the object at twice the focal length",
+        "D": "Convex lens, with the object between the optical center and the focal point of the lens"
+      },
+      "correct_option": "D",
+      "correct_answer": "Convex lens, with the object between the optical center and the focal point of the lens",
+      "solution": "The correct answer is Option 4 (Convex lens, with the object between the optical center and the focal point of the lens).\n\n📌 📌 Key Points\n\nA convex lens is a converging lens that can form both real and virtual images depending on the position of the object.\n\nWhen an object is placed between the optical center (O) and the principal focus (F1) of a convex lens, the refracted rays diverge on the other side.\n\nWhen these diverging rays are produced backwards, they appear to meet on the same side of the lens as the object, forming a virtual image.\n\nThe characteristics of the image formed in this specific case are virtual, erect, and magnified (larger than the object).\n\nThis principle is the basis for the working of a simple microscope or a magnifying glass.\n\nIn contrast, a concave lens always forms a virtual, erect, but diminished image, regardless of the object's position.\n\n📌 📌 Additional Information\n\nConcave Lens: Always produces a virtual, erect, and diminished image. It cannot produce a magnified image.\n\nConvex Lens (Object at 2F): Produces a real, inverted image of the same size as the object at 2F on the other side.\n\nConvex Lens (Object beyond 2F): Produces a real, inverted, and diminished image between F and 2F on the other side.\n\nMagnification (m): For a virtual and magnified image in a convex lens, the magnification is positive and greater than 1."
+    },
+    {
+      "number": 19,
+      "section": "General Science",
+      "section_question_number": 19,
+      "id": "6a9edd664d8c1bb8ea37c898",
+      "passage": "",
+      "question": "What is formed when carbon burns in oxygen?",
+      "options": {
+        "A": "Methane gas is released with heat and light",
+        "B": "Carbon dioxide is released with heat and light",
+        "C": "Hydrogen gas is released with heat and light",
+        "D": "Carbon monoxide is released with heat and light"
+      },
+      "correct_option": "B",
+      "correct_answer": "Carbon dioxide is released with heat and light",
+      "solution": "CONCEPT:\n\nCombustion of Carbon\n\nCombustion is a chemical process in which a substance reacts rapidly with oxygen and gives off heat and light.\n\nWhen carbon (in the form of coal, charcoal, or graphite) burns in the presence of sufficient oxygen, it undergoes a complete combustion reaction.\n\nThe general chemical equation for this process is:\nC(s) + O2(g) → CO2(g) + Heat + Light\n\nEXPLANATION:\n\nWhen carbon reacts with oxygen, the carbon atoms bond with oxygen atoms to form carbon dioxide (CO2).\n\nThis reaction is highly exothermic, meaning it releases a significant amount of energy in the form of heat.\n\nThe energy released also manifests as light, which is visible during the burning process.\n\nAnalysis of the reaction products:\n\nCarbon dioxide: The primary chemical product of complete combustion.\n\nHeat: Thermal energy released due to the breaking and forming of chemical bonds.\n\nLight: Radiant energy produced during the high-temperature reaction.\n\nWhile carbon monoxide can be formed during incomplete combustion (limited oxygen supply), the standard burning of carbon in oxygen typically refers to the formation of carbon dioxide.\n\nTherefore, when carbon burns in oxygen, carbon dioxide is released along with heat and light."
+    },
+    {
+      "number": 20,
+      "section": "General Science",
+      "section_question_number": 20,
+      "id": "6a9edd69f63843e4ceab508a",
+      "passage": "",
+      "question": "According to Bohr's model, electrons move around the nucleus in _______.",
+      "options": {
+        "A": "elliptical energy clouds",
+        "B": "random circular paths",
+        "C": "spiral trajectories",
+        "D": "fixed circular orbits"
+      },
+      "correct_option": "D",
+      "correct_answer": "fixed circular orbits",
+      "solution": "CONCEPT:\n\nBohr's Model of an Atom\n\nProposed by Niels Bohr in 1913, this model describes the structure of an atom based on quantum theory.\n\nThe model suggests that electrons do not move randomly but follow specific paths around the nucleus.\n\nThese paths are characterized by quantized energy levels, meaning an electron can only exist in certain allowed states.\n\nEXPLANATION:\n\nAccording to the postulates of Bohr's atomic model:\n\nElectrons revolve around the nucleus in definite circular paths called orbits or shells.\n\nEach orbit has a fixed amount of energy associated with it, which is why they are also referred to as stationary states or energy levels.\n\nAs long as an electron remains in a particular fixed circular orbit, it does not radiate or lose energy.\n\nComparison with other options:\n\nElliptical energy clouds: This concept is associated with the Sommerfeld model and the Quantum Mechanical model (orbitals), not the basic Bohr model.\n\nRandom circular paths: Bohr's model specifically states that paths are quantized and fixed, not random.\n\nSpiral trajectories: Classical physics suggested electrons would spiral into the nucleus, but Bohr's model was designed to disprove this by introducing stable orbits.\n\nTherefore, the movement of electrons is restricted to fixed circular orbits designated by quantum numbers (n = 1, 2, 3...).\n\nTherefore, according to Bohr's model, electrons move around the nucleus in fixed circular orbits."
+    },
+    {
+      "number": 21,
+      "section": "General Science",
+      "section_question_number": 21,
+      "id": "6a9edd6d336149ffd9a17f18",
+      "passage": "",
+      "question": "Which part of the human eye controls the amount of light entering the eye?",
+      "options": {
+        "A": "Cornea",
+        "B": "Iris",
+        "C": "Optic Nerve",
+        "D": "Retina"
+      },
+      "correct_option": "B",
+      "correct_answer": "Iris",
+      "solution": "The correct answer is Iris.\n\n📌 📌 Key Points\n\nThe Iris is a dark, muscular diaphragm located behind the cornea that controls the amount of light entering the eye.\n\nIt regulates light by adjusting the size of the pupil; in bright light, the iris causes the pupil to constrict, and in dim light, it causes the pupil to dilate.\n\nThe iris contains pigments that determine the characteristic color of the eye (e.g., blue, brown, green).\n\nBy controlling the aperture of the pupil, the iris ensures that the retina receives the optimal amount of light for clear vision without being damaged by excessive brightness.\n\n📌 📌 Additional Information\n\nCornea: The transparent front part of the eye that covers the iris and pupil; its primary function is to refract or bend light.\n\nRetina: The light-sensitive inner lining of the back of the eye where the image is formed and converted into electrical signals.\n\nOptic Nerve: The nerve that transmits visual information from the retina to the brain in the form of electrical impulses.\n\nPupil: The small opening in the center of the iris through which light actually passes to reach the lens."
+    },
+    {
+      "number": 22,
+      "section": "General Science",
+      "section_question_number": 22,
+      "id": "6a9edd700450a599402959ea",
+      "passage": "",
+      "question": "Consider the following statements and select the correct option.\n\nStatement A: Addition reactions occur when two or more reactants combine to form a single product.\n\nStatement B: Alkenes and alkynes generally undergo addition reactions.",
+      "options": {
+        "A": "Statement A is incorrect but B is correct.",
+        "B": "Both statements A and B are correct.",
+        "C": "Statement A is correct but B is incorrect.",
+        "D": "Both statements A and B are incorrect."
+      },
+      "correct_option": "B",
+      "correct_answer": "Both statements A and B are correct.",
+      "solution": "CONCEPT:\n\nChemical Reactions in Organic Chemistry\n\nAddition Reaction: A chemical reaction where two or more molecules combine to form a larger single molecule. This typically involves the breaking of a pi (π) bond and the formation of new sigma (σ) bonds.\n\nUnsaturated Hydrocarbons: Compounds like alkenes (containing carbon-carbon double bonds) and alkynes (containing carbon-carbon triple bonds) are characterized by their ability to undergo addition reactions due to the presence of multiple bonds.\n\nEXPLANATION:\n\nAnalysis of Statement A:\n\nAn addition reaction is defined by the process where multiple reactants join together to yield exactly one product.\n\nGeneral representation: A + B → C.\n\nSince the statement correctly describes the fundamental nature of addition reactions, Statement A is correct.\n\nAnalysis of Statement B:\n\nAlkenes (CnH2n) and alkynes (CnH2n-2) are unsaturated hydrocarbons.\n\nThe double or triple bonds in these molecules provide sites where atoms (like Hydrogen, Halogens, or Water) can be added without replacing any existing atoms.\n\nFor example, the hydrogenation of ethene: CH2=CH2 + H2 → CH3-CH3.\n\nBecause these functional groups typically react via addition to achieve saturation, Statement B is correct.\n\nConclusion: Since both Statement A and Statement B accurately describe chemical principles, both statements are correct."
+    },
+    {
+      "number": 23,
+      "section": "General Science",
+      "section_question_number": 23,
+      "id": "6a9edd74292eeb5cd95e1522",
+      "passage": "",
+      "question": "In a velocity-time graph, what type of line represents motion with no change in velocity?",
+      "options": {
+        "A": "Slanted straight line",
+        "B": "Curved line",
+        "C": "Horizontal straight line",
+        "D": "Parabola"
+      },
+      "correct_option": "C",
+      "correct_answer": "Horizontal straight line",
+      "solution": "The correct answer is Horizontal straight line.\n\n📌 📌 Key Points\n\nA velocity-time graph (v-t graph) represents the relationship between the velocity of an object and the time elapsed.\n\nIn this graph, velocity is plotted on the y-axis and time is plotted on the x-axis.\n\nWhen there is no change in velocity, it means the object is moving with a constant velocity or uniform motion.\n\nFor a constant velocity, the value on the y-axis remains the same regardless of the value on the x-axis (time).\n\nThis results in a horizontal straight line that is parallel to the time axis (x-axis).\n\nThe slope of a velocity-time graph represents acceleration. Since the slope of a horizontal line is zero, the acceleration is also zero, confirming no change in velocity.\n\n📌 📌 Additional Information\n\nSlanted straight line: Represents uniform acceleration, where velocity changes at a constant rate over time.\n\nCurved line: Represents non-uniform acceleration, where the rate of change of velocity is not constant.\n\nArea under the curve: In a velocity-time graph, the area enclosed between the graph line and the time axis represents the displacement of the object.\n\nIf the horizontal line lies exactly on the x-axis (velocity = 0), it indicates that the object is at rest."
+    },
+    {
+      "number": 24,
+      "section": "General Science",
+      "section_question_number": 24,
+      "id": "6a9edd78ad8f28736fa5798d",
+      "passage": "",
+      "question": "In geotropism, how does gravity act?",
+      "options": {
+        "A": "Reversible signal",
+        "B": "Directional stimulus",
+        "C": "Biotic factor",
+        "D": "Internal factor"
+      },
+      "correct_option": "B",
+      "correct_answer": "Directional stimulus",
+      "solution": "The correct answer is - Directional stimulus\n\n📌 📌 Key Points\n\nGeotropism (Gravitropism)\n\nGeotropism is the growth movement of a plant part in response to the force of gravity.\n\nIn this process, gravity acts as a Directional stimulus because the plant determines its growth orientation based on the specific direction of the gravitational pull.\n\nPlants use specialized cells called statocytes, containing starch-heavy organelles known as statoliths, to perceive the direction of gravity.\n\nTypes of Geotropic Response\n\nPositive Geotropism: The roots of a plant grow downwards, towards the direction of gravity, to anchor the plant and seek water/nutrients.\n\nNegative Geotropism: The shoots (stems) grow upwards, away from the force of gravity, to reach sunlight for photosynthesis.\n\n📌 📌 Additional Information\n\nMechanism of Action\n\nThe differential growth is primarily regulated by the plant hormone Auxin.\n\nIn roots, a higher concentration of auxin on the lower side inhibits cell elongation, causing the root to curve downwards.\n\nIn stems, a higher concentration of auxin on the lower side stimulates cell elongation, causing the stem to curve upwards.\n\nNature of the Stimulus\n\nGravity is an Abiotic factor (non-living), not a biotic factor.\n\nIt is an External factor that provides a constant vector for plant development.\n\nBecause the response (growth) is determined by the direction of the stimulus, it is classified as a tropic movement."
+    },
+    {
+      "number": 25,
+      "section": "General Science",
+      "section_question_number": 25,
+      "id": "6a9edd7c0450a59940295a42",
+      "passage": "",
+      "question": "Why is the small intestine able to fit into a compact space within the human body?",
+      "options": {
+        "A": "Rigid lining",
+        "B": "Thick walls",
+        "C": "Large diameter",
+        "D": "Extensive coiling"
+      },
+      "correct_option": "D",
+      "correct_answer": "Extensive coiling",
+      "solution": "The correct answer is - Extensive coiling\n\n📌 📌 Key Points\n\nExtensive Coiling\n\nThe small intestine is the longest part of the alimentary canal, measuring approximately 6 to 7 meters (about 20 feet) in an adult human.\n\nDespite its significant length, it is accommodated within the relatively small abdominal cavity because it is arranged in an extensively coiled manner.\n\nThis compact arrangement allows a very large surface area to be packed into a limited space, which is essential for efficient digestion and absorption.\n\n📌 📌 Additional Information\n\nStructure and Function\n\nThe small intestine is divided into three parts: the duodenum, jejunum, and ileum.\n\nThe extensive coiling is supported by the mesentery, a fold of membrane that attaches the intestine to the abdominal wall and holds it in place.\n\nThe inner lining of the small intestine contains finger-like projections called villi, which further increase the surface area for the absorption of nutrients.\n\nComparison with Large Intestine\n\nThe small intestine is called 'small' because of its narrow diameter compared to the large intestine, not because of its length.\n\nThe large intestine is much shorter (about 1.5 meters) but has a wider diameter and is not as extensively coiled as the small intestine."
+    },
+    {
+      "number": 26,
+      "section": "Mathematics",
+      "section_question_number": 1,
+      "id": "6a9edd7f956bb461ca3ec972",
+      "passage": "",
+      "question": "The marked price of a cooker is the same at four shops - I, II, III and IV. On the marked price of the cooker, shop I provides two successive discounts of 87% and 66%, shop II provides successive discounts of 56% and 30%, shop III provides successive discounts of 23% and 69%, and shop IV provides successive discounts of 97%, 45% and 27%. Which shop is selling the cooker at the lowest price?",
+      "options": {
+        "A": "IV",
+        "B": "III",
+        "C": "I",
+        "D": "II"
+      },
+      "correct_option": "A",
+      "correct_answer": "IV",
+      "solution": "📌 📌 Shortcut Trick\n\nTo find the lowest price, we need to find the shop offering the highest total discount.\n\nShop IV offers a massive first discount of 97%, leaving only 3% of the price, which is then further reduced.\n\nComparing the first discounts: Shop I (87%), Shop II (56%), Shop III (23%), and Shop IV (97%).\n\nSince 97% is significantly higher than the others, Shop IV will result in the lowest selling price.\n\n∴ The correct answer is IV.\n\nAlternate Method\n\nGiven: Marked Price (MP) is same for all shops. Let MP = 100.\n\nFormula Used: Selling Price (SP) = MP × (100 − d1)/100 × (100 − d2)/100 ...\n\n[Image: https://cdn.testbook.com/tb_solImg_7bcb1c73.png/1789384208.png]\n\nCalculations:\n\n⇒ Shop I SP: 100 × (13/100) × (34/100) = 100 × 0.13 × 0.34 = 4.42\n\n⇒ Shop II SP: 100 × (44/100) × (70/100) = 100 × 0.44 × 0.70 = 30.8\n\n⇒ Shop III SP: 100 × (77/100) × (31/100) = 100 × 0.77 × 0.31 = 23.87\n\n⇒ Shop IV SP: 100 × (3/100) × (55/100) × (73/100) = 100 × 0.03 × 0.55 × 0.73 = 1.2045\n\n⇒ Comparing the Selling Prices: 1.2045 < 4.42 < 23.87 < 30.8\n\n⇒ Shop IV offers the lowest selling price.\n\n∴ The correct answer is IV.\n\n📌 📌 Additional Information\n\nSuccessive Discount Formula\n\nFor two successive discounts a% and b%, the single equivalent discount is (a + b − ab/100)%.\n\nLowest Price Logic\n\nThe shop providing the highest effective discount percentage will always sell the product at the lowest price.\n\nImpact of Large Initial Discount\n\nIn successive discounts, a very high initial discount (like 97%) reduces the base so significantly that the final price remains the lowest regardless of subsequent smaller discounts."
+    },
+    {
+      "number": 27,
+      "section": "Mathematics",
+      "section_question_number": 2,
+      "id": "6a9edd83956bb461ca3ec9b4",
+      "passage": "",
+      "question": "Akshat and Shivam start moving together from point P towards point Q, which are 300 km apart. Akshat travels at a speed of 70 km/h, while Shivam travels at a speed of 50 km/h. After reaching point Q, Akshat immediately turns back towards point P and finally meets Shivam on the way. At what distance from point Q do they meet?",
+      "options": {
+        "A": "49 km",
+        "B": "51 km",
+        "C": "48 km",
+        "D": "50 km"
+      },
+      "correct_option": "D",
+      "correct_answer": "50 km",
+      "solution": "📌 📌 Shortcut Trick\n\nTotal distance covered by both = 2 × Distance PQ = 2 × 300 = 600 km.\n\nRatio of speeds (Akshat : Shivam) = 70 : 50 = 7 : 5.\n\nDistance covered by Shivam until meeting = (5 / (7 + 5)) × 600 = (5 / 12) × 600 = 250 km.\n\nDistance from Q = Total distance PQ − Distance covered by Shivam = 300 − 250 = 50 km.\n\n∴ The correct answer is 50 km.\n\nAlternate Method\n\nGiven:\n\nDistance between P and Q = 300 km\n\nSpeed of Akshat (Va) = 70 km/h\n\nSpeed of Shivam (Vs) = 50 km/h\n\n[Image: https://cdn.testbook.com/tb_solImg_55e289d1.png/1789384209.png]\n\nCalculations:\n\n⇒ Let the time taken to meet be t hours.\n\n⇒ Distance covered by Akshat = 300 + (300 − x), where x is the distance from P to the meeting point.\n\n⇒ Alternatively, Total Distance covered by both = 2 × 300 = 600 km.\n\n⇒ Relative Speed (Sum of speeds as they move towards each other after Akshat turns) is not required if we consider total distance.\n\n⇒ Time (t) = Total Distance / Sum of Speeds = 600 / (70 + 50)\n\n⇒ t = 600 / 120 = 5 hours.\n\n⇒ Distance covered by Shivam in 5 hours = Speed × Time = 50 × 5 = 250 km.\n\n⇒ Meeting point distance from Q = Total distance PQ − Distance covered by Shivam\n\n⇒ Distance from Q = 300 − 250 = 50 km.\n\n∴ The correct answer is 50 km.\n\n📌 📌 Additional Information\n\nRelative Speed in Same Direction\n\nWhen two objects move in the same direction, their relative speed is the difference of their speeds: Vrel = |V1 − V2|.\n\nRelative Speed in Opposite Direction\n\nWhen two objects move towards each other, their relative speed is the sum of their speeds: Vrel = V1 + V2.\n\nConstant Time Property\n\nIf time is constant, the ratio of distances covered is directly proportional to the ratio of their speeds: D1/D2 = S1/S2."
+    },
+    {
+      "number": 28,
+      "section": "Mathematics",
+      "section_question_number": 3,
+      "id": "6a9edd87292eeb5cd95e161a",
+      "passage": "",
+      "question": "During a craft activity, a student made a paper model in the shape of a right circular cone. The volume of the cone is 100π cm3 and the height is 12 cm. Find the curved surface area of the cone (in cm2). Give your answer in terms of π.",
+      "options": {
+        "A": "65π",
+        "B": "60π",
+        "C": "25π",
+        "D": "90π"
+      },
+      "correct_option": "A",
+      "correct_answer": "65π",
+      "solution": "📌 📌 Shortcut Trick\n\nVolume of cone = 1/3 × π × r2 × h = 100π\n\nGiven h = 12, so 1/3 × r2 × 12 = 100 ⇒ 4r2 = 100 ⇒ r = 5 cm.\n\nUsing Pythagorean triplet (5, 12, 13), the slant height l = 13 cm.\n\nCurved Surface Area = πrl = π × 5 × 13 = 65π cm2.\n\n∴ The correct answer is 65π cm2.\n\nAlternate Method\n\nGiven:\n\nVolume of the right circular cone = 100π cm3\n\nHeight (h) of the cone = 12 cm\n\nFormula Used:\n\n1. Volume of cone = (1/3)πr2h\n\n2. Slant height (l) = √(r2 + h2)\n\n3. Curved Surface Area (CSA) = πrl\n\n[Image: https://cdn.testbook.com/tb_solImg_d4732f3a.png/1789384220.png]\n\nCalculations:\n\n⇒ 100π = (1/3) × π × r2 × 12\n\n⇒ 100 = 4 × r2\n\n⇒ r2 = 25\n\n⇒ r = 5 cm\n\nNow, finding the slant height (l):\n\n⇒ l = √(52 + 122)\n\n⇒ l = √(25 + 144)\n\n⇒ l = √169\n\n⇒ l = 13 cm\n\nCalculating the Curved Surface Area:\n\n⇒ CSA = π × 5 × 13\n\n⇒ CSA = 65π cm2\n\n∴ The correct answer is 65π cm2.\n\n📌 📌 Additional Information\n\nTotal Surface Area of Cone\n\nThe total surface area includes the curved area and the base area: TSA = πrl + πr2 = πr(l + r).\n\nRelation between Slant Height, Radius and Height\n\nIn a right circular cone, the height, radius, and slant height form a right-angled triangle, satisfying l2 = r2 + h2.\n\nVolume of Cylinder vs Cone\n\nFor the same radius and height, the volume of a cone is exactly one-third the volume of a cylinder (V = πr2h)."
+    },
+    {
+      "number": 29,
+      "section": "Mathematics",
+      "section_question_number": 4,
+      "id": "6a9edd8b2e37724000650b81",
+      "passage": "",
+      "question": "A number is first increased by 45%, then decreased by 20%, then increased by 10%, and then decreased by 25%. Find the overall percentage increase/decrease in the number.",
+      "options": {
+        "A": "4.1% decrease",
+        "B": "5.2% increase",
+        "C": "4.3% decrease",
+        "D": "4.3% increase"
+      },
+      "correct_option": "C",
+      "correct_answer": "4.3% decrease",
+      "solution": "📌 📌 Shortcut Trick\n\nUse the Multiplying Factor (MF) method for successive percentage changes.\n\nNet MF = 1.45 × 0.80 × 1.10 × 0.75\n\nNet MF = 1.16 × 0.825 = 0.957\n\nPercentage Change = (0.957 − 1) × 100 = −4.3%\n\n∴ The correct answer is 4.3% decrease.\n\nAlternate Method\n\nGiven:\n\nFirst change = 45% increase\n\nSecond change = 20% decrease\n\nThird change = 10% increase\n\nFourth change = 25% decrease\n\n[Image: https://cdn.testbook.com/tb_solImg_8b8c9076.png/1789384279.png]\n\nLet the initial number be 100.\n\n⇒ After 45% increase: 100 + 45 = 145\n\n⇒ After 20% decrease: 145 − (20% of 145) = 145 − 29 = 116\n\n⇒ After 10% increase: 116 + (10% of 116) = 116 + 11.6 = 127.6\n\n⇒ After 25% decrease: 127.6 − (25% of 127.6) = 127.6 − 31.9 = 95.7\n\n⇒ Overall change = 95.7 − 100 = −4.3\n\n⇒ Overall percentage change = (−4.3 / 100) × 100 = 4.3% decrease\n\n∴ The correct answer is 4.3% decrease.\n\n📌 📌 Additional Information\n\nSuccessive Percentage Formula\n\nFor two successive changes a% and b%, the net change is [a + b + (ab/100)]%.\n\nFractional Equivalent\n\nConverting percentages to fractions (e.g., 25% = 1/4) can simplify calculations in successive change problems."
+    },
+    {
+      "number": 30,
+      "section": "Mathematics",
+      "section_question_number": 5,
+      "id": "6a9edd8fd191da9c26e227a3",
+      "passage": "",
+      "question": "If 1060.02 = x, 1060.59 = y, and xz = y9 are given, find the value of z.",
+      "options": {
+        "A": "266.5",
+        "B": "263.5",
+        "C": "265.5",
+        "D": "264.5"
+      },
+      "correct_option": "C",
+      "correct_answer": "265.5",
+      "solution": "Given:\n\n1060.02 = x\n\n1060.59 = y\n\nxz = y9\n\nFormula used:\n\n(am)n = am × n\n\nIf am = an, then m = n\n\nCalculations:\n\nSubstitute the values of x and y in the equation xz = y9:\n\n⇒ (1060.02)z = (1060.59)9\n\nUsing the power of a power rule (am)n = am × n:\n\n⇒ 106(0.02 × z) = 106(0.59 × 9)\n\nSince the bases are the same (106), we can equate the exponents:\n\n⇒ 0.02 × z = 0.59 × 9\n\n⇒ 0.02z = 5.31\n\n⇒ z = 5.31 ÷ 0.02\n\n⇒ z = 531 ÷ 2\n\n⇒ z = 265.5\n\n∴ The correct answer is option 3."
+    },
+    {
+      "number": 31,
+      "section": "Mathematics",
+      "section_question_number": 6,
+      "id": "6a9edd93f024b8dd3885bdaf",
+      "passage": "",
+      "question": "If the mean of the data given below is 42, then find the value of x.\n\n| Class-Interval | 10-20 | 20-30 | 30-40 | 40-50 | 50-60 |\n| Frequency | 44 | 29 | 39 | 10 | x |",
+      "options": {
+        "A": "169",
+        "B": "148",
+        "C": "175",
+        "D": "172"
+      },
+      "correct_option": "B",
+      "correct_answer": "148",
+      "solution": "📌 📌 Shortcut Trick\n\nUse the deviation method from the assumed mean (A = 35).\n\nSum of (f × d): 44(−20) + 29(−10) + 39(0) + 10(10) + x(20) = −880 − 290 + 0 + 100 + 20x = 20x − 1070.\n\nMean = A + (∑fd / ∑f) ⇒ 42 = 35 + (20x − 1070) / (122 + x).\n\n7(122 + x) = 20x − 1070 ⇒ 854 + 7x = 20x − 1070 ⇒ 13x = 1924 ⇒ x = 148.\n\n∴ The correct answer is 148.\n\nAlternate Method\n\nGiven: Mean = 42. Class intervals and frequencies are provided.\n\nFormula Used: Mean (μ) = ∑(fi × xi) / ∑fi, where xi is the class mark (mid-value).\n\n| CI | frequency | class marks | fixi |\n| 10 - 20 | 44 | 15 | 44*15 = 660 |\n| 20 - 30 | 29 | 25 | 29*25 = 725 |\n| 30 - 40 | 39 | 35 | 39*35 = 1365 |\n| 40 - 50 | 10 | 45 | 10*45 = 450 |\n| 50 - 60 | x | 55 | 55x |\n| | sum(fi) = 122 + x | | sum(fixi) = 3200 + 55x |\n\nCalculations:\n\n⇒ Sum of frequencies (∑fi) = 44 + 29 + 39 + 10 + x = 122 + x\n\n⇒ Sum of (fi × xi) = (44 × 15) + (29 × 25) + (39 × 35) + (10 × 45) + (x × 55)\n\n⇒ ∑(fixi) = 660 + 725 + 1365 + 450 + 55x = 3200 + 55x\n\n⇒ Mean = (3200 + 55x) / (122 + x) = 42\n\n⇒ 3200 + 55x = 42 × (122 + x)\n\n⇒ 3200 + 55x = 5124 + 42x\n\n⇒ 55x − 42x = 5124 − 3200\n\n⇒ 13x = 1924\n\n⇒ x = 1924 ÷ 13 = 148\n\n∴ The correct answer is 148.\n\n📌 📌 Additional Information\n\nClass Mark (xi)\n\nThe mid-value of a class interval, calculated as (Upper Limit + Lower Limit) ÷ 2.\n\nAssumed Mean Method\n\nA faster way to calculate mean using deviations: Mean = A + (∑fd / ∑f), where d = xi − A.\n\nWeighted Average\n\nThe mean of grouped data is essentially a weighted average where frequencies act as weights for the class marks."
+    },
+    {
+      "number": 32,
+      "section": "Mathematics",
+      "section_question_number": 7,
+      "id": "6a9edd9756d9ddd4e26089d3",
+      "passage": "",
+      "question": "A regular hexagon is inscribed within a circle. If the area of the hexagon is \\( 144\\sqrt{3} \\) square units, find the ratio of the circumference of the circle to the perimeter of the hexagon.",
+      "options": {
+        "A": "\\( 3:\\pi \\)",
+        "B": "\\( \\pi:2 \\)",
+        "C": "\\( \\pi:3 \\)",
+        "D": "\\( 2:\\pi \\)"
+      },
+      "correct_option": "C",
+      "correct_answer": "\\( \\pi:3 \\)",
+      "solution": "📌 📌 Shortcut Trick\n\nFor a regular hexagon inscribed in a circle, the radius (r) of the circle is equal to the side (a) of the hexagon.\n\nCircumference of circle = 2 × π × r\n\nPerimeter of hexagon = 6 × a = 6 × r\n\nRatio = (2 × π × r) : (6 × r) = 2π : 6 = π : 3\n\n∴ The correct answer is π:3.\n\nAlternate Method\n\nGiven:\n\nArea of regular hexagon = 144√3 square units\n\nFormula Used:\n\nArea of regular hexagon = (3√3 ÷ 2) × a2\n\nPerimeter of hexagon = 6a\n\nCircumference of circle = 2πr\n\n[Image: https://cdn.testbook.com/tb_solImg_0a3efebf.png/1789384281.png]\n\nCalculations:\n\n⇒ (3√3 ÷ 2) × a2 = 144√3\n\n⇒ a2 = (144 × 2) ÷ 3\n\n⇒ a2 = 48 × 2 = 96\n\n⇒ a = √96 = 4√6 units\n\n⇒ Since the hexagon is inscribed in the circle, radius (r) = side (a) = 4√6 units\n\n⇒ Circumference of circle = 2 × π × 4√6 = 8√6π\n\n⇒ Perimeter of hexagon = 6 × 4√6 = 24√6\n\n⇒ Ratio = (8√6π) ÷ (24√6)\n\n⇒ Ratio = π ÷ 3\n\n∴ The correct answer is π:3.\n\n📌 📌 Additional Information\n\nRegular Hexagon Properties\n\nA regular hexagon consists of 6 equilateral triangles. The distance from the center to any vertex (circumradius) is equal to the side length.\n\nInradius of a Hexagon\n\nThe inradius (distance from center to midpoint of a side) is given by r = (a × √3) ÷ 2.\n\nArea of Equilateral Triangle\n\nThe area of one equilateral triangle forming the hexagon is (√3 ÷ 4) × a2."
+    },
+    {
+      "number": 33,
+      "section": "Mathematics",
+      "section_question_number": 8,
+      "id": "6a9edd9aa8823305c88c9601",
+      "passage": "",
+      "question": "Arjun traveled from place A to place B by car at a speed of 48 km/hr and returned to place A at a speed of 60 km/hr. Then he traveled back to place B at a speed of 72 km/hr. Find the average speed of the car for the entire journey (rounded to two decimal places).",
+      "options": {
+        "A": "48.31 km/hr",
+        "B": "50.53 km/hr",
+        "C": "58.38 km/hr",
+        "D": "54.86 km/hr"
+      },
+      "correct_option": "C",
+      "correct_answer": "58.38 km/hr",
+      "solution": "📌 📌 Shortcut Trick\n\nAssume distance between A and B is LCM of 48, 60, and 72 = 720 km.\n\nTotal Distance = 720 + 720 + 720 = 2160 km.\n\nTotal Time = (720/48) + (720/60) + (720/72) = 15 + 12 + 10 = 37 hours.\n\nAverage Speed = 2160 / 37 ≈ 58.38 km/hr.\n\n∴ The correct answer is 58.38 km/hr.\n\nAlternate Method\n\n[Image: https://cdn.testbook.com/tb_solImg_ae67234e.png/1789384288.png]\n\nGiven:\n\nSpeed 1 (A to B) = 48 km/hr\n\nSpeed 2 (B to A) = 60 km/hr\n\nSpeed 3 (A to B) = 72 km/hr\n\nFormula Used:\n\nAverage Speed = Total Distance ÷ Total Time\n\nCalculations:\n\nLet the distance between A and B be d km.\n\n⇒ Total Distance = d + d + d = 3d\n\n⇒ Time for Trip 1 = d/48\n\n⇒ Time for Trip 2 = d/60\n\n⇒ Time for Trip 3 = d/72\n\n⇒ Total Time = (d/48) + (d/60) + (d/72)\n\n⇒ Total Time = (15d + 12d + 10d) / 720 = 37d / 720\n\n⇒ Average Speed = 3d ÷ (37d / 720)\n\n⇒ Average Speed = (3 × 720) / 37\n\n⇒ Average Speed = 2160 / 37\n\n⇒ Average Speed ≈ 58.378...\n\n∴ The correct answer is 58.38 km/hr.\n\n📌 📌 Additional Information\n\nAverage Speed for Equal Distances\n\nWhen a journey is divided into n equal distances with speeds v1, v2... vn, the average speed is the Harmonic Mean of the speeds.\n\nRelative Speed\n\nFor two objects moving in the same direction, relative speed = S1 − S2. In opposite directions, relative speed = S1 + S2.\n\nUnit Conversion\n\nTo convert km/hr to m/s, multiply by 5/18. To convert m/s to km/hr, multiply by 18/5."
+    },
+    {
+      "number": 34,
+      "section": "Mathematics",
+      "section_question_number": 9,
+      "id": "6a9edd9ed59038e5aae9190c",
+      "passage": "",
+      "question": "Mahesh deposits a certain amount at an annual interest rate of 20%, with interest compounded annually. At the end of 2 years, Mahesh receives a total amount of ₹26,316 as the final amount. What was the amount deposited by Mahesh?",
+      "options": {
+        "A": "₹18,539",
+        "B": "₹17,872",
+        "C": "₹18,275",
+        "D": "₹18,607"
+      },
+      "correct_option": "C",
+      "correct_answer": "₹18,275",
+      "solution": "📌 📌 Shortcut Trick\n\nRate = 20% = 1/5. For 2 years, the ratio of Principal to Amount is (5)2 : (5 + 1)2.\n\nRatio = 25 : 36.\n\nGiven 36 units = ₹26,316.\n\n1 unit = 26,316 ÷ 36 = ₹731.\n\nPrincipal (25 units) = 25 × 731 = ₹18,275.\n\n∴ The correct answer is ₹18,275.\n\nAlternate Method\n\nGiven:\n\nFinal Amount (A) = ₹26,316\n\nRate of Interest (R) = 20% per annum\n\nTime (n) = 2 years\n\nFormula Used:\n\nA = P(1 + R/100)n\n\n[Image: https://cdn.testbook.com/tb_solImg_92edcd48.png/1789384287.png]\n\nCalculations:\n\n⇒ 26,316 = P(1 + 20/100)2\n\n⇒ 26,316 = P(1 + 1/5)2\n\n⇒ 26,316 = P(6/5)2\n\n⇒ 26,316 = P × (36/25)\n\n⇒ P = (26,316 × 25) ÷ 36\n\n⇒ P = 731 × 25\n\n⇒ P = 18,275\n\n∴ The correct answer is ₹18,275.\n\n📌 📌 Additional Information\n\nEffective Rate of Interest\n\nFor 2 years at R%, the effective compound interest rate is R + R + (R × R)/100. For 20%, it is 20 + 20 + 4 = 44%.\n\nCompound Interest vs Simple Interest\n\nThe difference between CI and SI for 2 years is P(R/100)2.\n\nCompounding Periods\n\nIf interest is compounded half-yearly, the rate becomes R/2 and the time becomes 2n."
+    },
+    {
+      "number": 35,
+      "section": "Mathematics",
+      "section_question_number": 10,
+      "id": "6a9edda19c72fe5f31535eda",
+      "passage": "",
+      "question": "A school surveyed the extracurricular activities chosen by students in 2023 and 2024. The results are shown in the two pie charts below:\n\n[Image: https://cdn.testbook.com/f9500670-3be3-4a0f-bc82-0d1234645fdd.png/1788796181.png]\n\n[Image: https://cdn.testbook.com/b4e0a651-e4e0-42f9-a832-ae508d3ec5dd.png/1788796179.png]\n\nWhat is the percentage increase (approximately) in the number of students choosing Art from 2023 to 2024?",
+      "options": {
+        "A": "30%",
+        "B": "34.67%",
+        "C": "33.33%",
+        "D": "32.5%"
+      },
+      "correct_option": "C",
+      "correct_answer": "33.33%",
+      "solution": "Given:\n\nThe data for students choosing different extracurricular activities in 2023 and 2024 is as follows:\n\n| Activity (गतिविधि) | Students in 2023 (Total = 540) | Students in 2024 (Total = 600) |\n| Sports (खेल) | 180 | 210 |\n| Music (संगीत) | 135 | 150 |\n| Art (कला) | 90 | 120 |\n| Dance (नृत्य) | 75 | 75 |\n| Drama (नाटक) | 60 | 45 |\n\nFormula Used:\n\nPercentage Increase = [(Final Value − Initial Value) ÷ Initial Value] × 100\n\nCalculation:\n\nAccording to the pie charts provided for the activity Art (कला):\n\n⇒ Number of students choosing Art in 2023 = 90\n\n⇒ Number of students choosing Art in 2024 = 120\n\n⇒ Increase in the number of students = 120 − 90 = 30\n\n⇒ Percentage Increase = (30 ÷ 90) × 100\n\n⇒ Percentage Increase = (1 ÷ 3) × 100\n\n⇒ Percentage Increase = 33.333...\n\n⇒ Percentage Increase ≈ 33.33%\n\n∴ The correct answer is 33.33%."
+    },
+    {
+      "number": 36,
+      "section": "Mathematics",
+      "section_question_number": 11,
+      "id": "6a9edda4a8823305c88c962a",
+      "passage": "",
+      "question": "The sum of three numbers is 455. The ratio of the first number to the second number is 2 : 3, and the ratio of the second number to the third number is 4 : 5. Find the first number.",
+      "options": {
+        "A": "108",
+        "B": "104",
+        "C": "106",
+        "D": "102"
+      },
+      "correct_option": "B",
+      "correct_answer": "104",
+      "solution": "📌 📌 Shortcut Trick\n\nCombined ratio of First : Second : Third = (2 × 4) : (3 × 4) : (3 × 5) = 8 : 12 : 15.\n\nTotal ratio units = 8 + 12 + 15 = 35 units.\n\nValue of 35 units = 455.\n\nFirst number (8 units) = (455 ÷ 35) × 8 = 13 × 8 = 104.\n\n∴ The correct answer is 104.\n\nAlternate Method\n\nGiven:\n\nSum of three numbers = 455\n\nRatio of First (A) : Second (B) = 2 : 3\n\nRatio of Second (B) : Third (C) = 4 : 5\n\n[Image: https://cdn.testbook.com/tb_solImg_61feab9d.png/1789384350.png]\n\nCalculations:\n\nTo combine the ratios, we make the Second number (B) common in both ratios.\n\n⇒ A : B = 2 : 3 = (2 × 4) : (3 × 4) = 8 : 12\n\n⇒ B : C = 4 : 5 = (4 × 3) : (5 × 3) = 12 : 15\n\n⇒ Combined Ratio A : B : C = 8 : 12 : 15\n\n⇒ Let the numbers be 8x, 12x, and 15x.\n\n⇒ 8x + 12x + 15x = 455\n\n⇒ 35x = 455\n\n⇒ x = 455 ÷ 35 = 13\n\n⇒ First number (A) = 8x = 8 × 13 = 104\n\n∴ The correct answer is 104.\n\n📌 📌 Additional Information\n\nCompound Ratio\n\nThe ratio of the product of the antecedents to the product of the consequents of two or more ratios is called the compound ratio.\n\nRatio Balancing\n\nTo combine A:B and B:C, multiply the first ratio by the value of B from the second, and the second ratio by the value of B from the first."
+    },
+    {
+      "number": 37,
+      "section": "Mathematics",
+      "section_question_number": 12,
+      "id": "6a9edda8298b69e7c2e96be0",
+      "passage": "",
+      "question": "When x = 1, what is the value of (x + 2)2 − (x − 2)2?",
+      "options": {
+        "A": "12",
+        "B": "16",
+        "C": "8",
+        "D": "4"
+      },
+      "correct_option": "C",
+      "correct_answer": "8",
+      "solution": "📌 📌 Shortcut Trick\n\nUse the algebraic identity (a + b)2 − (a − b)2 = 4ab.\n\nHere, a = x and b = 2.\n\nExpression = 4 × x × 2 = 8x.\n\nSubstitute x = 1: 8 × 1 = 8.\n\n∴ The correct answer is 8.\n\nAlternate Method\n\nGiven:\n\nExpression: (x + 2)2 − (x − 2)2\n\nValue of x = 1\n\nFormula Used:\n\nExpansion of squares: (a + b)2 = a2 + 2ab + b2 and (a − b)2 = a2 − 2ab + b2\n\nCalculations:\n\n⇒ Substitute x = 1 directly into the expression:\n\n⇒ (1 + 2)2 − (1 − 2)2\n\n⇒ (3)2 − (−1)2\n\n⇒ 9 − 1\n\n⇒ 8\n\n∴ The correct answer is 8.\n\n📌 📌 Additional Information\n\nDifference of Squares Identity\n\nThe identity a2 − b2 = (a − b)(a + b) can also be used to solve this by setting a = (x + 2) and b = (x − 2).\n\nSum of Squares Identity\n\nThe identity (a + b)2 + (a − b)2 = 2(a2 + b2) is a related form used for addition of squared binomials."
+    },
+    {
+      "number": 38,
+      "section": "Mathematics",
+      "section_question_number": 13,
+      "id": "6a9eddab336149ffd9a18345",
+      "passage": "",
+      "question": "Find the volume of a cone whose slant height is 25 cm and curved surface area is 942 cm2. (Round to two decimal places, use π=3.14\" id=\"MathJax-Element-404-Frame\" role=\"presentation\" style=\"position: relative;\" tabindex=\"0\"><nobr aria-hidden=\"true\">π=3.14</nobr>π=3.14\" id=\"MathJax-Element-20-Frame\" role=\"presentation\" style=\"position: relative;\" tabindex=\"0\"><nobr aria-hidden=\"true\">π=3.14</nobr>π=3.14\n<script id=\"MathJax-Element-20\" type=\"math/mml\">π=3.14</script>\n<script id=\"MathJax-Element-404\" type=\"math/tex\"> \\pi = 3.14</script> , and 481=21.93\" id=\"MathJax-Element-405-Frame\" role=\"presentation\" style=\"position: relative;\" tabindex=\"0\"><nobr aria-hidden=\"true\">481−−−√=21.93</nobr>481=21.93\" id=\"MathJax-Element-21-Frame\" role=\"presentation\" style=\"position: relative;\" tabindex=\"0\"><nobr aria-hidden=\"true\">481−−−√=21.93</nobr>481=21.93\n<script id=\"MathJax-Element-21\" type=\"math/mml\">481=21.93</script>\n<script id=\"MathJax-Element-405\" type=\"math/tex\"> \\sqrt{481} = 21.93</script> ).",
+      "options": {
+        "A": "2789.95 cm3",
+        "B": "2438.56 cm3",
+        "C": "2156.33 cm3",
+        "D": "3305.29 cm3"
+      },
+      "correct_option": "D",
+      "correct_answer": "3305.29 cm3",
+      "solution": "📌 📌 Shortcut Trick\n\nGiven Slant height (l) = 25 cm and Curved Surface Area (CSA) = 942 cm2.\n\nUsing CSA = πrl ⇒ 942 = 3.14 × r × 25 ⇒ r = 942 / 78.5 = 12 cm.\n\nHeight (h) = √(l2 − r2) = √(252 − 122) = √(625 − 144) = √481 = 21.93 cm.\n\nVolume = (1/3) × π × r2 × h = (1/3) × 3.14 × 144 × 21.93 = 3305.29 cm3.\n\n∴ The correct answer is 3305.29 cm3.\n\nAlternate Method\n\n[Image: https://cdn.testbook.com/tb_solImg_49b31b5b.png/1789384358.png]\n\nGiven:\n\nSlant height (l) = 25 cm\n\nCurved Surface Area (CSA) = 942 cm2\n\nπ = 3.14\n\nFormula Used:\n\nCurved Surface Area of Cone = πrl\n\nHeight (h) = √(l2 − r2)\n\nVolume of Cone = (1/3)πr2h\n\nCalculations:\n\n⇒ 942 = 3.14 × r × 25\n\n⇒ 942 = 78.5 × r\n\n⇒ r = 942 / 78.5 = 12 cm\n\n⇒ h = √(252 − 122)\n\n⇒ h = √(625 − 144) = √481\n\n⇒ h = 21.93 cm (Given)\n\n⇒ Volume = (1/3) × 3.14 × (12)2 × 21.93\n\n⇒ Volume = (1/3) × 3.14 × 144 × 21.93\n\n⇒ Volume = 3.14 × 48 × 21.93\n\n⇒ Volume = 150.72 × 21.93 = 3305.2896 cm3\n\n⇒ Volume ≈ 3305.29 cm3\n\n∴ The correct answer is 3305.29 cm3.\n\n📌 📌 Additional Information\n\nTotal Surface Area of Cone\n\nThe total surface area includes the curved area and the base area: TSA = πr(l + r).\n\nRelation between l, r, and h\n\nIn a right circular cone, the slant height, radius, and vertical height form a right-angled triangle: l2 = r2 + h2.\n\nVolume of Cylinder vs Cone\n\nThe volume of a cone is exactly one-third the volume of a cylinder with the same radius and height: Vcone = (1/3)Vcylinder."
+    },
+    {
+      "number": 39,
+      "section": "Mathematics",
+      "section_question_number": 14,
+      "id": "6a9eddae5a4f728d1fd50949",
+      "passage": "",
+      "question": "A digital design company consists only of graphic designers and content writers. The average monthly salary of graphic designers is ₹520, while the average monthly salary of content writers is ₹420. If the average monthly salary of all employees is ₹500, what is the percentage of graphic designers and content writers in the company, respectively?",
+      "options": {
+        "A": "20% and 80%",
+        "B": "80% and 20%",
+        "C": "30% and 70%",
+        "D": "70% and 30%"
+      },
+      "correct_option": "B",
+      "correct_answer": "80% and 20%",
+      "solution": "📌 📌 Shortcut Trick\n\nUsing the Alligation method to find the ratio of employees:\n\nDifference between Graphic Designer salary and Average: 520 − 500 = 20\n\nDifference between Average and Content Writer salary: 500 − 420 = 80\n\nRatio of Graphic Designers to Content Writers = 80 : 20 = 4 : 1\n\nPercentage of Graphic Designers = (4/5) × 100 = 80% and Content Writers = (1/5) × 100 = 20%\n\n∴ The correct answer is 80% and 20%.\n\nAlternate Method\n\n[Image: https://cdn.testbook.com/tb_solImg_1098e531.png/1789384360.png]\n\nGiven:\n\nAverage salary of Graphic Designers (G) = ₹520\n\nAverage salary of Content Writers (W) = ₹420\n\nAverage salary of All Employees (A) = ₹500\n\nCalculations:\n\n⇒ Let the number of Graphic Designers be 'n1' and Content Writers be 'n2'.\n\n⇒ Total Salary = 520 × n1 + 420 × n2\n\n⇒ Average Salary = (520n1 + 420n2) / (n1 + n2) = 500\n\n⇒ 520n1 + 420n2 = 500n1 + 500n2\n\n⇒ 520n1 − 500n1 = 500n2 − 420n2\n\n⇒ 20n1 = 80n2\n\n⇒ n1 / n2 = 80 / 20 = 4 / 1\n\n⇒ Total ratio parts = 4 + 1 = 5\n\n⇒ Percentage of Graphic Designers = (4 / 5) × 100 = 80%\n\n⇒ Percentage of Content Writers = (1 / 5) × 100 = 20%\n\n∴ The correct answer is 80% and 20%.\n\n📌 📌 Additional Information\n\nAlligation Rule\n\nIt is a rule that enables us to find the ratio in which two or more ingredients at the given price must be mixed to produce a mixture of a specified price.\n\nWeighted Average Formula\n\nAverage = (n1x1 + n2x2) ÷ (n1 + n2), where n represents the quantity and x represents the value per unit."
+    },
+    {
+      "number": 40,
+      "section": "Mathematics",
+      "section_question_number": 15,
+      "id": "6a9eddb2e3ccc29b27138c05",
+      "passage": "",
+      "question": "In an examination, the weightage of marks for Mathematics and Science is 2 and 3, respectively. A student scores 50 in Mathematics and 70 in Science. What is his weighted average score in the examination?",
+      "options": {
+        "A": "60",
+        "B": "64",
+        "C": "58",
+        "D": "62"
+      },
+      "correct_option": "D",
+      "correct_answer": "62",
+      "solution": "📌 📌 Shortcut Trick\n\nWeighted Average = (Sum of [Score × Weight]) ÷ (Sum of Weights)\n\nWeighted Average = (50 × 2 + 70 × 3) ÷ (2 + 3)\n\nWeighted Average = (100 + 210) ÷ 5 = 310 ÷ 5 = 62\n\n∴ The correct answer is 62.\n\nAlternate Method\n\nGiven:\n\nScore in Mathematics = 50, Weightage = 2\n\nScore in Science = 70, Weightage = 3\n\nFormula Used:\n\nWeighted Average = (w1x1 + w2x2) ÷ (w1 + w2)\n\n[Image: https://cdn.testbook.com/tb_solImg_0ca03c2b.png/1789384365.png]\n\nCalculations:\n\n⇒ Total weighted marks = (50 × 2) + (70 × 3)\n\n⇒ Total weighted marks = 100 + 210 = 310\n\n⇒ Total weight = 2 + 3 = 5\n\n⇒ Weighted Average = 310 ÷ 5\n\n⇒ Weighted Average = 62\n\n∴ The correct answer is 62.\n\n📌 📌 Additional Information\n\nWeighted Average Concept\n\nUnlike a simple average, a weighted average reflects the relative importance (weight) of each data point in the final result.\n\nCombined Average\n\nIf two groups have averages A1 and A2 with sizes n1 and n2, the combined average is (n1A1 + n2A2) ÷ (n1 + n2)."
+    },
+    {
+      "number": 41,
+      "section": "Mathematics",
+      "section_question_number": 16,
+      "id": "6a9eddb5a26d5caef4e06708",
+      "passage": "",
+      "question": "The price of a washing machine is 50% less than the price of a TV. If the price of the washing machine increases by 60% and the price of the TV decreases by 11%, what will be the percentage change in the total price of 6 washing machines and 2 TVs?",
+      "options": {
+        "A": "26% increase",
+        "B": "31.6% increase",
+        "C": "33% decrease",
+        "D": "29% decrease"
+      },
+      "correct_option": "B",
+      "correct_answer": "31.6% increase",
+      "solution": "📌 📌 Shortcut Trick\n\nLet the price of a TV be 100. Then the price of a Washing Machine (WM) is 50.\n\nTotal initial price for 6 WM and 2 TV = (6 × 50) + (2 × 100) = 300 + 200 = 500.\n\nNet change = [6 × 50 × (+60%)] + [2 × 100 × (−11%)] = 180 − 22 = 158.\n\nPercentage change = (158 ÷ 500) × 100 = 31.6%.\n\n∴ The correct answer is 31.6% increase.\n\nAlternate Method\n\nGiven:\n\nPrice of Washing Machine (WM) = 50% less than TV.\n\nIncrease in WM price = 60% | Decrease in TV price = 11%.\n\n[Image: https://cdn.testbook.com/tb_solImg_55e29771.png/1789384367.png]\n\nCalculations:\n\n⇒ Let Price of 1 TV = 100 units\n\n⇒ Price of 1 WM = 100 − 50% of 100 = 50 units\n\n⇒ Initial Total Price = (6 × 50) + (2 × 100) = 300 + 200 = 500 units\n\n⇒ New Price of 1 WM = 50 + 60% of 50 = 50 + 30 = 80 units\n\n⇒ New Price of 1 TV = 100 − 11% of 100 = 89 units\n\n⇒ New Total Price = (6 × 80) + (2 × 89) = 480 + 178 = 658 units\n\n⇒ Increase in Total Price = 658 − 500 = 158 units\n\n⇒ Percentage Increase = (158 ÷ 500) × 100\n\n⇒ Percentage Increase = 31.6%\n\n∴ The correct answer is 31.6% increase.\n\n📌 📌 Additional Information\n\nPercentage Change Formula\n\nPercentage Change = [(New Value − Old Value) ÷ Old Value] × 100.\n\nWeighted Average Method\n\nThe net percentage change in a total sum is the weighted average of the percentage changes of its individual components: Net % = (Σ wi × pi) ÷ Σ wi.\n\nBase Value Selection\n\nIn percentage problems, assuming a base value of 100 for the independent variable simplifies calculations significantly."
+    },
+    {
+      "number": 42,
+      "section": "Mathematics",
+      "section_question_number": 17,
+      "id": "6a9eddb784cd2904540a88d9",
+      "passage": "",
+      "question": "The ratio of men to women in a hall is 5 : 3. If 24 more women join and 12 men leave, the ratio becomes 3 : 2. Find the number of men present initially.",
+      "options": {
+        "A": "520",
+        "B": "360",
+        "C": "480",
+        "D": "440"
+      },
+      "correct_option": "C",
+      "correct_answer": "480",
+      "solution": "📌 📌 Shortcut Trick\n\nInitial ratio of Men : Women = 5 : 3. Let the initial number of men be 5x.\n\nUsing the cross-multiplication method for ratios: (5x − 12) / (3x + 24) = 3 / 2.\n\nCross multiplying: 2(5x − 12) = 3(3x + 24) ⇒ 10x − 24 = 9x + 72 ⇒ x = 96.\n\nInitial number of men = 5 × 96 = 480.\n\n∴ The correct answer is 480.\n\nAlternate Method\n\nGiven:\n\nInitial ratio of Men to Women = 5 : 3\n\nNumber of men leaving = 12\n\nNumber of women joining = 24\n\nFinal ratio of Men to Women = 3 : 2\n\n[Image: https://cdn.testbook.com/tb_solImg_19899959.png/1789384383.png]\n\nCalculations:\n\nLet the initial number of men and women be 5x and 3x respectively.\n\nAccording to the question:\n\n⇒ (5x − 12) / (3x + 24) = 3 / 2\n\n⇒ 2 × (5x − 12) = 3 × (3x + 24)\n\n⇒ 10x − 24 = 9x + 72\n\n⇒ 10x − 9x = 72 + 24\n\n⇒ x = 96\n\nInitial number of men = 5x\n\n⇒ 5 × 96 = 480\n\n∴ The correct answer is 480.\n\n📌 📌 Additional Information\n\nRatio and Proportion\n\nA ratio compares two quantities by division. If a : b = c : d, then a × d = b × c (Product of extremes = Product of means).\n\nCross-Multiplication Method\n\nThis method is highly effective for problems involving changes in two quantities that result in a new ratio."
+    },
+    {
+      "number": 43,
+      "section": "Mathematics",
+      "section_question_number": 18,
+      "id": "6a9eddb9011c821bef18d733",
+      "passage": "",
+      "question": "If sin θ + cos θ = 7/17, find the positive value of sin θ − cos θ.",
+      "options": {
+        "A": "\\( \\frac{23}{17} \\)",
+        "B": "\\( \\frac{27}{17} \\)",
+        "C": "\\( \\frac{25}{17} \\)",
+        "D": "\\( \\frac{21}{17} \\)"
+      },
+      "correct_option": "A",
+      "correct_answer": "\\( \\frac{23}{17} \\)",
+      "solution": "📌 📌 Shortcut Trick\n\nUse the identity: (sin θ + cos θ)2 + (sin θ − cos θ)2 = 2(sin2 θ + cos2 θ) = 2.\n\nSubstitute (7/17)2 + x2 = 2.\n\nx2 = 2 − 49/289 = (578 − 49)/289 = 529/289.\n\nx = √(529/289) = 23/17.\n\n∴ The correct answer is 23/17.\n\nAlternate Method\n\nGiven: sin θ + cos θ = 7/17\n\nFormula Used: (a + b)2 + (a − b)2 = 2(a2 + b2) and sin2 θ + cos2 θ = 1\n\n[Image: https://cdn.testbook.com/tb_solImg_a1853f50.png/1789384425.png]\n\n⇒ Let sin θ − cos θ = x\n\n⇒ (sin θ + cos θ)2 + (sin θ − cos θ)2 = (sin2 θ + cos2 θ + 2 sin θ cos θ) + (sin2 θ + cos2 θ − 2 sin θ cos θ)\n\n⇒ (7/17)2 + x2 = 1 + 1\n\n⇒ 49/289 + x2 = 2\n\n⇒ x2 = 2 − 49/289\n\n⇒ x2 = (578 − 49) / 289\n\n⇒ x2 = 529 / 289\n\n⇒ x = √(529 / 289) = 23/17\n\n∴ The correct answer is 23/17.\n\n📌 📌 Additional Information\n\nPythagorean Identity\n\nThe fundamental identity sin2 θ + cos2 θ = 1 is derived from the Pythagorean theorem in a unit circle.\n\nGeneral Relation\n\nIf a sin θ + b cos θ = m and b sin θ − a cos θ = n, then a2 + b2 = m2 + n2.\n\nSquare Roots of Perfect Squares\n\nRecognizing that 232 = 529 and 172 = 289 helps in solving trigonometric ratios quickly during exams."
+    },
+    {
+      "number": 44,
+      "section": "Mathematics",
+      "section_question_number": 19,
+      "id": "6a9eddbdba8a037a5d9f5f3a",
+      "passage": "",
+      "question": "The population of a city increases by 15% in the first year and 20% in the second year. If the original population was 50,000, find the population after 2 years.",
+      "options": {
+        "A": "68,800",
+        "B": "69,000",
+        "C": "68,000",
+        "D": "69,900"
+      },
+      "correct_option": "B",
+      "correct_answer": "69,000",
+      "solution": "📌 📌 Shortcut Trick\n\nEffective percentage increase = a + b + (a × b)/100\n\nNet increase = 15 + 20 + (15 × 20)/100 = 35 + 3 = 38%\n\nPopulation after 2 years = 50,000 × 138% = 50,000 × 1.38 = 69,000\n\n∴ The correct answer is 69,000.\n\nAlternate Method\n\nGiven:\n\nOriginal Population = 50,000\n\nFirst year increase = 15%\n\nSecond year increase = 20%\n\n[Image: https://cdn.testbook.com/tb_solImg_cb92cb18.png/1789384428.png]\n\nCalculations:\n\n⇒ Population after 1st year = 50,000 + (15% of 50,000)\n\n⇒ Population after 1st year = 50,000 + (15/100 × 50,000) = 50,000 + 7,500 = 57,500\n\n⇒ Population after 2nd year = 57,500 + (20% of 57,500)\n\n⇒ Population after 2nd year = 57,500 + (20/100 × 57,500) = 57,500 + 11,500\n\n⇒ Final Population = 69,000\n\n∴ The correct answer is 69,000.\n\n📌 📌 Additional Information\n\nSuccessive Percentage Change\n\nWhen a value changes by x% and then by y%, the net change is given by [x + y + (xy/100)]%.\n\nPopulation Formula\n\nPopulation after n years = P × (1 + r1/100) × (1 + r2/100) ... where r is the growth rate per year."
+    },
+    {
+      "number": 45,
+      "section": "Mathematics",
+      "section_question_number": 20,
+      "id": "6a9eddbf6297e8d56bc887bd",
+      "passage": "",
+      "question": "A manufacturer sets his selling price 25% above the cost of production. If the production cost increases by 50% and the manufacturer increases his selling price by 68%, find the profit percentage.",
+      "options": {
+        "A": "45%",
+        "B": "41%",
+        "C": "40%",
+        "D": "39%"
+      },
+      "correct_option": "C",
+      "correct_answer": "40%",
+      "solution": "📌 📌 Shortcut Trick\n\nAssume initial Cost Price (CP1) = 100\n\nInitial Selling Price (SP1) = 100 × 1.25 = 125\n\nNew Cost Price (CP2) = 100 × 1.50 = 150\n\nNew Selling Price (SP2) = 125 × 1.68 = 210\n\nProfit % = [(210 − 150) ÷ 150] × 100 = (60 ÷ 150) × 100 = 40%\n\n∴ The correct answer is 40%.\n\nAlternate Method\n\nGiven:\n\nInitial markup = 25% above cost\n\nIncrease in production cost = 50%\n\nIncrease in selling price = 68%\n\nFormula Used:\n\nProfit % = [(Selling Price − Cost Price) ÷ Cost Price] × 100\n\n[Image: https://cdn.testbook.com/tb_solImg_c5fe1f16.png/1789384434.png]\n\nCalculations:\n\n⇒ Let the initial Cost of Production be 100 units.\n\n⇒ Initial Selling Price = 100 + 25% of 100 = 125 units.\n\n⇒ New Cost of Production = 100 + 50% of 100 = 150 units.\n\n⇒ New Selling Price = 125 + 68% of 125\n\n⇒ New Selling Price = 125 + (68/100 × 125) = 125 + 85 = 210 units.\n\n⇒ Profit = New SP − New CP = 210 − 150 = 60 units.\n\n⇒ Profit Percentage = (60 ÷ 150) × 100\n\n⇒ Profit Percentage = 0.4 × 100 = 40%.\n\n∴ The correct answer is 40%.\n\n📌 📌 Additional Information\n\nMarked Price and Discount\n\nSelling Price = Marked Price × (100 − Discount%)/100. Markup is always calculated on the Cost Price.\n\nSuccessive Percentage Change\n\nIf a value changes by a% and then by b%, the effective change is [a + b + (ab/100)]%.\n\nProfit and Loss Basics\n\nProfit occurs when SP > CP. Loss occurs when CP > SP. Both are generally calculated as a percentage of the Cost Price (CP)."
+    },
+    {
+      "number": 46,
+      "section": "Mathematics",
+      "section_question_number": 21,
+      "id": "6a9eddc23ed28e7aa26cf1d6",
+      "passage": "",
+      "question": "If 8 painters can paint 18 rooms in 9 days, how many rooms can 4 painters paint in 12 days?",
+      "options": {
+        "A": "16 rooms",
+        "B": "12 rooms",
+        "C": "18 rooms",
+        "D": "14 rooms"
+      },
+      "correct_option": "B",
+      "correct_answer": "12 rooms",
+      "solution": "📌 📌 Shortcut Trick\n\nUse the work-manpower formula: (M1 × D1) / W1 = (M2 × D2) / W2\n\n(8 × 9) / 18 = (4 × 12) / W2\n\n72 / 18 = 48 / W2 ⇒ 4 = 48 / W2\n\nW2 = 48 / 4 = 12 rooms\n\n∴ The correct answer is 12 rooms.\n\nAlternate Method\n\nGiven:\n\nInitial painters (M1) = 8\n\nInitial rooms (W1) = 18\n\nInitial days (D1) = 9\n\nNew painters (M2) = 4\n\nNew days (D2) = 12\n\n[Image: https://cdn.testbook.com/tb_solImg_1ccdd5b8.png/1789384436.png]\n\nCalculations:\n\n⇒ Work done by 1 painter in 1 day = W1 / (M1 × D1)\n\n⇒ Efficiency = 18 / (8 × 9) = 18 / 72 = 1/4 rooms per painter-day\n\n⇒ Total rooms for Case 2 = Efficiency × M2 × D2\n\n⇒ Total rooms = (1/4) × 4 × 12\n\n⇒ Total rooms = 1 × 12 = 12 rooms\n\n∴ The correct answer is 12 rooms.\n\n📌 📌 Additional Information\n\nChain Rule Formula\n\nThe general relationship is (M1D1H1)/W1 = (M2D2H2)/W2, where M is men, D is days, H is hours, and W is work.\n\nDirect and Inverse Proportion\n\nWork is directly proportional to the number of men and days, while men and days are inversely proportional for a constant amount of work."
+    },
+    {
+      "number": 47,
+      "section": "Mathematics",
+      "section_question_number": 22,
+      "id": "6a9eddc5d191da9c26e22973",
+      "passage": "",
+      "question": "Anshu can complete a work in 16 days and Bijeta can complete the same work in 24 days. They work together for 6 days, after which Anshu leaves. In how many days will Bijeta complete the remaining work?",
+      "options": {
+        "A": "8",
+        "B": "7",
+        "C": "6",
+        "D": "9"
+      },
+      "correct_option": "D",
+      "correct_answer": "9",
+      "solution": "📌 📌 Shortcut Trick\n\nTotal Work (LCM of 16, 24) = 48 units.\n\nEfficiency: Anshu = 3, Bijeta = 2. Combined = 5 units/day.\n\nWork done in 6 days = 5 × 6 = 30 units.\n\nRemaining work = 48 − 30 = 18 units.\n\nTime taken by Bijeta = 18 ÷ 2 = 9 days.\n\n∴ The correct answer is 9 days.\n\nAlternate Method\n\nGiven:\n\nTime taken by Anshu = 16 days\n\nTime taken by Bijeta = 24 days\n\nWork together duration = 6 days\n\nFormula Used:\n\nTotal Work = Efficiency × Time\n\n| Person | Days | Total Work | Efficiency |\n| Anshu | 16 | 48 | 3 |\n| Bijeta | 24 | 2 |\n\nCalculations:\n\n⇒ Total efficiency of Anshu and Bijeta = 3 + 2 = 5 units/day\n\n⇒ Work completed in 6 days = 5 × 6 = 30 units\n\n⇒ Remaining work = Total Work − Completed Work\n\n⇒ Remaining work = 48 − 30 = 18 units\n\n⇒ Time taken by Bijeta to finish remaining work = Remaining work ÷ Bijeta efficiency\n\n⇒ Time = 18 ÷ 2 = 9 days\n\n∴ The correct answer is 9 days.\n\n📌 📌 Additional Information\n\nTotal Work Concept\n\nTotal work is always considered as the Least Common Multiple (LCM) of the individual days to simplify efficiency calculations.\n\nEfficiency and Time\n\nEfficiency is inversely proportional to the time taken to complete a work. Efficiency = Work ÷ Time.\n\nWork and Wages\n\nWages are generally distributed in the ratio of the work done by each individual or the ratio of their efficiencies if they work for the same duration."
+    },
+    {
+      "number": 48,
+      "section": "Mathematics",
+      "section_question_number": 23,
+      "id": "6a9eddc8ad8f28736fa58066",
+      "passage": "",
+      "question": "If sin θ + cos θ = √2, find the value of tan θ + cot θ.",
+      "options": {
+        "A": "5",
+        "B": "4",
+        "C": "1",
+        "D": "2"
+      },
+      "correct_option": "D",
+      "correct_answer": "2",
+      "solution": "📌 📌 Shortcut Trick\n\nGiven: sin θ + cos θ = √2\n\nSquaring both sides: (sin θ + cos θ)2 = (√2)2\n\n⇒ sin2 θ + cos2 θ + 2 sin θ cos θ = 2\n\n⇒ 1 + 2 sin θ cos θ = 2 ⇒ 2 sin θ cos θ = 1 ⇒ sin θ cos θ = 1/2\n\nNow, tan θ + cot θ = (sin θ / cos θ) + (cos θ / sin θ) = (sin2 θ + cos2 θ) / (sin θ cos θ) = 1 / (sin θ cos θ)\n\n⇒ tan θ + cot θ = 1 / (1/2) = 2\n\n∴ The correct answer is 2.\n\nAlternate Method\n\nGiven: sin θ + cos θ = √2\n\nFormula Used:\n\n1. sin2 θ + cos2 θ = 1\n\n2. tan θ = sin θ / cos θ\n\n3. cot θ = cos θ / sin θ\n\n[Image: https://cdn.testbook.com/tb_solImg_be141816.png/1790680694.png]\n\nCalculations:\n\n⇒ sin θ + cos θ = √2\n\n⇒ Divide both sides by √2: (1/√2) sin θ + (1/√2) cos θ = 1\n\n⇒ sin 45° sin θ + cos 45° cos θ = 1\n\n⇒ cos(θ − 45°) = 1\n\n⇒ θ − 45° = 0° ⇒ θ = 45°\n\n⇒ Now, find tan θ + cot θ at θ = 45°\n\n⇒ tan 45° + cot 45° = 1 + 1 = 2\n\n∴ The correct answer is 2.\n\n📌 📌 Additional Information\n\nTrigonometric Identities\n\nFundamental identities include sin2θ + cos2θ = 1, 1 + tan2θ = sec2θ, and 1 + cot2θ = cosec2θ.\n\nRelation between tan and cot\n\ntan θ and cot θ are reciprocals of each other, i.e., tan θ × cot θ = 1. Also, tan θ + cot θ = 1 / (sin θ cos θ).\n\nSpecific Values\n\nFor θ = 45°, sin θ = 1/√2, cos θ = 1/√2, tan θ = 1, and cot θ = 1."
+    },
+    {
+      "number": 49,
+      "section": "Mathematics",
+      "section_question_number": 24,
+      "id": "6a9eddca298b69e7c2e96e89",
+      "passage": "",
+      "question": "A 1120-meter-long rope is divided equally among a group of mountaineers. If each mountaineer gets √a meters of rope and there are 80 mountaineers in total, find the value of a.",
+      "options": {
+        "A": "140",
+        "B": "196",
+        "C": "112",
+        "D": "224"
+      },
+      "correct_option": "B",
+      "correct_answer": "196",
+      "solution": "📌 📌 Shortcut Trick\n\nLength per person = Total Length ÷ Total Mountaineers\n\n√a = 1120 ÷ 80\n\n√a = 14\n\na = 142 = 196\n\n∴ The correct answer is 196.\n\nAlternate Method\n\nGiven:\n\nTotal length of the rope = 1120 meters\n\nTotal number of mountaineers = 80\n\nLength of rope received by each mountaineer = √a meters\n\nFormula Used:\n\nTotal Length = (Number of People) × (Length per Person)\n\nCalculations:\n\n⇒ 1120 = 80 × √a\n\n⇒ √a = 1120 ÷ 80\n\n⇒ √a = 14\n\nTo find the value of a, square both sides of the equation:\n\n⇒ (√a)2 = (14)2\n\n⇒ a = 14 × 14\n\n⇒ a = 196\n\n∴ The correct answer is 196.\n\n📌 📌 Additional Information\n\nSquare and Square Root Relationship\n\nIf √x = y, then x = y2. Squaring a square root removes the radical sign.\n\nDivision Shortcut\n\nWhen dividing numbers ending in zeros, cancel the common zeros first: 1120/80 = 112/8 = 14."
+    },
+    {
+      "number": 50,
+      "section": "Mathematics",
+      "section_question_number": 25,
+      "id": "6a9eddcd4d8c1bb8ea37cf70",
+      "passage": "",
+      "question": "If an amount of ₹550 is borrowed for 3.5 years at an annual interest rate of 12%, find the simple interest (in ₹).",
+      "options": {
+        "A": "281",
+        "B": "331",
+        "C": "211",
+        "D": "231"
+      },
+      "correct_option": "D",
+      "correct_answer": "231",
+      "solution": "📌 📌 Shortcut Trick\n\nEffective interest rate = Rate × Time\n\nEffective rate = 12% × 3.5 = 42%\n\nSimple Interest = 42% of 550 = 0.42 × 550\n\nSimple Interest = 231\n\n∴ The correct answer is ₹231.\n\nAlternate Method\n\nGiven:\n\nPrincipal (P) = ₹550\n\nRate of Interest (R) = 12% per annum\n\nTime (T) = 3.5 years\n\nFormula Used:\n\nSimple Interest (SI) = (P × R × T) ÷ 100\n\n[Image: https://cdn.testbook.com/tb_solImg_72a869df.png/1789384504.png]\n\nCalculations:\n\n⇒ SI = (550 × 12 × 3.5) ÷ 100\n\n⇒ SI = (550 × 42) ÷ 100\n\n⇒ SI = 23100 ÷ 100\n\n⇒ SI = 231\n\n∴ The correct answer is ₹231.\n\n📌 📌 Additional Information\n\nTotal Amount Formula\n\nThe total amount (A) to be repaid is the sum of the Principal and Simple Interest: A = P + SI.\n\nRate and Time Relationship\n\nIf the time is given in months, divide by 12 to convert to years. If given in days, divide by 365.\n\nConstant Principal\n\nIn Simple Interest, the interest is calculated only on the original principal amount throughout the loan period."
+    },
+    {
+      "number": 51,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 1,
+      "id": "6a9eddd00931f19b221e3f15",
+      "passage": "",
+      "question": "Below are two sets of numbers. In each set of numbers, the second number is obtained as a result of certain mathematical operation(s) on the first number. Similarly, the third number is obtained as a result of certain mathematical operation(s) on the second number and so on. Which of the options follows the same set of operations as the sets in the question?\n\n(Note: Mathematical operations should be performed on whole numbers, without breaking the numbers into their constituent digits. For example, take 13 - mathematical operations on 13 such as adding/subtracting/multiplying, etc., can be done. Breaking 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)\n\n17 - 34 - 68 - 98;\n\n21 - 42 - 84 - 114",
+      "options": {
+        "A": "23 - 46 - 92 -122",
+        "B": "32 - 64 - 128 - 138",
+        "C": "27 - 54 - 72 - 92",
+        "D": "24 - 48 - 52 - 62"
+      },
+      "correct_option": "A",
+      "correct_answer": "23 - 46 - 92 -122",
+      "solution": "The logic followed in the given sets of numbers is as follows:\n\nLogic:\n\nSecond Number = First Number × 2\n\nThird Number = Second Number × 2\n\nFourth Number = Third Number + 30\n\nLet us verify this logic with the given sets:\n\nFirst Set: 17 - 34 - 68 - 98\n\n⇒ 17 × 2 = 34\n\n⇒ 34 × 2 = 68\n\n⇒ 68 + 30 = 98\n\nSecond Set: 21 - 42 - 84 - 114\n\n⇒ 21 × 2 = 42\n\n⇒ 42 × 2 = 84\n\n⇒ 84 + 30 = 114\n\nNow, applying the same logic to Option 1:\n\nOption 1: 23 - 46 - 92 - 122\n\n⇒ 23 × 2 = 46\n\n⇒ 46 × 2 = 92\n\n⇒ 92 + 30 = 122\n\nThe operations in Option 1 perfectly match the operations performed in the given sets.\n\nHence, the correct answer is 'Option 1'."
+    },
+    {
+      "number": 52,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 2,
+      "id": "6a9eddd35aeee664f5b35cd8",
+      "passage": "",
+      "question": "Based on the English alphabetical order, three of the following four letter-groups are alike in a certain way and thus form a group. Which letter-group does not belong to that group?\n\n(Note: The odd letter-group is not based on the number of consonants/vowels or their positions.)",
+      "options": {
+        "A": "AYB",
+        "B": "WUX",
+        "C": "VUW",
+        "D": "LJM"
+      },
+      "correct_option": "C",
+      "correct_answer": "VUW",
+      "solution": "The logic follows here,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab48ade64586a5ccccee7b3.png]\n\nOption 1) AYB\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab48adf64586a5ccccee7b9.png]\n\nThis follows the pattern (−2, +3).\n\nOption 2) WUX\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab48adf64586a5ccccee7ba.png]\n\nThis follows the pattern (−2, +3).\n\nOption 3) VUW\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab48adf64586a5ccccee7bc.png]\n\nThis group follows a different pattern (−1, +2).\n\nOption 4) LJM\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab48ae064586a5ccccee7c0.png]\n\nThis follows the pattern (−2, +3).\n\nTherefore, the letter-group that does not belong to the group is VUW.\n\nHence, the correct answer is Option 3."
+    },
+    {
+      "number": 53,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 3,
+      "id": "6a9eddd60450a59940295ff0",
+      "passage": "",
+      "question": "A question is followed by two statements numbered (I) and (II). You have to decide whether the information provided in the statements is sufficient to answer the question. Read both statements and select the appropriate answer.\n\nQuestion: Out of 5 sticks - U, R, N, S and T, each stick has a different length, which stick is the shortest?\n\n(I) T is shorter than R. S is shorter than U.\n\n(II) S is longer than T.",
+      "options": {
+        "A": "Statements I and II together (neither statement I alone nor statement II alone) are sufficient to answer the question.",
+        "B": "Statements I and II together are not sufficient to answer the question.",
+        "C": "The information given in statement I alone is sufficient to answer the question, while the information given in statement II alone is not sufficient to answer the question.",
+        "D": "The information given in statement II alone is sufficient to answer the question, while the information given in statement I alone is not sufficient to answer the question."
+      },
+      "correct_option": "B",
+      "correct_answer": "Statements I and II together are not sufficient to answer the question.",
+      "solution": "To determine which stick is the shortest among U, R, N, S, and T, we need to analyze the information provided in the statements individually and then together.\n\nFrom Statement (I):T is shorter than R and S is shorter than U.\n\nFrom this statement, we do not have any information about stick N. Also, there is no link between the pairs (R, T) and (U, S). Therefore, Statement I alone is not sufficient to find the shortest stick.\n\nFrom Statement (II):S is longer than T.\n\nThis statement only compares two sticks and provides no information about U, R, or N. Therefore, Statement II alone is not sufficient.\n\nCombining Statements (I) and (II):By combining the information from both statements, we get the following relationships:\n\nCombining these, we can establish: U > S > T and R > T.\n\nThere is no information regarding the length of stick N. It could be the shortest, the longest, or anywhere in between.\n\nWhile we know T is shorter than R, S, and U, we cannot confirm if T is the shortest because we don't know the position of N.\n\nSince the position of stick N remains unknown, we cannot uniquely identify the shortest stick.\n\nThus, Statements I and II together are not sufficient to answer the question.\n\nHence, the correct answer is \"Option 2\""
+    },
+    {
+      "number": 54,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 4,
+      "id": "6a9eddd833a783a975334311",
+      "passage": "",
+      "question": "A question is followed by two statements numbered (I) and (II). You have to decide whether the data given in the statements is sufficient to answer the question. Read both statements and select the appropriate answer.\n\nQ. Out of 5 rods, B, U, N, M and D, each of which has a different length, which rod is the shortest?\n\n(I) D is longer than only two rods. M is longer than D but shorter than N.\n\n(II) B is longer than U.",
+      "options": {
+        "A": "Statements I and II together (neither statement I alone nor statement II alone) are sufficient to answer the question",
+        "B": "The data given in statement I alone is sufficient to answer the question, while the data given in statement II alone is not sufficient to answer the question",
+        "C": "The data given in statement II alone is sufficient to answer the question, while the data given in statement I alone is not sufficient to answer the question",
+        "D": "Statements I and II together are not sufficient to answer the question"
+      },
+      "correct_option": "A",
+      "correct_answer": "Statements I and II together (neither statement I alone nor statement II alone) are sufficient to answer the question",
+      "solution": "To determine which rod is the shortest among B, U, N, M, and D, we analyze the given statements individually and then together.\n\nFrom Statement (I):(I) D is longer than only two rods. M is longer than D but shorter than N.\n\nM is longer than D but shorter than N. This gives the sequence: N > M > D. Since D is in the 3rd position, N and M must occupy the 1st and 2nd positions respectively.\n\nThe arrangement so far is: N > M > D > _ > _.\n\nStatement (I) alone does not tell us the relative order of the remaining two rods, B and U, to identify the shortest one.\n\nFrom Statement (II):B is longer than U. This can be represented as: B > U.\n\nStatement (II) alone provides no information about the other rods (N, M, D) or their positions relative to B and U.\n\nCombining Statement (I) and Statement (II):\n\nFrom Statement (I), we know the positions of N, M, and D, and that the two shortest rods are B and U in some order.\n\nFrom Statement (II), we know that B is longer than U.\n\nCombining these, the final order from longest to shortest is:\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab48c9285d1d52a429ccc20.png]\n\nBy using both statements together, we can uniquely identify that rod U is the shortest.\n\nHence, the correct answer is \"option 1\"."
+    },
+    {
+      "number": 55,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 5,
+      "id": "6a9edddb0450a5994029602a",
+      "passage": "",
+      "question": "In the word DECOMPOSERS, each vowel is replaced by the letter immediately preceding it in the English alphabetical order, and each consonant is replaced by the letter immediately following it in the English alphabetical order. Which of the following letters will appear exactly twice in the group of letters thus formed?",
+      "options": {
+        "A": "Q",
+        "B": "N",
+        "C": "D",
+        "D": "T"
+      },
+      "correct_option": "D",
+      "correct_answer": "T",
+      "solution": "[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab48f5dc45bb5c9f6238d8e.png] The logic followed here is ,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab48f5dc45bb5c9f6238d92.png]\n\nLeft E D D N N Q N T D S T Right\n\nThe group of letters formed is: E D D N N Q N T D S T\n\nThe letter that appears exactly twice in the group is T.\n\nHence, the correct answer is \"option 4\""
+    },
+    {
+      "number": 56,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 6,
+      "id": "6a9edddf11b50a92e83f7b21",
+      "passage": "",
+      "question": "In a certain code language,\n\nA + B means 'A is the daughter of B',\n\nA – B means 'A is the wife of B',\n\nA × B means 'A is the son of B', and\n\nA ÷ B means 'A is the husband of B'.\n\nIf ‘P + Q – R × S – T’, what is the relationship of P to T?",
+      "options": {
+        "A": "Daughter's daughter",
+        "B": "Son's daughter",
+        "C": "Sister",
+        "D": "Daughter"
+      },
+      "correct_option": "B",
+      "correct_answer": "Son's daughter",
+      "solution": "[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab49e86d2ae3f662f0ffc04.png]\n\n| A is |\n| Symbol | + | − | × | ÷ |\n| Meaning | Daughter | Wife | Son | Husband |\n| of B |\n\n1) P + Q - P is the daughter of Q.\n\n2) Q − R - Q is the wife of R\n\n3) R × S - R is the son of S.\n\n4) S − T - S is the wife of T\n\nThe Family Tree Diagram,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab49e86d2ae3f662f0ffc07.png]\n\nSince P is the daughter of R, and R is the son of T, then P is the Son's daughter of T.\n\nHence, the correct answer is \"Option 2\"."
+    },
+    {
+      "number": 57,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 7,
+      "id": "6a9edde15a4f728d1fd50b97",
+      "passage": "",
+      "question": "What should come in place of the question mark (?) in the given series?\n\n64 82 100 118 136 154 ?",
+      "options": {
+        "A": "170",
+        "B": "172",
+        "C": "168",
+        "D": "174"
+      },
+      "correct_option": "B",
+      "correct_answer": "172",
+      "solution": "The logic follows here is,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab49f0acbeff3fede6e1935.png] Thus, the missing term in the series is 172.\n\nHence, the correct answer is 'Option 2';"
+    },
+    {
+      "number": 58,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 8,
+      "id": "6a9edde32e377240006510a4",
+      "passage": "",
+      "question": "Based on the English alphabetical order, MKRO is related to SQXU in a certain way. In the same way, JHOL is related to PNUR. Following the same logic, ECJG is related to which of the following?",
+      "options": {
+        "A": "KIMP",
+        "B": "IKPM",
+        "C": "KIPM",
+        "D": "IKMP"
+      },
+      "correct_option": "C",
+      "correct_answer": "KIPM",
+      "solution": "The logic follows here,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab49f6d4b8af63ad64b146d.png] MKRO is related to SQXU,\n\n| M(13) | K(11) | R(18) | O(15) |\n| +6 ↓ | +6 ↓ | +6 ↓ | +6 ↓ |\n| S(19) | Q(17) | X(24) | U(21) |\n\nFor 'JHOL' related to 'PNUR':\n\n| J(10) | H(8) | O(15) | L(12) |\n| +6 ↓ | +6 ↓ | +6 ↓ | +6 ↓ |\n| P(16) | N(14) | U(21) | R(18) |\n\nApplying the same logic to 'ECJG':\n\n| E(5) | C(3) | J(10) | G(7) |\n| +6 ↓ | +6 ↓ | +6 ↓ | +6 ↓ |\n| K(11) | I(9) | P(16) | M(13) |\n\nThus, ECJG is related to KIPM.\n\nHence, the correct answer is 'Option 3'."
+    },
+    {
+      "number": 59,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 9,
+      "id": "6a9edde66c77c225e329c77d",
+      "passage": "",
+      "question": "Select the pair that follows the same pattern as followed by the two pairs given below. Both pairs follow the same pattern.\n\nZQB : CSC\n\nOIF : RKG",
+      "options": {
+        "A": "SBU : VFT",
+        "B": "TCR : WES",
+        "C": "NDS : RHV",
+        "D": "LCX : NEA"
+      },
+      "correct_option": "B",
+      "correct_answer": "TCR : WES",
+      "solution": "The logic followed in this pattern is a consistent alphabetical shift applied to each letter of the first cluster to obtain the second cluster.\n\nFor 'ZQB' related to 'CSC':\n\n| Z(26) | Q(17) | B(2) |\n| +3 ↓ | +2 ↓ | +1 ↓ |\n| C(3) | S(19) | C(3) |\n\nFor 'OIF' related to 'RKG':\n\n| O(15) | I(9) | F(6) |\n| +3 ↓ | +2 ↓ | +1 ↓ |\n| R(18) | K(11) | G(7) |\n\nApplying the same logic (+3, +2, +1) to the options:\n\n| T(20) | C(3) | R(18) |\n| +3 ↓ | +2 ↓ | +1 ↓ |\n| W(23) | E(5) | S(19) |\n\nThus, the pair TCR : WES follows the same pattern.\n\nHence, the correct answer is 'Option 2'."
+    },
+    {
+      "number": 60,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 10,
+      "id": "6a9edde70450a59940296109",
+      "passage": "",
+      "question": "In the word FLIGHTY, each vowel is replaced by the letter immediately preceding it in the English alphabetical order, and each consonant is replaced by the letter immediately following it in the English alphabetical order. Which of the following letters will appear exactly twice in the new letter-group thus formed?",
+      "options": {
+        "A": "G",
+        "B": "I",
+        "C": "H",
+        "D": "M"
+      },
+      "correct_option": "C",
+      "correct_answer": "H",
+      "solution": "[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab4a459a45ba68fabb9e2fd.png]\n\nGiven word: FLIGHTY\n\nCondition:\n\nEach vowel → immediately preceding letter (−1)\n\nEach consonant → immediately following letter (+1)\n\n| Word | F(6) | L(12) | I(9) | G(7) | H(8) | T(20) | Y(25) |\n| Condition | Consonant +1 | Consonant +1 | Vowel −1 | Consonant +1 | Consonant +1 | Consonant +1 | Consonant → +1 |\n| New Letter | G(7) | M(13) | H(8) | H(8) | I(9) | U(21) | Z(26) |\n\nNew letter-group: G M H H I U Z\n\nThe letter that appears exactly twice in the new letter-group is H.\n\nHence, the correct answer is \"option 3\""
+    },
+    {
+      "number": 61,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 11,
+      "id": "6a9edde9337231a9dc11db1b",
+      "passage": "",
+      "question": "Each person among A, B, C, D, P, Q and R has an exam on a different day of the same week, starting on Monday and ending on Sunday. C's exam is on Friday. There are only two people's exams between D and C. There are only four people's exams between R and D. B's exam is immediately after Q. P's exam is not on Monday. How many people's exams are there before P and after A?",
+      "options": {
+        "A": "One",
+        "B": "Four",
+        "C": "Two",
+        "D": "Three"
+      },
+      "correct_option": "B",
+      "correct_answer": "Four",
+      "solution": "Given: Seven people A, B, C, D, P, Q, R have exams from Monday to Sunday.\n\nEach person among A, B, C, D, P, Q and R has an exam on a different day of the same week, starting on Monday and ending on Sunday.\n\nC's exam is on Friday.\n\nThere are only two people's exams between D and C.\n\nThere are only four people's exams between R and D.\n\nB's exam is immediately after Q.\n\nP's exam is not on Monday.\n\nThe final arrangement is :\n\n| Day | Person |\n| Monday | A |\n| Tuesday | D |\n| Wednesday | Q |\n| Thursday | B |\n| Friday | C |\n| Saturday | P |\n| Sunday | R |\n\nThe number of people's exams are there before P and after A are: D, Q, B, and C.\n\nHence, the correct answer is 'Option 2'."
+    },
+    {
+      "number": 62,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 12,
+      "id": "6a9eddec292eeb5cd95e1cd4",
+      "passage": "",
+      "question": "Refer to the given letter and symbol series and answer the given question. Counting should be done only from left to right.\n\n(Left) + F M A @ M S < Z = V P & M = A % T @ # ? Ω F J > P = (Right)\n\nHow many such letters are there, each of which is immediately preceded by a letter and immediately followed by a symbol?",
+      "options": {
+        "A": "Five",
+        "B": "Two",
+        "C": "Three",
+        "D": "Four"
+      },
+      "correct_option": "D",
+      "correct_answer": "Four",
+      "solution": "The given series is:\n\n(Left) + F M A @ M S < Z = V P & M = A % T @ # ? Ω F J > P = (Right)\n\nRequired Condition: Letter - Letter - Symbol\n\n(Left) + F M A @ M S < Z = V P & M = A % T @ # ? Ω F J > P = (Right)\n\nThere are exactly four such letters that are immediately preceded by a letter and immediately followed by a symbol.\n\nHence, the correct answer is \"option 4\"."
+    },
+    {
+      "number": 63,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 13,
+      "id": "6a9eddefd191da9c26e22c9e",
+      "passage": "",
+      "question": "Refer to the following number series and answer the given question. All numbers are single-digit numbers only. Counting is to be done only from left to right.\n\n(Left) 2 5 7 2 8 8 9 3 2 5 4 4 9 8 5 6 1 2 7 3 1 7 6 (Right)\n\nHow many such odd digits are there, each of which is immediately preceded by an odd digit and also immediately followed by an odd digit?",
+      "options": {
+        "A": "Three",
+        "B": "Two",
+        "C": "None",
+        "D": "One"
+      },
+      "correct_option": "B",
+      "correct_answer": "Two",
+      "solution": "The given number series is:\n\n(Left) 2 5 7 2 8 8 9 3 2 5 4 4 9 8 5 6 1 2 7 3 1 7 6 (Right)\n\nRequired Condition: ODD - ODD - ODD\n\n(Left) 2 5 7 2 8 8 9 3 2 5 4 4 9 8 5 6 1 2 7 3 1 7 6 (Right)\n\n7 3 1 and 3 1 7\n\nThere are two such odd digits are there, each of which is immediately preceded by an odd digit and also immediately followed by an odd digit\n\nHence, the correct answer is 'Option 2'."
+    },
+    {
+      "number": 64,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 14,
+      "id": "6a9eddf2a8823305c88c9ae8",
+      "passage": "",
+      "question": "This question is based on the following words.\n\nVAN POS CUT DIE\n\nIn each word, each vowel is replaced by the letter immediately following it in the English alphabetical order, and each consonant is replaced by the letter immediately preceding it in the English alphabetical order. In how many of the letter-groups thus formed will there be no vowel?",
+      "options": {
+        "A": "Two",
+        "B": "One",
+        "C": "Four",
+        "D": "Three"
+      },
+      "correct_option": "A",
+      "correct_answer": "Two",
+      "solution": "[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab4b0efb73221e8c24785f2.png] The logic follows here,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab4b0efb73221e8c24785f6.png] The letter-groups formed are UBM, OPR, BVS, and CJF. Among these, BVS and CJF have no vowels.The number of such letter-groups is Two.\n\nHence, the correct answer is \"option 1\""
+    },
+    {
+      "number": 65,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 15,
+      "id": "6a9eddf5298b69e7c2e97112",
+      "passage": "",
+      "question": "Based on the English alphabetical order, what should come in place of the question mark (?) in the given series?\n\nPGD MFF JEH GDJ ?",
+      "options": {
+        "A": "LKJ",
+        "B": "FGR",
+        "C": "BGT",
+        "D": "DCL"
+      },
+      "correct_option": "D",
+      "correct_answer": "DCL",
+      "solution": "[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab4b4deac587fc1ce369eeb.png] The logic follows here,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab4b4dfac587fc1ce369ef8.png]\n\nThe missing cluster is DCL.\n\nHence, the correct answer is option 4."
+    },
+    {
+      "number": 66,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 16,
+      "id": "6a9eddf82e3772400065121f",
+      "passage": "",
+      "question": "In a certain code language, ‘cut the ice’ is coded as ‘th vd kb’ and ‘make sharp cut’ is coded as ‘vd ry mu’. How will ‘cut’ be coded in that same code language? (All codes are two-letter codes only.)",
+      "options": {
+        "A": "th",
+        "B": "kb",
+        "C": "vd",
+        "D": "ry"
+      },
+      "correct_option": "C",
+      "correct_answer": "vd",
+      "solution": "The logic follows here,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab4b571b509ee92a05b486f.png] The code for ‘cut’ is ‘vd’.\n\nHence, the correct answer is \"option 3\""
+    },
+    {
+      "number": 67,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 17,
+      "id": "6a9eddfd5dff102235be3812",
+      "passage": "",
+      "question": "Two sets of numbers are given below. In each set of numbers, a certain mathematical operation on the first number yields the second number. Similarly, a certain mathematical operation on the second number yields the third number. Which of the options follows the same set of operations as used in the given sets?\n\n(Note: A two/three-digit number cannot be broken into individual digits for operations. For example, if 10 comes after 37, the operation cannot be 3+7 because a two-digit number cannot be broken into individual digits.)\n\n145 - 725 - 404 ;\n\n159 - 795 - 474",
+      "options": {
+        "A": "159 - 795 - 464",
+        "B": "139 - 695 - 383",
+        "C": "122 - 610 - 389",
+        "D": "164 - 820 - 499"
+      },
+      "correct_option": "D",
+      "correct_answer": "164 - 820 - 499",
+      "solution": "The logic followed in the given sets is:\n\nLogic:\n\n1. First Number × 5 = Second Number\n\n2. Second Number − 321 = Third Number\n\nLet us verify this logic with the given sets:\n\nFor the first set 145 - 725 - 404:\n\n⇒ 145 × 5 = 725\n\n⇒ 725 − 321 = 404\n\nFor the second set 159 - 795 - 474:\n\n⇒ 159 × 5 = 795\n\n⇒ 795 − 321 = 474\n\nNow, applying the same logic to the options:\n\nChecking Option 4: 164 - 820 - 499\n\n⇒ 164 × 5 = 820\n\n⇒ 820 − 321 = 499\n\nHence, the correct answer is Option 4."
+    },
+    {
+      "number": 68,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 18,
+      "id": "6a9ede00956bb461ca3ed2d0",
+      "passage": "",
+      "question": "In a certain code language,\n\nA @ B means 'A is the mother of B'\n\nA # B means 'A is the brother of B'\n\nA $ B means 'A is the wife of B'\n\nA % B means 'A is the father of B'.\n\nIf 'Sid # Kashish $ Tarun % Puneet @ Aditya', then how is Sid related to Aditya?",
+      "options": {
+        "A": "Father's father of mother",
+        "B": "Brother of mother's mother",
+        "C": "Brother of mother's father",
+        "D": "Father of mother's mother"
+      },
+      "correct_option": "B",
+      "correct_answer": "Brother of mother's mother",
+      "solution": "Given: [Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab4d3bf0d785c8537636f57.png]\n\n| A is |\n| Symbol | @ | # | $ | % |\n| Meaning | Mother | Brother | Wife | Father |\n| of B |\n\nOn checking the expression: Sid # Kashish $ Tarun % Puneet @ Aditya\n\n1) Sid # Kashish - Sid is the brother of Kashish.\n\n2) Kashish $ Tarun - Kashish is the wife of Tarun.\n\n3) Tarun % Puneet - Tarun is the father of Puneet.\n\n4) Puneet @ Aditya - Puneet is the mother of Aditya.\n\nThe Family Tree Diagram,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab4d3c00d785c8537636f5a.png] Therefore, Sid is the Brother of mother's mother of Aditya.\n\nHence, the correct answer is 'Option 2'."
+    },
+    {
+      "number": 69,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 19,
+      "id": "6a9ede03f63843e4ceab5959",
+      "passage": "",
+      "question": "Refer to the following letter series and answer the given question. Counting should be done from left to right only.\n\n(Left) U S A O S H T E D W W U X Z Z U O N A I F F (Right)\n\nHow many such vowels are there, each of which is immediately preceded by a consonant and also immediately followed by a consonant?",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "2",
+        "D": "4"
+      },
+      "correct_option": "C",
+      "correct_answer": "2",
+      "solution": "The given letter series is:\n\n(Left) U S A O S H T E D W W U X Z Z U O N A I F F (Right)\n\nRequired condition: Consonant - Vowel - Consonant\n\n(Left) U S A O S H T E D W W U X Z Z U O N A I F F (Right)\n\nT E D and W U X\n\nThere are exactly 2 such vowels in the series.\n\nHence, the correct answer is \"option 3\""
+    },
+    {
+      "number": 70,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 20,
+      "id": "6a9ede066297e8d56bc88bc1",
+      "passage": "",
+      "question": "Each of C, D, E, F, G, X, and Y has an interview on different days of a week starting from Monday and ending on Sunday of the same week. C has an interview on Sunday. There are only three persons interviewed between Y and C. There is only one person interviewed between E and X. G has an interview exactly one day before D. F does not have an interview on Friday. X has an interview exactly before Y. How many people are interviewed after F?",
+      "options": {
+        "A": "Six",
+        "B": "Three",
+        "C": "Four",
+        "D": "Five"
+      },
+      "correct_option": "A",
+      "correct_answer": "Six",
+      "solution": "Given: Each of C, D, E, F, G, X, and Y has an interview on different days of a week starting from Monday and ending on Sunday of the same week.\n\nC has an interview on Sunday.\n\nThere are only three persons interviewed between Y and C.\n\nThere is only one person interviewed between E and X.\n\nG has an interview exactly one day before D.\n\nF does not have an interview on Friday.\n\nX has an interview exactly before Y.\n\nThe Final Arrangement is,\n\n| Day | Person |\n| Monday | F |\n| Tuesday | X |\n| Wednesday | Y |\n| Thursday | E |\n| Friday | G |\n| Saturday | D |\n| Sunday | C |\n\nSince F is interviewed on Monday, the people interviewed after F are X, Y, E, G, D, and C.\n\nThus, there are Six people interviewed after F.\n\nHence, the correct answer is 'Option 1'."
+    },
+    {
+      "number": 71,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 21,
+      "id": "6a9ede0968fc9897c2b82561",
+      "passage": "",
+      "question": "This question is based on the given words.\n\nPLAN FREY BORN WANT\n\nHow many letters are there in the English alphabetical order between the fourth letter of the first word from the right and the fourth letter of the first word from the left?",
+      "options": {
+        "A": "Three",
+        "B": "Six",
+        "C": "Five",
+        "D": "Four"
+      },
+      "correct_option": "C",
+      "correct_answer": "Five",
+      "solution": "[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab4d639e0975d6daf129c40.png] The given words are:\n\nLeft PLAN, FREY, BORN, WANT Right\n\nThe first word from the right is WANT.\n\nThe fourth letter of the word WANT is T.\n\nThe first word from the left is PLAN.\n\nThe fourth letter of the word PLAN is N.\n\nThe letters between N and T are: O, P, Q, R, S.\n\nThere are Five letters between the two identified letters.\n\nHence, the correct answer is \"option 3\""
+    },
+    {
+      "number": 72,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 22,
+      "id": "6a9ede0c956bb461ca3ed318",
+      "passage": "",
+      "question": "Each digit of the number 52369841 is arranged in descending order from left to right. What will be the fifth digit from the right in the new number so formed?",
+      "options": {
+        "A": "6",
+        "B": "4",
+        "C": "8",
+        "D": "5"
+      },
+      "correct_option": "D",
+      "correct_answer": "5",
+      "solution": "The given number is: 52369841\n\n| Given Digits | 5 | 2 | 3 | 6 | 9 | 8 | 4 | 1 |\n| Descending Order | 9 | 8 | 6 | 5 | 4 | 3 | 2 | 1 |\n\nThe new number formed is: 98654321\n\nLeft 9 8 6 5 4 3 2 1 Right\n\nThe fifth digit from the right is 5.\n\nHence, the correct answer is 'Option 4'."
+    },
+    {
+      "number": 73,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 23,
+      "id": "6a9ede10e3ccc29b27139184",
+      "passage": "",
+      "question": "In the number 5698321, each digit is arranged in ascending order from left to right. What will be the sum of the second digit from the left and the second digit from the right in the new number so formed?",
+      "options": {
+        "A": "9",
+        "B": "12",
+        "C": "10",
+        "D": "11"
+      },
+      "correct_option": "C",
+      "correct_answer": "10",
+      "solution": "The given number is: 5698321\n\nWhen the digits of the number 5698321 are arranged in ascending order from left to right, the new sequence formed is:\n\n| Given Digits | 5 | 6 | 9 | 8 | 3 | 2 | 1 |\n| Ascending Order | 1 | 2 | 3 | 5 | 6 | 8 | 9 |\n\nLeft 1 2 3 5 6 8 9 Right\n\nThe second digit from the left is: 2\n\nThe second digit from the right is: 8\n\nThe sum of these two digits is:2 + 8 = 10\n\nHence, the correct answer is 'Option 3'."
+    },
+    {
+      "number": 74,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 24,
+      "id": "6a9ede1233a783a975334594",
+      "passage": "",
+      "question": "Seven persons P, Q, R, S, T, U, and V are sitting in a straight row facing north. Only two persons are sitting to the left of Q. S is sitting as an immediate neighbor to the right of Q. Only two persons are sitting between S and R. R is not sitting at the left end of the row. P is sitting as an immediate neighbor to the left of U. Only T is sitting between V and R. Who is sitting at the right end of the row?",
+      "options": {
+        "A": "P",
+        "B": "T",
+        "C": "R",
+        "D": "U"
+      },
+      "correct_option": "C",
+      "correct_answer": "R",
+      "solution": "Given: Seven persons P, Q, R, S, T, U, and V are sitting in a straight row facing north.\n\nOnly two persons are sitting to the left of Q.\n\nS is sitting as an immediate neighbor to the right of Q.\n\nOnly two persons are sitting between S and R.\n\nR is not sitting at the left end of the row.\n\nP is sitting as an immediate neighbor to the left of U.\n\nOnly T is sitting between V and R.\n\nThe final arrangement is,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab4d8b98256c9de7c545d7e.png]\n\nThus, R is sitting at the right end of the row.\n\nHence, the correct answer is \"Option 3\"."
+    },
+    {
+      "number": 75,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 25,
+      "id": "6a9ede16e13c2f8aa41fbb88",
+      "passage": "",
+      "question": "Which of the following letter-groups should replace # and % so that the pattern and relationship followed between the pair of letter-groups to the left of :: is the same as the pattern and relationship followed between the pair of letter-groups to the right of ::?\n\nSBM : # :: % : GOD",
+      "options": {
+        "A": "# = SAL, % = HPE",
+        "B": "# = RAL, % = HPD",
+        "C": "# = SBN, % = HPE",
+        "D": "# = RAL, % = HPE"
+      },
+      "correct_option": "D",
+      "correct_answer": "# = RAL, % = HPE",
+      "solution": "The logic follows here,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab4da0e6086ffa8ff313652.png]\n\n1.# = SAL, % = HPE\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab4da0f6086ffa8ff313658.png]\n\n2. # = RAL, % = HPD\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab4da0f6086ffa8ff31365a.png]\n\n3. # = SBN, % = HPE\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab4da106086ffa8ff31365d.png]\n\n4. # = RAL, % = HPE\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab4da106086ffa8ff31365f.png]\n\nBy substituting # = RAL and % = HPE, both sides of the analogy satisfy the -1 positional shift logic.\n\nHence, the correct answer is 'Option 4'."
+    },
+    {
+      "number": 76,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 26,
+      "id": "6a9ede1aae9e022ebfe3d63d",
+      "passage": "",
+      "question": "G, H, J, K, L, and P live on six different floors of the same building. The lowest floor of the building is numbered 1, the floor above it is numbered 2, and so on, with the topmost floor numbered 6. G lives on floor number 4. Only two persons live between G and L. Only P lives between G and J. H lives immediately below G. Who lives on floor number 2?",
+      "options": {
+        "A": "K",
+        "B": "P",
+        "C": "L",
+        "D": "G"
+      },
+      "correct_option": "A",
+      "correct_answer": "K",
+      "solution": "Given: G, H, J, K, L, and P live on six different floors of the same building. The lowest floor of the building is numbered 1, the floor above it is numbered 2, and so on, with the topmost floor numbered 6.\n\nG lives on floor number 4.\n\nOnly two persons live between G and L.\n\nOnly P lives between G and J.\n\nH lives immediately below G\n\nThe final arrangement is,\n\n| Floor Number | Person |\n| 6 | J |\n| 5 | P |\n| 4 | G |\n| 3 | H |\n| 2 | K |\n| 1 | L |\n\nThus, K lives on floor number 2.\n\nHence, the correct answer is 'Option 1'."
+    },
+    {
+      "number": 77,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 27,
+      "id": "6a9ede1d4d8c1bb8ea37d453",
+      "passage": "",
+      "question": "Based on English alphabetical order, three of the following four letter-group pairs are similar in a certain way and thus form a group. Which letter-group pair does not belong to that group?\n\n(Note: The mismatched letter-group pair is not based on the number of consonants/vowels or their positions)",
+      "options": {
+        "A": "PT - NR",
+        "B": "RV - PT",
+        "C": "BF - ZD",
+        "D": "LO - IL"
+      },
+      "correct_option": "D",
+      "correct_answer": "LO - IL",
+      "solution": "The logic follows here,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab4e1d485d1d52a42a221a0.png] Option 1) PT - NR\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab4e1d485d1d52a42a221a2.png]\n\nOption 2) RV - PT\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab4e1d585d1d52a42a221b4.png]\n\nOption 3) BF - ZD\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab4e1d585d1d52a42a221b8.png]\n\nOption 4) LO - IL\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab4e1d685d1d52a42a221bc.png]\n\nHence, the letter-group pair that does not belong to the group is LO - IL.\n\nHence, the correct answer is \"Option 4\""
+    },
+    {
+      "number": 78,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 28,
+      "id": "6a9ede20dab090ddf970c3f9",
+      "passage": "",
+      "question": "A question is followed by two statements numbered (I) and (II). You have to decide whether the information given in the statements is sufficient to answer the question or not. Read both statements and select the appropriate answer.\n\nQuestion: M, N, O, P and Q - each scored different marks. Who scored the highest marks?\n\nStatements:\n\n(I) N scored more marks than M and O. M scored more marks than P and Q.\n\n(II) P scored more marks than O. Q scored fewer marks than M.",
+      "options": {
+        "A": "Both statements I and II together (neither statement I alone nor statement II alone) are sufficient to answer the question.",
+        "B": "The data provided in statement II is sufficient to answer the question alone, while the data provided in statement I is not sufficient.",
+        "C": "Both statements I and II together are not sufficient to answer the question.",
+        "D": "The data provided in statement I is sufficient to answer the question alone, while the data provided in statement II is not sufficient."
+      },
+      "correct_option": "D",
+      "correct_answer": "The data provided in statement I is sufficient to answer the question alone, while the data provided in statement II is not sufficient.",
+      "solution": "To determine who scored the highest marks among M, N, O, P, and Q, we need to analyze the given statements individually and then together if necessary.\n\nFrom Statement (I):\n\n1. N scored more marks than M and O → N > M, O\n\n2. M scored more marks than P and Q → M > P, Q\n\nCombining these two pieces of information, we get the following relationship:\n\nN > M > P, Q and N > O\n\nSince N is greater than M, and M is greater than both P and Q, it is clear that N is greater than M, P, and Q. Additionally, the statement explicitly says N is greater than O. Therefore, N has scored more marks than all other four individuals (M, O, P, and Q).\n\nThus, Statement (I) alone is sufficient to identify that N scored the highest marks.\n\nFrom Statement (II):\n\n1. P scored more marks than O → P > O\n\n2. Q scored fewer marks than M → M > Q\n\nThis statement only provides partial comparisons between some individuals. It does not provide any information about N, nor does it establish a relationship between P and M or N. We cannot determine who scored the highest marks from this data.\n\nThus, Statement (II) alone is not sufficient.\n\nConclusion:\n\nThe data provided in Statement (I) is sufficient to answer the question alone, while the data provided in Statement (II) is not sufficient.\n\nHence, the correct answer is \"option 4\""
+    },
+    {
+      "number": 79,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 29,
+      "id": "6a9ede236297e8d56bc88d83",
+      "passage": "",
+      "question": "Seven students, I, J, K, P, Q, R, and Z, are sitting around a circular table facing the center.\n\nP is sitting third to the left of K. Counting from the left of J, there is only one person sitting between R and J. Q is sitting third to the right of Z. Q is sitting as an immediate neighbor to the right of P. I is not an immediate neighbor of P.\n\nWho is sitting third to the left of R?",
+      "options": {
+        "A": "J",
+        "B": "P",
+        "C": "Q",
+        "D": "I"
+      },
+      "correct_option": "C",
+      "correct_answer": "Q",
+      "solution": "<!-- Step 1 -->\nGiven: Seven students, I, J, K, P, Q, R, and Z, are sitting around a circular table facing the center.\n\nP is sitting third to the left of K.\n\nCounting from the left of J, there is only one person sitting between R and J.\n\nQ is sitting third to the right of Z.\n\nQ is sitting as an immediate neighbor to the right of P.\n\nI is not an immediate neighbor of P.\n\nThe Final Arrangement is,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab4e504f887d5e432300186.png]\n\nTherefore, Q is sitting third to the left of R.\n\nHence, the correct answer is Option 3."
+    },
+    {
+      "number": 80,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 30,
+      "id": "6a9ede27a26d5caef4e0705b",
+      "passage": "",
+      "question": "If '+' and '-' are interchanged and '×' and '÷' are interchanged, then what will come in place of '?' in the following equation?\n\n259 ÷ 66 × 462 - 483 + 321 = ?",
+      "options": {
+        "A": "199",
+        "B": "119",
+        "C": "209",
+        "D": "919"
+      },
+      "correct_option": "A",
+      "correct_answer": "199",
+      "solution": "The logic follows here\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab4e5d9787d6de69826c75b.png] Given Interchanges:\n\n| Original Sign | New Sign |\n| + | − |\n| × | ÷ |\n\nOriginal Equation:259 ÷ 66 × 462 − 483 + 321 = ?\n\nEquation after interchanging the signs and using BODMAS:\n\n259 × 66 ÷ 462 + 483 − 321 = ?\n\n= 259 × (1/7) + 483 − 321\n\n= 37 + 483 − 321\n\n= 520 − 321\n\n= 199\n\nHence, the correct answer is \"option 1\""
+    },
+    {
+      "number": 81,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 1,
+      "id": "6a9ede2a84cd2904540a91e0",
+      "passage": "",
+      "question": "In April 2026, which of the following national parks recorded the first-ever birth of cheetah cubs in a completely open natural environment?",
+      "options": {
+        "A": "Pench National Park",
+        "B": "Kuno National Park",
+        "C": "Kanha National Park",
+        "D": "Bandhavgarh National Park"
+      },
+      "correct_option": "B",
+      "correct_answer": "Kuno National Park",
+      "solution": "The correct answer is Kuno National Park.\n\n📌 📌 Key Points\n\nIn April 2026, a significant milestone in wildlife conservation was achieved when cheetah cubs were born in a completely open natural environment for the first time at Kuno National Park, Madhya Pradesh.\n\nThis event marks a critical success for Project Cheetah, the world's first intercontinental large wild carnivore translocation project, which aimed to reintroduce cheetahs to India after they were declared extinct in the country in 1952.\n\nUnlike previous births that occurred within protected enclosures or bomas, these cubs were born to a female cheetah that had been successfully acclimatized and released into the free-ranging wild areas of the park.\n\nThe birth signifies that the translocated cheetahs from Namibia and South Africa have successfully adapted to the Indian ecosystem, including its prey base, climate, and territorial dynamics.\n\nKuno National Park was selected as the primary site for reintroduction due to its suitable grassland-woodland habitat and the absence of human settlements within the core area.\n\n📌 📌 Additional Information\n\nPench National Park:\n\nLocated on the border of Madhya Pradesh and Maharashtra, it is famous for inspiring Rudyard Kipling's The Jungle Book.\n\nIt is primarily known for its high density of Royal Bengal Tigers and leopards, but it is not a site for the cheetah reintroduction program.\n\nKanha National Park:\n\nThe largest national park in Madhya Pradesh, renowned for saving the Barasingha (Swamp Deer) from extinction.\n\nWhile it offers a diverse ecosystem, the current phase of Project Cheetah is concentrated in the Sheopur district's Kuno region.\n\nBandhavgarh National Park:\n\nKnown for having one of the highest densities of Bengal Tigers in the world and its historical significance related to the White Tiger.\n\nIt consists of steep ridges and dense forests, which differ from the open savanna-like grasslands preferred for cheetah habitats."
+    },
+    {
+      "number": 82,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 2,
+      "id": "6a9ede2d292eeb5cd95e2108",
+      "passage": "",
+      "question": "In February 2026, which Prime Minister achieved a historic third consecutive general election victory in Barbados, granting the Barbados Labour Party (BLP) another parliamentary majority?",
+      "options": {
+        "A": "Sandra Mason",
+        "B": "Mia Amor Mottley",
+        "C": "Ralph Thorne",
+        "D": "Freundel Stuart"
+      },
+      "correct_option": "B",
+      "correct_answer": "Mia Amor Mottley",
+      "solution": "The correct answer is Mia Amor Mottley.\n\n📌 📌 Key Points\n\nIn February 2026, Mia Amor Mottley secured a historic third consecutive term as the Prime Minister of Barbados, leading the Barbados Labour Party (BLP) to a decisive victory.\n\nThe Barbados Labour Party (BLP) maintained its dominance in the House of Assembly, securing a significant parliamentary majority that reflects continued public support for Mottley's administration.\n\nMottley first made history in 2018 by becoming the first female Prime Minister of Barbados and subsequently led the nation through its transition to a Republic in November 2021.\n\nHer leadership has been characterized by strong advocacy for climate justice, debt restructuring for developing nations, and the Bridgetown Initiative, which seeks to reform the global financial architecture.\n\nThe 2026 general election victory reinforces her position as a prominent regional leader within CARICOM and a global voice for Small Island Developing States (SIDS).\n\n📌 📌 Additional Information\n\nSandra Mason:\n\nShe serves as the first President of Barbados, a largely ceremonial role assumed after the country removed the British monarch as head of state.\n\nShe was previously the Governor-General before the transition to a republican status.\n\nRalph Thorne:\n\nHe is a prominent political figure in Barbados who has served as the Leader of the Opposition.\n\nHe crossed the floor from the BLP to lead the opposition, challenging the Mottley administration's policies in parliament.\n\nFreundel Stuart:\n\nHe served as the 7th Prime Minister of Barbados from 2010 to 2018.\n\nHe represented the Democratic Labour Party (DLP) and left office following a total electoral defeat where his party lost all seats to the BLP."
+    },
+    {
+      "number": 83,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 3,
+      "id": "6a9ede30ba8a037a5d9f680f",
+      "passage": "",
+      "question": "Under the National Anti-Doping (Amendment) Bill, 2025, which authority has been designated to implement anti-doping rules in India?",
+      "options": {
+        "A": "Sports Authority of India",
+        "B": "Sports Council of India",
+        "C": "National Anti-Doping Agency",
+        "D": "Anti-Doping Council of India"
+      },
+      "correct_option": "C",
+      "correct_answer": "National Anti-Doping Agency",
+      "solution": "The correct answer is National Anti-Doping Agency.\n\n📌 📌 Key Points\n\nThe National Anti-Doping (Amendment) Bill, 2025, reinforces the statutory framework for the National Anti-Doping Agency (NADA) to function as the primary body responsible for promoting, coordinating, and monitoring the anti-doping program in sports in India.\n\nThe primary objective of the legislation is to provide a legal framework for the operation of NADA and the National Dope Testing Laboratory (NDTL), ensuring compliance with the World Anti-Doping Agency (WADA) code.\n\nUnder this Act, NADA is empowered to conduct sample collection, testing, and investigation of doping violations across all recognized sports federations in the country.\n\nThe bill also facilitates the establishment of the National Board for Anti-Doping in Sports, which oversees the activities of NADA and ensures the integrity of sports through clean competition.\n\nThe National Anti-Doping Agency operates under the Ministry of Youth Affairs and Sports and is tasked with implementing anti-doping rules, raising awareness, and educating athletes about prohibited substances.\n\n📌 📌 Additional Information\n\nNational Anti-Doping Agency (NADA):\n\nEstablished: It was originally registered as a society in 2005 before receiving formal statutory status through the National Anti-Doping Act.\n\nHeadquarters: Located in New Delhi.\n\nCore Functions: Planning and implementing Registered Testing Pools (RTP), managing Therapeutic Use Exemptions (TUE), and prosecuting Anti-Doping Rule Violations (ADRV).\n\nMotto: The agency works towards the vision of 'Play Fair' to maintain the spirit of sportsmanship.\n\nSports Authority of India (SAI):\n\nIt is the apex national sports body of India, established in 1984, primarily focused on talent identification and infrastructure development rather than anti-doping enforcement.\n\nNational Dope Testing Laboratory (NDTL):\n\nAn ISO/IEC 17025 accredited laboratory responsible for the scientific analysis of samples collected by NADA."
+    },
+    {
+      "number": 84,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 4,
+      "id": "6a9ede3484cd2904540a9239",
+      "passage": "",
+      "question": "As appreciated by Prataprao Jadhav, which approach to healthcare was focused on being strengthened in the Union Budget 2026?",
+      "options": {
+        "A": "Emergency Healthcare",
+        "B": "Veterinary Healthcare",
+        "C": "Holistic Healthcare",
+        "D": "Military Healthcare"
+      },
+      "correct_option": "C",
+      "correct_answer": "Holistic Healthcare",
+      "solution": "The correct answer is Holistic Healthcare.\n\n📌 📌 Key Points\n\nThe Union Budget 2026 emphasized a paradigm shift in the medical sector by prioritizing Holistic Healthcare, which integrates traditional medicine with modern scientific practices.\n\nPrataprao Jadhav, the Union Minister of State (Independent Charge) for Ministry of Ayush and Minister of State in the Ministry of Health and Family Welfare, lauded the budget for its visionary approach toward comprehensive wellness.\n\nThe focus on Holistic Healthcare aims to strengthen the Ayush sector (Ayurveda, Yoga and Naturopathy, Unani, Siddha, and Homoeopathy) alongside allopathic medicine to ensure preventive, promotive, and curative health services.\n\nThe budget allocated significant resources to enhance the infrastructure of Ayush Health and Wellness Centres (AHWCs) across the country to make integrative medicine accessible to the grassroots level.\n\nThis approach is designed to reduce the disease burden by focusing on lifestyle management and preventive care, which are core tenets of the holistic model appreciated by the leadership.\n\n📌 📌 Additional Information\n\nMinistry of Ayush:\n\nThe ministry focuses on developing education, research, and propagation of indigenous alternative medicine systems in India.\n\nUnder the National Ayush Mission (NAM), the government is working to provide cost-effective Ayush services through a strengthened institutional framework.\n\nIntegrative Medicine:\n\nIt refers to the co-location of Ayush facilities at Primary Health Centres (PHCs), Community Health Centres (CHCs), and District Hospitals (DHs).\n\nThe Union Budget 2026 specifically targeted the scaling of evidence-based traditional medicine to gain global recognition for Indian healthcare systems.\n\nPrataprao Jadhav:\n\nAs a key figure in the health ministry, he has been instrumental in advocating for the One Health approach and the global promotion of Ayurveda."
+    },
+    {
+      "number": 85,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 5,
+      "id": "6a9ede3784cd2904540a927d",
+      "passage": "",
+      "question": "During the inauguration of integrated sports infrastructure facilities in May 2026 by Union Sports Minister Dr. Mansukh Mandaviya, which center was notified by the ministry as the 'Nodal Center for Para Sports'?",
+      "options": {
+        "A": "Lakshmibai National Institute of Physical Education, Gwalior",
+        "B": "Indira Gandhi Stadium, New Delhi",
+        "C": "Netaji Subhas National Institute of Sports, Patiala",
+        "D": "Sports Authority of India National Centre of Excellence (SAI NCoE), Gandhinagar"
+      },
+      "correct_option": "D",
+      "correct_answer": "Sports Authority of India National Centre of Excellence (SAI NCoE), Gandhinagar",
+      "solution": "The correct answer is Sports Authority of India National Centre of Excellence (SAI NCoE), Gandhinagar.\n\n📌 📌 Key Points\n\nIn May 2026, the Union Minister for Youth Affairs and Sports, Dr. Mansukh Mandaviya, inaugurated several integrated sports infrastructure facilities aimed at enhancing India's performance in international sporting events.\n\nDuring this event, the Sports Authority of India National Centre of Excellence (SAI NCoE) located in Gandhinagar, Gujarat, was officially notified as the 'Nodal Center for Para Sports' in India.\n\nThe designation of SAI NCoE Gandhinagar as a nodal center is a strategic move to provide specialized training, world-class coaching, and advanced sports science support specifically tailored for Para-athletes.\n\nThe facility is equipped with barrier-free infrastructure and state-of-the-art equipment to cater to various disciplines including Para-Athletics, Para-Powerlifting, Para-Badminton, and Para-Swimming.\n\nThis initiative aligns with the government's vision to make India a global sporting powerhouse by ensuring inclusivity and providing equal opportunities for athletes with disabilities to excel at the Paralympics and other global stages.\n\n📌 📌 Additional Information\n\nSports Authority of India (SAI):\n\nEstablished in 1984, it is the apex national sports body of India, working under the Ministry of Youth Affairs and Sports.\n\nIt manages various National Centres of Excellence (NCoE) across the country to scout and nurture talent for the Olympics and Asian Games.\n\nPara Sports Infrastructure:\n\nThe Khelo India scheme has been expanded to include a dedicated vertical for Para Sports, ensuring financial assistance and scholarship support to talented differently-abled athletes.\n\nThe Target Olympic Podium Scheme (TOPS) also includes a significant number of Para-athletes to provide them with customized training and international exposure.\n\nOther Institutions:\n\nNetaji Subhas National Institute of Sports (NSNIS), Patiala: Known as the Mecca of Indian Sports, it is Asia's largest sports institute primarily focused on academic courses in sports coaching.\n\nLakshmibai National Institute of Physical Education (LNIPE), Gwalior: A premier institute dedicated to Physical Education and research, established in 1957."
+    },
+    {
+      "number": 86,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 6,
+      "id": "6a9ede3a0931f19b221e453c",
+      "passage": "",
+      "question": "According to the Economic Survey 2025-26 presented in Parliament, India has improved its ranking in the Global Innovation Index (GII) 2025, rising from 66th place in 2019 to which position — making it first among lower-middle-income economies and first in Central and Southern Asia?",
+      "options": {
+        "A": "38th",
+        "B": "42nd",
+        "C": "45th",
+        "D": "40th"
+      },
+      "correct_option": "A",
+      "correct_answer": "38th",
+      "solution": "The correct answer is 38th.\n\n📌 📌 Key Points\n\nAs per the Economic Survey 2025-26, India has achieved a significant milestone by securing the 38th rank in the Global Innovation Index (GII) 2025.\n\nThis represents a remarkable leap from the 66th position held in 2019, showcasing India's rapidly evolving innovation ecosystem and technological prowess.\n\nIndia continues to maintain its leadership position by ranking 1st among lower-middle-income economies globally, outperforming peers in resource utilization and innovation output.\n\nThe report highlights that India also retains the 1st rank in the Central and Southern Asia region, a position it has held consistently due to its strengths in ICT services exports, venture capital receipt, and STEM graduates.\n\nThe Global Innovation Index is published annually by the World Intellectual Property Organization (WIPO), assessing the innovation capacity and performance of approximately 130+ economies.\n\n📌 📌 Additional Information\n\nDrivers of India's Innovation Growth:\n\nDigital Public Infrastructure (DPI): The widespread adoption of India Stack, including UPI and Aadhaar, has provided a foundation for scalable digital innovations.\n\nStartup Ecosystem: India is home to the world's third-largest startup ecosystem, with a significant surge in Unicorns across sectors like FinTech, EdTech, and HealthTech.\n\nR&D Expenditure: There has been a concerted effort to increase Gross Expenditure on R&D (GERD), with growing contributions from the private sector alongside government initiatives like Atmanirbhar Bharat.\n\nKnowledge Capital: India ranks highly in indicators such as science and engineering graduates and the quality of its universities (e.g., IITs and IISc).\n\nGlobal Innovation Index (GII) Framework:\n\nThe index is calculated based on two sub-indices: the Innovation Input Sub-Index (institutions, human capital, infrastructure) and the Innovation Output Sub-Index (knowledge, technology, and creative outputs).\n\nIndia's performance is particularly strong in Innovation Outputs, where it often ranks higher than its overall GII rank, indicating high efficiency in converting innovation inputs into tangible results."
+    },
+    {
+      "number": 87,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 7,
+      "id": "6a9ede3e8c9cc2f3ad4abda5",
+      "passage": "",
+      "question": "In May 2026, the Railway Protection Force highlighted its humanitarian initiative aimed at assisting pregnant women who unexpectedly go into labor during train journeys. Under which operation is this assistance provided?",
+      "options": {
+        "A": "Operation Suraksha",
+        "B": "Operation Matrushakti",
+        "C": "Operation Jeevan Raksha",
+        "D": "Operation Nanhe Farishte"
+      },
+      "correct_option": "B",
+      "correct_answer": "Operation Matrushakti",
+      "solution": "The correct answer is Operation Matrushakti.\n\n📌 📌 Key Points\n\nThe Railway Protection Force (RPF) has been at the forefront of providing humanitarian assistance to passengers through various dedicated operations, with Operation Matrushakti specifically focusing on pregnant women.\n\nUnder Operation Matrushakti, RPF personnel, especially lady constables, provide critical assistance to expectant mothers who go into labor unexpectedly during their train journey.\n\nIn May 2026, the RPF reported a significant number of successful interventions where personnel assisted in childbirth either on trains or within railway station premises, ensuring the safety of both the mother and the newborn.\n\nThe initiative involves coordinating with railway medical authorities and local hospitals to provide immediate medical attention and ensuring a sanitized environment for emergency deliveries.\n\nThis operation highlights the humanitarian face of the RPF, moving beyond its core mandate of protecting railway property and ensuring passenger security.\n\n📌 📌 Additional Information\n\nOperation Nanhe Farishte:\n\nThis is a dedicated drive by the RPF to identify and rescue children who are lost, abandoned, or trafficked and found at railway stations or on trains.\n\nIt involves reuniting these children with their families with the help of Child Welfare Committees (CWC) and NGOs.\n\nOperation Jeevan Raksha:\n\nThis operation focuses on the swift action taken by RPF personnel to save the lives of passengers who fall while boarding or deboarding moving trains or attempt suicide on railway tracks.\n\nRPF personnel are often recognized for their bravery and alertness in preventing fatal accidents on platforms.\n\nOperation Amanat:\n\nUnder this initiative, the RPF helps passengers track and retrieve their lost luggage or belongings.\n\nThe details of recovered items are uploaded on the official Zonal Railway websites to facilitate easy identification by the owners.\n\nOperation AAHT:\n\nA specialized operation launched to curb human trafficking, particularly of women and children, through the vast railway network by deploying Special Teams on long-distance trains."
+    },
+    {
+      "number": 88,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 8,
+      "id": "6a9ede41336149ffd9a18d84",
+      "passage": "",
+      "question": "Where was the India Pharma 2026 conference held?",
+      "options": {
+        "A": "New Delhi",
+        "B": "Chennai",
+        "C": "Hyderabad",
+        "D": "Jaipur"
+      },
+      "correct_option": "A",
+      "correct_answer": "New Delhi",
+      "solution": "The correct answer is New Delhi.\n\n📌 📌 Key Points\n\nThe India Pharma 2026 conference, a premier event for the pharmaceutical sector, was organized in New Delhi to discuss the future roadmap of the Indian drug industry.\n\nThe event was organized by the Department of Pharmaceuticals, Ministry of Chemicals and Fertilizers, in collaboration with the Federation of Indian Chambers of Commerce and Industry (FICCI).\n\nThe primary objective of the 2026 edition was to position India as the Global Manufacturing Hub for quality medicines and to promote the Make in India initiative in the healthcare sector.\n\nThe conference focused on Digital Transformation, Sustainable Manufacturing, and the implementation of Industry 4.0 technologies in pharmaceutical production.\n\nKey stakeholders, including global CEOs, policymakers, and researchers, gathered at the Bharat Mandapam or similar high-profile venues in the capital to deliberate on Regulatory Reforms and Research and Development (R&D) incentives.\n\n📌 📌 Additional Information\n\nIndian Pharmaceutical Industry:\n\nIndia is often referred to as the Pharmacy of the World due to its massive production capacity for Generic Medicines.\n\nThe sector contributes significantly to India's GDP and accounts for a major share of the global supply of Vaccines.\n\nThe Production Linked Incentive (PLI) Scheme has been a cornerstone in reducing dependency on Active Pharmaceutical Ingredients (APIs) and Key Starting Materials (KSMs).\n\nThe 2026 conference emphasized the Pharma-MedTech sector's growth, aiming to reach a market valuation of 130 billion USD by 2030."
+    },
+    {
+      "number": 89,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 9,
+      "id": "6a9ede442e377240006517d5",
+      "passage": "",
+      "question": "Thiru C. Joseph Vijay, who was sworn in as the Chief Minister of Tamil Nadu in 2026, was known for his career in which field before entering politics?",
+      "options": {
+        "A": "Film Acting",
+        "B": "Scientific Research",
+        "C": "Sports Coaching",
+        "D": "Law Practice"
+      },
+      "correct_option": "A",
+      "correct_answer": "Film Acting",
+      "solution": "The correct answer is Film Acting.\n\n📌 📌 Key Points\n\nThiru C. Joseph Vijay, popularly known as Thalapathy Vijay, transitioned from a highly successful career in Film Acting to full-time politics.\n\nIn early 2024, he officially launched his political party, Tamilaga Vettri Kazhagam (TVK), signaling his intent to contest the 2026 Tamil Nadu Assembly Elections.\n\nFollowing the 2026 Assembly Elections, his party emerged as a significant political force, leading to his appointment and swearing-in as the Chief Minister of Tamil Nadu.\n\nHis entry into politics follows a long-standing tradition in Tamil Nadu where iconic figures from the Tamil film industry (Kollywood), such as M.G. Ramachandran and J. Jayalalithaa, have successfully transitioned to the role of Chief Minister.\n\n📌 📌 Additional Information\n\nCareer in Cinema:\n\nVijay began his career as a child artist and later debuted as a lead actor in the 1992 film Naalaiya Theerpu.\n\nOver three decades, he acted in 68 films, becoming one of the highest-paid actors in India and a massive cultural icon with a dedicated fan base organized under the Vijay Makkal Iyakkam (VMI).\n\nHis films often carried social messages and addressed systemic corruption, which laid the groundwork for his political ideology.\n\nPolitical Transition:\n\nThe formation of Tamilaga Vettri Kazhagam in February 2024 marked his formal exit from the film industry to focus entirely on public service and state administration.\n\nHis political platform emphasizes social justice, secularism, and administrative transparency in Tamil Nadu."
+    },
+    {
+      "number": 90,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 10,
+      "id": "6a9ede47956bb461ca3ed61e",
+      "passage": "",
+      "question": "The Union Budget 2026-27 introduced a new comprehensive framework to upgrade the erstwhile Khelo India program. What is the name of this new multi-dimensional mission?",
+      "options": {
+        "A": "Khelo India Mission",
+        "B": "Bharat Sports Excellence Program",
+        "C": "Target Olympic Podium Scheme (TOPS) 2.0",
+        "D": "National Sports Development Framework"
+      },
+      "correct_option": "A",
+      "correct_answer": "Khelo India Mission",
+      "solution": "The correct answer is Khelo India Mission.\n\n📌 📌 Key Points\n\nIn the Union Budget 2026-27, the Government of India announced the transition of the existing Khelo India - National Programme for Development of Sports into a more robust and comprehensive framework titled the Khelo India Mission.\n\nThe Khelo India Mission is designed as a multi-dimensional initiative aimed at achieving global excellence in sports by integrating grassroots talent identification with high-performance training environments.\n\nA significant budgetary allocation was made to support the five pillars of the mission: Talent Identification, Infrastructure Development, Sports for Women, Support to National/Regional/State Sports Academies, and Physical Fitness of School Children.\n\nThe mission aims to streamline the sports ecosystem in India by merging various sub-schemes under a single umbrella to ensure better resource utilization and accountability.\n\nThe transition signifies a shift from a programmatic approach to a mission-mode approach, focusing on India's long-term goal of finishing in the top 10 of the Olympic medal tally by 2036 and 2047.\n\n📌 📌 Additional Information\n\nEvolution of Sports Schemes:\n\nThe original Khelo India scheme was launched in 2017-18 by merging the Rajiv Gandhi Khel Abhiyan, Urban Sports Infrastructure Scheme, and National Sports Talent Search Scheme.\n\nThe Ministry of Youth Affairs and Sports serves as the nodal ministry for the implementation of the Khelo India Mission.\n\nThe Target Olympic Podium Scheme (TOPS) remains a specialized vertical within the broader sports framework, specifically focusing on elite athletes who have the potential to win medals at the Olympics and Paralympics.\n\nThe National Sports Development Fund (NSDF) continues to act as a vehicle for Corporate Social Responsibility (CSR) contributions to support the objectives of the new mission.\n\nThe Khelo India Youth Games, University Games, and Winter Games will now be organized under the administrative oversight of the Khelo India Mission."
+    },
+    {
+      "number": 91,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 11,
+      "id": "6a9ede4a68fc9897c2b828ae",
+      "passage": "",
+      "question": "In Da Nang, Vietnam, in 2026, in which championship did Indian wrestlers win two gold, two silver, and one bronze medal in the men's freestyle category?",
+      "options": {
+        "A": "World Under-23 Wrestling Championships",
+        "B": "Commonwealth Wrestling Championships",
+        "C": "Asian Wrestling Championships",
+        "D": "Asian Under-23 Wrestling Championships"
+      },
+      "correct_option": "D",
+      "correct_answer": "Asian Under-23 Wrestling Championships",
+      "solution": "The correct answer is Asian Under-23 Wrestling Championships.\n\n📌 📌 Key Points\n\nThe Asian Under-23 Wrestling Championships 2026 was held in Da Nang, Vietnam, where Indian wrestlers showcased an exceptional performance in the men's freestyle category.\n\nIn this prestigious continental event, the Indian men's freestyle team secured a total of five medals, consisting of two gold, two silver, and one bronze medal.\n\nThe gold medals were clinched by Abhimanyu in the 70 kg category and Jointy Kumar in the 92 kg category, demonstrating India's dominance in the middleweight divisions.\n\nThe silver medals were earned by Shubham (57 kg) and Kartik (125 kg), while the bronze medal was secured by Sagar in the 74 kg weight class.\n\nThis performance significantly contributed to India finishing high in the overall team rankings for the freestyle discipline during the 2026 edition of the championships.\n\n📌 📌 Additional Information\n\nAsian Under-23 Wrestling Championships:\n\nIt is an annual event organized by United World Wrestling (UWW) Asia to provide a platform for emerging wrestlers between the ages of 18 and 23.\n\nThe 2026 edition in Vietnam marked a significant milestone for the Wrestling Federation of India (WFI) in identifying talent for the upcoming Olympic cycle.\n\nThe competition includes three primary disciplines: Men's Freestyle, Greco-Roman, and Women's Wrestling.\n\nOther Championships:\n\nWorld Under-23 Wrestling Championships: A global event featuring top wrestlers from all continents, usually held later in the calendar year.\n\nAsian Wrestling Championships: The senior-level continental tournament which features established Olympians and world medalists.\n\nCommonwealth Wrestling Championships: A competition restricted to member nations of the Commonwealth, focusing on freestyle and Greco-Roman styles."
+    },
+    {
+      "number": 92,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 12,
+      "id": "6a9ede4d298b69e7c2e974ba",
+      "passage": "",
+      "question": "In January 2026, which supercomputing facility was launched at IIT Madras by Mr. S. Krishnan, Secretary, Ministry of Electronics and Information Technology (MeitY)?",
+      "options": {
+        "A": "PARAM Ganga Supercomputing Facility",
+        "B": "PARAM Siddhi Supercomputer",
+        "C": "PARAM Yuva Supercomputer",
+        "D": "Param Shakti Supercomputing Facility"
+      },
+      "correct_option": "D",
+      "correct_answer": "Param Shakti Supercomputing Facility",
+      "solution": "The correct answer is Param Shakti Supercomputing Facility.\n\n📌 📌 Key Points\n\nIn January 2026, the Param Shakti Supercomputing Facility was officially inaugurated at the Indian Institute of Technology (IIT) Madras.\n\nThe facility was launched by Mr. S. Krishnan, the Secretary of the Ministry of Electronics and Information Technology (MeitY), marking a significant milestone in India's high-performance computing capabilities.\n\nThis initiative is part of the National Supercomputing Mission (NSM), which is jointly steered by MeitY and the Department of Science and Technology (DST).\n\nThe Param Shakti system is designed to provide advanced computational power to researchers, faculty, and students at IIT Madras and across the nation to solve complex problems in Artificial Intelligence (AI), Climate Modeling, and Drug Discovery.\n\nThe deployment of this facility at IIT Madras aims to strengthen the indigenous development of hardware and software components under the Atmanirbhar Bharat vision.\n\n📌 📌 Additional Information\n\nNational Supercomputing Mission (NSM):\n\nLaunched to enhance the research capacity and capability in the country by connecting them to form a Supercomputing Grid over the National Knowledge Network (NKN).\n\nThe mission is implemented by the Centre for Development of Advanced Computing (C-DAC) and the Indian Institute of Science (IISc).\n\nOther PARAM Series Supercomputers:\n\nPARAM Ganga: Established at IIT Roorkee with a supercomputing capacity of 1.66 Petaflops.\n\nPARAM Siddhi-AI: India's fastest AI Supercomputer, ranked globally for its high-performance speed and efficiency, housed at C-DAC Pune.\n\nPARAM Yuva II: An earlier generation supercomputer developed by C-DAC to facilitate multidisciplinary research in science and engineering.\n\nIIT Madras (Indian Institute of Technology Madras):\n\nConsistently ranked as the Top Engineering Institute in India by the NIRF (National Institutional Ranking Framework).\n\nIt hosts various centers of excellence, including the Robert Bosch Centre for Data Science and AI."
+    },
+    {
+      "number": 93,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 13,
+      "id": "6a9ede50d59038e5aae92465",
+      "passage": "",
+      "question": "At which institute was the 3rd International Conference on Non-Linear Dynamics and Applications (ICNDA 2026) held?",
+      "options": {
+        "A": "Sikkim Manipal Institute of Technology",
+        "B": "Indian Institute of Technology Guwahati",
+        "C": "National Institute of Technology Silchar",
+        "D": "Birla Institute of Technology Mesra"
+      },
+      "correct_option": "A",
+      "correct_answer": "Sikkim Manipal Institute of Technology",
+      "solution": "The correct answer is Sikkim Manipal Institute of Technology.\n\n📌 📌 Key Points\n\nThe 3rd International Conference on Non-Linear Dynamics and Applications (ICNDA 2026) was hosted by the Sikkim Manipal Institute of Technology (SMIT), located in Majitar, Sikkim.\n\nThe conference served as a global platform for researchers, scientists, and academicians to discuss recent advancements in Non-Linear Dynamics, Chaos Theory, and their diverse applications in engineering and physical sciences.\n\nThe event featured keynote addresses from eminent scientists and focused on interdisciplinary research involving mathematical modeling and complex systems.\n\nSikkim Manipal Institute of Technology, a constituent college of Sikkim Manipal University, is recognized for its contribution to technical education and research in the North-Eastern region of India.\n\n📌 📌 Additional Information\n\nSikkim Manipal Institute of Technology (SMIT):\n\nEstablished in 1997, it is one of India's premier technological institutes in the private sector.\n\nThe institute is AICTE approved and has been consistently ranked among the top engineering colleges in the Eastern Zone.\n\nIt offers a wide range of undergraduate and postgraduate programs in Engineering, Management, and Computer Applications.\n\nNon-Linear Dynamics (ICNDA):\n\nThe ICNDA series is a significant academic gathering that facilitates the exchange of ideas regarding nonlinear differential equations, bifurcation theory, and solitons.\n\nPrevious editions of the conference have been instrumental in fostering collaborations between Indian researchers and the international scientific community."
+    },
+    {
+      "number": 94,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 14,
+      "id": "6a9ede53a26d5caef4e07327",
+      "passage": "",
+      "question": "In February 2026, Eileen Gu won a silver medal in the big air event at the Winter Olympics. This achievement made her the most decorated woman in the history of which sport?",
+      "options": {
+        "A": "Snowboarding",
+        "B": "Ski Jumping",
+        "C": "Freestyle Skiing",
+        "D": "Alpine Skiing"
+      },
+      "correct_option": "C",
+      "correct_answer": "Freestyle Skiing",
+      "solution": "The correct answer is Freestyle Skiing.\n\n📌 📌 Key Points\n\nEileen Gu, also known by her Chinese name Gu Ailing, solidified her status as a global sporting icon during the 2026 Winter Olympics held in Milan-Cortina.\n\nIn February 2026, she secured a silver medal in the Big Air event, which, added to her previous Olympic tallies, made her the most decorated woman in the history of Freestyle Skiing at the Winter Games.\n\nHer historic achievement surpassed the previous records for total medals won by a female athlete in this specific discipline, showcasing her dominance across multiple sub-disciplines including Halfpipe, Slopestyle, and Big Air.\n\nRepresenting China, Gu has been instrumental in popularizing winter sports globally, particularly within the Freestyle Skiing circuit, through her consistent podium finishes at the X Games, World Championships, and Olympics.\n\n📌 📌 Additional Information\n\nFreestyle Skiing:\n\nIt is a specialized form of skiing that incorporates aerial flips, spins, and acrobatic maneuvers.\n\nThe sport includes several distinct Olympic disciplines: Moguls, Aerials, Ski Cross, Halfpipe, Slopestyle, and Big Air.\n\nBig Air involves skiers launching off a large jump to perform complex tricks in the air, focusing on difficulty, execution, amplitude, and landing.\n\nOther Disciplines:\n\nSnowboarding: While similar in acrobatic nature, it utilizes a single board rather than two skis; stars like Chloe Kim dominate this field.\n\nSki Jumping: A sport where athletes aim to jump the farthest distance after descending from a specially designed ramp, focusing on form and distance rather than freestyle tricks.\n\nAlpine Skiing: Focuses on speed and technical gate navigation down a mountain slope, encompassing events like Downhill, Slalom, and Giant Slalom."
+    },
+    {
+      "number": 95,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 15,
+      "id": "6a9ede58f63843e4ceab603f",
+      "passage": "",
+      "question": "Who was appointed as the Vice Chairman of NITI Aayog in April 2026?",
+      "options": {
+        "A": "Mr. Amitabh Kant",
+        "B": "Dr. Rajiv Kumar",
+        "C": "Mr. Ashok Kumar Lahiri",
+        "D": "Mr. Suman Bery"
+      },
+      "correct_option": "C",
+      "correct_answer": "Mr. Ashok Kumar Lahiri",
+      "solution": "The correct answer is Mr. Ashok Kumar Lahiri.\n\n📌 📌 Key Points\n\nIn a significant administrative reshuffle in April 2026, the Government of India appointed Mr. Ashok Kumar Lahiri as the Vice Chairman of NITI Aayog (National Institution for Transforming India).\n\nMr. Ashok Kumar Lahiri is a renowned economist who has previously served as the Chief Economic Adviser to the Government of India and was a member of the Fifteenth Finance Commission.\n\nThe Vice Chairman of NITI Aayog enjoys the rank of a Cabinet Minister and is responsible for overseeing the policy-making process and fostering cooperative federalism between the Center and the States.\n\nThe appointment was made following the completion of the tenure of the previous incumbent, aimed at bringing fresh economic perspectives to India's premier policy think tank.\n\n📌 📌 Additional Information\n\nNITI Aayog Structure:\n\nChairperson: The Prime Minister of India serves as the ex-officio Chairperson.\n\nVice Chairperson: Appointed by the Prime Minister; the current appointee as of April 2026 is Mr. Ashok Kumar Lahiri.\n\nGoverning Council: Comprises Chief Ministers of all States and Lieutenant Governors of Union Territories.\n\nCEO: A dedicated officer appointed by the Prime Minister for a fixed tenure in the rank of Secretary to the Government of India.\n\nHistorical Context of Options:\n\nMr. Amitabh Kant: Served as the CEO of NITI Aayog for a significant period and later became India's G20 Sherpa.\n\nDr. Rajiv Kumar: Served as the Vice Chairman of NITI Aayog from 2017 until his resignation in 2022.\n\nMr. Suman Bery: An experienced economist who took over as Vice Chairman in May 2022, preceding the 2026 appointment."
+    },
+    {
+      "number": 96,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 16,
+      "id": "6a9ede5b84cd2904540a94a3",
+      "passage": "",
+      "question": "In which of the following categories was Shri Kallipatti Ramasamy Palaniswami, who received the Padma Bhushan in May 2026, honored?",
+      "options": {
+        "A": "Literature and Education",
+        "B": "Medicine",
+        "C": "Social Work",
+        "D": "Science and Engineering"
+      },
+      "correct_option": "B",
+      "correct_answer": "Medicine",
+      "solution": "The correct answer is Medicine.\n\n📌 📌 Key Points\n\nShri Kallipatti Ramasamy Palaniswami, a distinguished professional in the healthcare sector, was conferred with the Padma Bhushan in May 2026 for his exceptional contributions to the field of Medicine.\n\nHe is widely recognized for his pioneering work in Gastroenterology and his leadership in establishing world-class medical infrastructure in Tamil Nadu, specifically through the Kovai Medical Center and Hospital (KMCH).\n\nHis efforts have significantly advanced interventional radiology and multi-organ transplantation protocols in India, making high-end medical care accessible to a larger population.\n\nThe Padma Bhushan is the third-highest civilian award in the Republic of India, awarded for distinguished service of a high order to the nation in various disciplines.\n\n📌 📌 Additional Information\n\nPadma Awards Categories:\n\nLiterature and Education: This category honors individuals who have made significant contributions to journalism, teaching, book authorship, and linguistic research.\n\nSocial Work: This field recognizes service to society through charitable activities, community projects, and humanitarian aid.\n\nScience and Engineering: This category is reserved for breakthroughs in space research, nuclear physics, information technology, and innovative engineering solutions.\n\nSelection Process: The Padma Awards Committee, constituted by the Prime Minister every year, receives nominations from various state governments and individuals. The awards are formally presented by the President of India at Rashtrapati Bhavan."
+    },
+    {
+      "number": 97,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 17,
+      "id": "6a9ede5ed015f3173c4f9b91",
+      "passage": "",
+      "question": "During the severe heatwave conditions reported in the year 2026, 95 out of the world's 100 hottest cities were in India, highlighting growing concerns about rising temperatures and climate-related risks. This issue is most directly related to which Sustainable Development Goal (SDG) of the United Nations?",
+      "options": {
+        "A": "SDG 6",
+        "B": "SDG 11",
+        "C": "SDG 13",
+        "D": "SDG 15"
+      },
+      "correct_option": "C",
+      "correct_answer": "SDG 13",
+      "solution": "The correct answer is SDG 13.\n\n📌 📌 Key Points\n\nThe report indicating that 95 out of the world's 100 hottest cities were in India during the 2026 heatwave directly underscores the escalating crisis of Global Warming and Climate Change.\n\nSustainable Development Goal 13 (SDG 13) is specifically dedicated to Climate Action, urging nations to take urgent action to combat climate change and its devastating impacts.\n\nThe occurrence of extreme weather events, such as severe heatwaves, is a primary indicator of climate instability, making SDG 13 the most relevant framework for addressing these rising temperatures.\n\nSDG 13 targets include strengthening resilience and adaptive capacity to climate-related hazards and natural disasters in all countries.\n\nThe situation in 2026 highlights the necessity for Climate Mitigation strategies and the integration of climate change measures into national policies, which are core components of SDG 13.\n\n📌 📌 Additional Information\n\nSDG 6: Clean Water and Sanitation\n\nFocuses on ensuring the availability and sustainable management of water and sanitation for all.\n\nWhile heatwaves affect water levels, this goal primarily deals with water quality, access, and hygiene.\n\nSDG 11: Sustainable Cities and Communities\n\nAims to make cities and human settlements inclusive, safe, resilient, and sustainable.\n\nWhile it involves urban planning to mitigate heat islands, the direct phenomenon of rising global temperatures is categorized under climate action.\n\nSDG 15: Life on Land\n\nFocuses on protecting, restoring, and promoting the sustainable use of terrestrial ecosystems.\n\nIt targets deforestation, desertification, and biodiversity loss rather than the atmospheric temperature trends directly.\n\nUnited Nations SDGs:\n\nThe 17 Sustainable Development Goals were adopted by all United Nations Member States in 2015 as part of the 2030 Agenda for Sustainable Development.\n\nIndia is a signatory and tracks its progress through the SDG India Index released by NITI Aayog."
+    },
+    {
+      "number": 98,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 18,
+      "id": "6a9ede61298b69e7c2e9757d",
+      "passage": "",
+      "question": "In May 2026, under which rules did the Department of Consumer Affairs amend the framework to expand the scope of Government Approved Test Centres (GATC) for the verification and re-verification of fuel dispensing systems?",
+      "options": {
+        "A": "Legal Metrology (Packaged Commodities) Rules, 2011",
+        "B": "Legal Metrology (National Standards) Rules, 2011",
+        "C": "Legal Metrology (Government Approved Test Centre) Rules, 2013",
+        "D": "Legal Metrology (General) Rules, 2011"
+      },
+      "correct_option": "C",
+      "correct_answer": "Legal Metrology (Government Approved Test Centre) Rules, 2013",
+      "solution": "The correct answer is Legal Metrology (Government Approved Test Centre) Rules, 2013.\n\n📌 📌 Key Points\n\nIn May 2026, the Department of Consumer Affairs, under the Ministry of Consumer Affairs, Food and Public Distribution, notified significant amendments to the Legal Metrology (Government Approved Test Centre) Rules, 2013.\n\nThe primary objective of this amendment is to enhance the Ease of Doing Business by expanding the scope of Government Approved Test Centres (GATC) to include the verification and re-verification of fuel dispensing systems (petrol/diesel pumps).\n\nPrior to this amendment, the verification of such critical weighing and measuring instruments was largely restricted to State Government legal metrology officers; the new rules allow private and public sector entities to operate as GATCs for these services.\n\nThe amendment introduces a more robust framework for the accreditation and monitoring of these centers to ensure that the accuracy and integrity of fuel dispensers are maintained, protecting consumer interests against short-delivery.\n\nBy decentralizing the verification process, the government aims to reduce the compliance burden on fuel station operators and ensure timely re-verification cycles as mandated under the Legal Metrology Act, 2009.\n\n📌 📌 Additional Information\n\nLegal Metrology (Government Approved Test Centre) Rules, 2013:\n\nThese rules provide the procedure for approval, renewal, and functioning of test centers authorized by the Central Government.\n\nGATCs are responsible for verifying weights and measures to ensure they conform to the National Standards.\n\nThe 2026 amendment specifically targets automated dispensing units, which require sophisticated calibration tools and technical expertise.\n\nOther Related Rules:\n\nLegal Metrology (Packaged Commodities) Rules, 2011: Regulates the declarations (like MRP, net quantity, expiry) to be made on pre-packaged commodities.\n\nLegal Metrology (General) Rules, 2011: Prescribes the specifications of weights and measures, including the errors permissible in various measuring instruments.\n\nLegal Metrology (National Standards) Rules, 2011: Defines the units of weights and measures based on the metric system and establishes the hierarchy of standards from National to Working standards."
+    },
+    {
+      "number": 99,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 19,
+      "id": "6a9ede656c77c225e329d028",
+      "passage": "",
+      "question": "In February 2026, which advanced propulsion technology for long-range missiles did DRDO successfully demonstrate?",
+      "options": {
+        "A": "Cryogenic Propulsion System",
+        "B": "Solid Fuel Ducted Ramjet technology",
+        "C": "Electric Jet Propulsion System",
+        "D": "Nuclear Thermal Engine"
+      },
+      "correct_option": "B",
+      "correct_answer": "Solid Fuel Ducted Ramjet technology",
+      "solution": "The correct answer is Solid Fuel Ducted Ramjet technology.\n\n📌 📌 Key Points\n\nIn February 2026, the Defence Research and Development Organisation (DRDO) achieved a significant milestone by successfully demonstrating the Solid Fuel Ducted Ramjet (SFDR) technology at the Integrated Test Range (ITR) in Chandipur, Odisha.\n\nThe SFDR is a missile propulsion system that utilizes a solid-fueled air-breathing ramjet engine. Unlike conventional solid motors, this technology allows the missile to intercept aerial targets at very long ranges by maintaining high speeds throughout the flight.\n\nThe successful flight test validated all critical components, including the booster motor, the nozzleless booster, and the sustainer engine, ensuring the propulsion system can operate effectively at supersonic speeds.\n\nThis technology is a joint development effort between India and Russia, aimed at powering the next generation of Air-to-Air Missiles (AAMs), providing them with a greater no-escape zone compared to traditional propulsion systems.\n\n📌 📌 Additional Information\n\nTechnical Advantages of SFDR:\n\nAir-Breathing Mechanism: Unlike standard rockets that carry both fuel and oxidizer, the SFDR takes oxygen from the atmosphere during flight, significantly reducing the weight of the missile and increasing the fuel efficiency.\n\nThrust Modulation: The system features a throttleable capability, allowing the missile to adjust its speed during different phases of flight to optimize energy for the terminal interception phase.\n\nStrategic Impact: With the mastery of SFDR technology, India joins an elite group of nations possessing advanced long-range air defense capabilities, reducing dependency on foreign propulsion imports.\n\nOther Propulsion Systems:\n\nCryogenic Propulsion: Primarily used in Space Launch Vehicles (like GSLV) using liquid hydrogen and liquid oxygen at extremely low temperatures; it is not typically used for tactical long-range missiles.\n\nNuclear Thermal Engine: A theoretical or experimental propulsion system using a nuclear reactor to heat propellant; it is not currently deployed for standard DRDO missile demonstrations.\n\nElectric Jet Propulsion: Uses electrical energy to accelerate propellant; while used in satellite station-keeping, it lacks the high thrust required for supersonic missile interceptions."
+    },
+    {
+      "number": 100,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 20,
+      "id": "6a9ede67e3ccc29b2713965b",
+      "passage": "",
+      "question": "Under which article of the Constitution of India did the Supreme Court recognize safe travel on national highways as a fundamental right to life in 2026?",
+      "options": {
+        "A": "Article 19",
+        "B": "Article 14",
+        "C": "Article 32",
+        "D": "Article 21"
+      },
+      "correct_option": "D",
+      "correct_answer": "Article 21",
+      "solution": "The correct answer is Article 21.\n📌 📌 Key Points\n\nThe Supreme Court of India has consistently expanded the scope of Article 21, which guarantees the Protection of Life and Personal Liberty.\n\nIn 2026, the judiciary recognized that safe travel on national highways is an integral component of the Right to Life, as poor road conditions and lack of safety measures directly threaten the physical integrity of citizens.\n\nArticle 21 states that 'No person shall be deprived of his life or personal liberty except according to procedure established by law.' This article is considered the heart of fundamental rights.\n\nThe court emphasized that the state has a constitutional obligation to maintain highways in a condition that ensures the safety and security of commuters, thereby linking infrastructure quality to the fundamental right to live with dignity.\n\n📌 📌 Additional Information\n\nArticle 19:\n\nGuarantees the Right to Freedom, including freedom of speech, expression, and the right to move freely throughout the territory of India.\n\nWhile it covers the freedom of movement, the specific protection of 'life' regarding safety standards is primarily addressed under Article 21.\n\nArticle 14:\n\nEnsures Equality before Law and equal protection of the laws within the territory of India.\n\nIt prohibits arbitrary discrimination by the state but does not specifically define the right to life or safety.\n\nArticle 32:\n\nKnown as the Right to Constitutional Remedies, it allows citizens to move the Supreme Court for the enforcement of fundamental rights.\n\nDr. B.R. Ambedkar described this article as the 'Soul of the Constitution.'\n\nEvolution of Article 21:\n\nOver decades, the Supreme Court has included various rights under Article 21, such as the Right to Clean Environment, Right to Privacy, and Right to Health.\n\nThe inclusion of safe travel is a modern judicial interpretation to ensure the state's accountability in preventing road accidents and fatalities."
+    }
+  ]
+}

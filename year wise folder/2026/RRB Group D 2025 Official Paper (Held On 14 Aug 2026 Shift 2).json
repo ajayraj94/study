@@ -1,0 +1,1713 @@
+{
+  "test_id": "6a9fe265284ac1bcb3bf0a58",
+  "test_title": "RRB Group D 2025 Official Paper (Held On 14 Aug 2026 Shift 2)",
+  "total_questions": 100,
+  "sections": [
+    "General Science",
+    "Mathematics",
+    "General Intelligence & Reasoning",
+    "General Awareness and Current Affairs"
+  ],
+  "questions": [
+    {
+      "number": 1,
+      "section": "General Science",
+      "section_question_number": 1,
+      "id": "6a9ed985da3406b6300b1728",
+      "passage": "",
+      "question": "Among the following, what has a molecular mass of 44 u?",
+      "options": {
+        "A": "H2O",
+        "B": "N2",
+        "C": "NH3",
+        "D": "CO2"
+      },
+      "correct_option": "D",
+      "correct_answer": "CO2",
+      "solution": "CONCEPT:\n\nMolecular Mass\n\nThe molecular mass of a substance is the sum of the atomic masses of all the atoms present in a single molecule of that substance.\n\nIt is expressed in atomic mass units (u).\n\nTo calculate the molecular mass, we multiply the atomic mass of each element by the number of its atoms present in the molecule and then add them together.\n\nEXPLANATION:\n\nWe need to find the molecular mass for the given options using the standard atomic masses:\n\nAtomic mass of Carbon (C) = 12 u\n\nAtomic mass of Oxygen (O) = 16 u\n\nAtomic mass of Hydrogen (H) = 1 u\n\nAtomic mass of Nitrogen (N) = 14 u\n\nCalculating the molecular mass for each option:\n\nH2O: (2 × 1) + 16 = 18 u\n\nN2: 2 × 14 = 28 u\n\nNH3: 14 + (3 × 1) = 17 u\n\nCO2: 12 + (2 × 16) = 12 + 32 = 44 u\n\nThe calculation for Carbon Dioxide (CO2) is as follows:\n\nMass of 1 Carbon atom = 12 u\n\nMass of 2 Oxygen atoms = 2 × 16 u = 32 u\n\nTotal Molecular Mass = 12 u + 32 u = 44 u\n\nTherefore, Carbon Dioxide (CO2) has a molecular mass of 44 u."
+    },
+    {
+      "number": 2,
+      "section": "General Science",
+      "section_question_number": 2,
+      "id": "6a9ed989336149ffd9a13af3",
+      "passage": "",
+      "question": "A velocity-time graph for a body moving with uniform acceleration is a straight line that slopes upwards. What does the area under this line between two time points represent?",
+      "options": {
+        "A": "The average velocity during that time interval",
+        "B": "The acceleration of the body during that time interval",
+        "C": "The displacement of the body during that time interval",
+        "D": "The total change in velocity during that time interval"
+      },
+      "correct_option": "C",
+      "correct_answer": "The displacement of the body during that time interval",
+      "solution": "The correct answer is The displacement of the body during that time interval.\n\n📌 📌 Key Points\n\nIn a velocity-time (v-t) graph, the velocity is plotted on the y-axis and time is plotted on the x-axis.\n\nThe area under the curve (or line) in a velocity-time graph represents the product of velocity and time, which is the displacement of the object.\n\nMathematically, for a small time interval dt, the displacement is ds = v × dt. The total displacement is the integral of velocity over the given time interval, which corresponds to the geometric area.\n\nFor a body moving with uniform acceleration, the graph is a straight line sloping upwards. The area under this line between two time points (t1 and t2) typically forms a trapezium.\n\nThe area of this trapezium gives the magnitude of the net displacement covered by the body during that specific time interval.\n\nWhile the slope of the velocity-time graph represents the acceleration, the area always represents the displacement.\n\n📌 📌 Additional Information\n\nSlope of v-t graph: The gradient or slope of the line indicates the acceleration of the body. A straight line sloping upwards indicates constant positive acceleration.\n\nDistance vs Displacement: If the velocity remains positive, the area represents both distance and displacement. If the graph crosses the time axis, the total area (treating negative areas as positive) represents distance, while the algebraic sum represents displacement.\n\nPosition-Time Graph: In a position-time graph, the slope represents the velocity of the object."
+    },
+    {
+      "number": 3,
+      "section": "General Science",
+      "section_question_number": 3,
+      "id": "6a9ed98e0931f19b221df34a",
+      "passage": "",
+      "question": "A trolley is pulled along a straight track by a constant force of 40 N. If the work done on the trolley is 240 J, what distance does the trolley travel?",
+      "options": {
+        "A": "12 m",
+        "B": "2 m",
+        "C": "4 m",
+        "D": "6 m"
+      },
+      "correct_option": "D",
+      "correct_answer": "6 m",
+      "solution": "Concept:\n\nWork Done: In physics, work is done when a force acts upon an object to cause a displacement.\n\nThe amount of work done is equal to the product of the component of the force in the direction of the displacement and the magnitude of this displacement.\n\nFormula: The mathematical expression for work done is given by:\n\\(W = F \\times d \\times \\cos(\\theta)\\)\n\nWhere:\n\nW is the Work Done (measured in Joules, J).\n\nF is the Force applied (measured in Newtons, N).\n\nd is the Displacement or distance traveled (measured in meters, m).\n\nθ is the angle between the force and the direction of motion.\n\nIn this case, the trolley is pulled along a straight track, implying the force and displacement are in the same direction (θ = 0°), so cos(0°) = 1.\n\nSI Unit: The SI unit of work is the Joule (J), which is equivalent to 1 Newton-meter (N·m).\n\nDimensional Formula: [M1L2T−2].\n\nCalculation:\n\nGiven Data:\n\nForce applied, F = 40 N\n\nWork done, W = 240 J\n\nSolution:\n\nUsing the formula for work done:\n\n\\(W = F \\times d\\)\n\n⇒ 240 = 40 × d\n\n⇒ d = 240 ÷ 40\n\n⇒ d = 6 m\n\nHence, the distance the trolley travels is 6 m."
+    },
+    {
+      "number": 4,
+      "section": "General Science",
+      "section_question_number": 4,
+      "id": "6a9ed992011c821bef1895ae",
+      "passage": "",
+      "question": "Which of the following best describes the power of accommodation of the human eye?",
+      "options": {
+        "A": "The ability of the pupil to change size with light intensity",
+        "B": "The adjustment of eyelid position for better vision",
+        "C": "The movement of the eyeball to follow moving objects",
+        "D": "The ability of the eye lens to change its focal length to focus on objects at different distances"
+      },
+      "correct_option": "D",
+      "correct_answer": "The ability of the eye lens to change its focal length to focus on objects at different distances",
+      "solution": "The correct answer is The ability of the eye lens to change its focal length to focus on objects at different distances.\n\n📌 📌 Key Points\n\nThe power of accommodation is the ability of the eye lens to adjust its focal length so that it can clearly see objects at various distances.\n\nThe eye lens is composed of a fibrous, jelly-like material, and its curvature can be modified to some extent by the ciliary muscles.\n\nWhen the ciliary muscles are relaxed, the lens becomes thin, increasing its focal length, which allows the eye to see distant objects clearly.\n\nWhen the ciliary muscles contract, the eye lens becomes thicker (more convex), decreasing its focal length, which enables the eye to see nearby objects clearly.\n\nThe minimum distance at which objects can be seen most distinctly without strain is called the least distance of distinct vision (about 25 cm for a normal adult eye).\n\nThe far point for a normal human eye is infinity.\n\n📌 📌 Additional Information\n\nPupil size adjustment: This is the process of controlling the amount of light entering the eye, managed by the iris, not the focal length.\n\nCataract: Sometimes, the crystalline lens of people at old age becomes milky and cloudy. This condition is called a cataract, which causes partial or complete loss of vision.\n\nPresbyopia: The power of accommodation of the eye usually decreases with aging. For most people, the near point gradually recedes, making it difficult to see nearby objects comfortably without corrective eyeglasses."
+    },
+    {
+      "number": 5,
+      "section": "General Science",
+      "section_question_number": 5,
+      "id": "6a9ed997eb5f882611a08f19",
+      "passage": "",
+      "question": "A researcher needs to deliver a drug directly to the cells of an organ for rapid effect. Which blood vessel should the delivery target for optimal diffusion to surrounding cells?",
+      "options": {
+        "A": "Arteries due to thick elastic walls",
+        "B": "Capillaries because of their one-cell thick walls",
+        "C": "Veins due to presence of valves",
+        "D": "Veins because they collect blood"
+      },
+      "correct_option": "B",
+      "correct_answer": "Capillaries because of their one-cell thick walls",
+      "solution": "The correct answer is - Capillaries because of their one-cell thick walls\n\n📌 📌 Key Points\n\nCapillaries\n\nCapillaries are the smallest and thinnest blood vessels in the body, connecting arterioles to venules.\n\nTheir walls are composed of a single layer of endothelial cells, making them approximately one-cell thick.\n\nThis extremely thin structure is specifically designed for the optimal diffusion of gases (oxygen and carbon dioxide), nutrients, and drugs between the blood and the surrounding interstitial fluid and cells.\n\nThe slow blood flow within capillaries further facilitates the efficient exchange of substances.\n\n📌 📌 Additional Information\n\nArteries\n\nArteries have thick, elastic walls composed of three layers to withstand high blood pressure from the heart.\n\nBecause of their thickness, they are not suitable for the diffusion of substances to surrounding tissues.\n\nVeins\n\nVeins carry blood back to the heart and have thinner walls than arteries but are still much thicker than capillaries.\n\nThey contain valves to prevent the backflow of blood, but their primary role is transport and collection, not nutrient or drug exchange.\n\nMechanism of Diffusion\n\nDiffusion is the movement of molecules from an area of higher concentration to an area of lower concentration.\n\nThe one-cell thick wall of the capillary minimizes the distance molecules must travel, ensuring a rapid effect for drug delivery."
+    },
+    {
+      "number": 6,
+      "section": "General Science",
+      "section_question_number": 6,
+      "id": "6a9ed99b9bf5d7d6e9141269",
+      "passage": "",
+      "question": "Which of the following structures in throat is responsible for the prevention of collapse of air-passage in human beings?",
+      "options": {
+        "A": "Larynx",
+        "B": "Oesophagus",
+        "C": "Pharynx",
+        "D": "Rings of cartilage"
+      },
+      "correct_option": "D",
+      "correct_answer": "Rings of cartilage",
+      "solution": "The correct answer is - Rings of cartilage\n\n📌 📌 Key Points\n\nRings of cartilage\n\nThe trachea (windpipe) is supported by C-shaped rings of cartilage.\n\nThese rings ensure that the air-passage does not collapse even when there is very little air in it.\n\nThe cartilaginous rings provide structural integrity and flexibility, allowing the throat to stay open during the pressure changes associated with breathing.\n\n📌 📌 Additional Information\n\nLarynx\n\nCommonly known as the voice box, it is involved in breathing, producing sound, and protecting the trachea against food aspiration.\n\nPharynx\n\nA muscular tube that serves as a common passage for both food and air.\n\nOesophagus\n\nAlso known as the food pipe, it carries food from the pharynx to the stomach and is not part of the respiratory air-passage.\n\nTrachea Structure\n\nThe trachea extends from the larynx and divides into two primary bronchi.\n\nThe hyaline cartilage rings are incomplete on the posterior side to allow the oesophagus to expand during swallowing."
+    },
+    {
+      "number": 7,
+      "section": "General Science",
+      "section_question_number": 7,
+      "id": "6a9ed9a056d9ddd4e2604bf6",
+      "passage": "",
+      "question": "In Rutherford’s α-particle scattering experiment, the conclusion that most of the atom is empty space was drawn because:",
+      "options": {
+        "A": "Gold atoms were chemically unstable",
+        "B": "Most α-particles were absorbed by the foil",
+        "C": "Electrons in atoms were electrically neutral",
+        "D": "Only a few α-particles showed deflection"
+      },
+      "correct_option": "D",
+      "correct_answer": "Only a few α-particles showed deflection",
+      "solution": "CONCEPT:\n\nRutherford’s α-particle Scattering Experiment\n\nIn 1911, Ernest Rutherford bombarded a thin gold foil with high-energy alpha-particles (α-particles) to study the structure of the atom.\n\nThe observations from this experiment led to the discovery of the atomic nucleus and provided evidence for the distribution of mass and charge within an atom.\n\nThe experiment relied on the behavior of positively charged α-particles as they interacted with the gold atoms.\n\nEXPLANATION:\n\nRutherford observed three distinct behaviors of the α-particles:\n\nMost of the α-particles passed straight through the gold foil without any deviation. This indicated that most of the space inside the atom is empty.\n\nA small fraction of the α-particles were deflected by small angles.\n\nA very few particles (1 in 20,000) bounced back or were deflected by large angles.\n\nThe conclusion that the atom is mostly empty space is directly supported by the fact that the vast majority of particles encountered no obstacle.\n\nHowever, looking at the provided options to justify the internal structure:\n\nOption 1 and 3 are irrelevant to the scattering patterns observed.\n\nOption 2 is factually incorrect as α-particles were not absorbed.\n\nOption 4 states that only a few alpha-particles showed deflection. By logical inference, if only a very small number of particles were deflected, it necessitates that the deflecting center (the nucleus) occupies a tiny volume, meaning the rest of the atom must be empty space.\n\nTherefore, the observation that deflection was a rare event (only a few showed deflection) serves as the experimental evidence that the positive charge and mass are not spread throughout the atom but concentrated in a minute volume, leaving the rest of the atom empty.\n\nTherefore, the conclusion that most of the atom is empty space was drawn because only a few alpha-particles showed deflection."
+    },
+    {
+      "number": 8,
+      "section": "General Science",
+      "section_question_number": 8,
+      "id": "6a9ed9a4292eeb5cd95dcddf",
+      "passage": "",
+      "question": "When interpreting a velocity–time graph, what physical quantity is represented by the area under the graph during a specific time interval?",
+      "options": {
+        "A": "Distance (or displacement) travelled",
+        "B": "Change in velocity",
+        "C": "Speed of the car",
+        "D": "Acceleration of the car"
+      },
+      "correct_option": "A",
+      "correct_answer": "Distance (or displacement) travelled",
+      "solution": "The correct answer is Distance (or displacement) travelled.\n\n📌 📌 Key Points\n\nA velocity-time graph (v-t graph) represents the change in the velocity of an object with respect to time.\n\nThe area under the curve of a velocity-time graph represents the displacement (or distance if the motion is in a single direction without reversing) of the object.\n\nMathematically, velocity (v) is defined as the rate of change of displacement (s), expressed as \\(v = \\frac{ds}{dt}\\).\n\nBy rearranging the formula, we get \\(ds = v \\cdot dt\\). Integrating both sides over a time interval gives the total displacement: \\(s = \\int v \\, dt\\).\n\nIn graphical terms, the integral \\(\\int v \\, dt\\) corresponds exactly to the geometric area bounded by the velocity curve and the time axis.\n\nIf the velocity is constant, the area is a rectangle (velocity × time); if the acceleration is constant, the area typically forms a trapezium or a triangle.\n\n📌 📌 Additional Information\n\nSlope of the graph: The slope (gradient) of a velocity-time graph represents the acceleration of the object.\n\nDisplacement vs. Distance: The area above the time axis is considered positive displacement, while the area below the time axis is considered negative displacement. The net displacement is the algebraic sum of these areas, whereas the total distance is the sum of the absolute values of these areas.\n\nUniform Motion: For an object in uniform motion, the velocity-time graph is a straight line parallel to the time axis.\n\nUniform Acceleration: For an object with constant acceleration, the velocity-time graph is a straight line with a constant slope."
+    },
+    {
+      "number": 9,
+      "section": "General Science",
+      "section_question_number": 9,
+      "id": "6a9ed9a9e3ccc29b2713476c",
+      "passage": "",
+      "question": "A student places a compass near a straight, current-carrying conductor and observes the needle deflect. What does this observation indicate about the region around the conductor?",
+      "options": {
+        "A": "The region becomes gravitationally active",
+        "B": "Heat is produced around the conductor",
+        "C": "An electric field is generated around the conductor",
+        "D": "There is a magnetic field present around the conductor"
+      },
+      "correct_option": "D",
+      "correct_answer": "There is a magnetic field present around the conductor",
+      "solution": "The correct answer is Option 4 (There is a magnetic field present around the conductor).\n\n📌 📌 Key Points\n\nThe deflection of a magnetic compass needle indicates the presence of a magnetic field in its vicinity, as the needle itself is a small bar magnet.\n\nIn 1820, Hans Christian Oersted discovered that a current-carrying conductor produces a magnetic field around it, a phenomenon known as the Magnetic Effect of Electric Current.\n\nWhen electric current flows through a straight conductor, it creates concentric magnetic field lines centered on the wire.\n\nThe deflection occurs because the magnetic field produced by the current exerts a magnetic force on the poles of the compass needle.\n\nThe direction of this magnetic field can be determined using the Right-Hand Thumb Rule, where the thumb points in the direction of the current and the fingers wrap in the direction of the field.\n\nIf the current is increased or the compass is moved closer to the conductor, the deflection of the needle increases, indicating a stronger magnetic field.\n\n📌 📌 Additional Information\n\nGravitational effects are related to mass and are negligible at the scale of a laboratory wire experiment; hence, Option 1 is incorrect.\n\nWhile heat is produced due to resistance (Joule heating), heat does not cause a magnetic compass needle to deflect; hence, Option 2 is incorrect.\n\nAn electric field exists due to the potential difference, but a static magnetic compass needle responds specifically to magnetic flux, not the electric field; hence, Option 3 is incorrect.\n\nReversing the direction of current in the conductor will cause the compass needle to deflect in the opposite direction."
+    },
+    {
+      "number": 10,
+      "section": "General Science",
+      "section_question_number": 10,
+      "id": "6a9ed9ad9bf5d7d6e914166a",
+      "passage": "",
+      "question": "A ray passing through the principal focus of a concave mirror will, after reflection:",
+      "options": {
+        "A": "emerge parallel to the principal axis",
+        "B": "converge at the pole",
+        "C": "diverge away from the mirror",
+        "D": "reflect back through the centre of curvature"
+      },
+      "correct_option": "A",
+      "correct_answer": "emerge parallel to the principal axis",
+      "solution": "The correct answer is emerge parallel to the principal axis.\n\n📌 📌 Key Points\n\nA concave mirror is a spherical mirror with an inward-curving reflecting surface that follows the laws of reflection.\n\nAccording to the rules of ray diagrams for spherical mirrors, any incident ray passing through the principal focus (F) of a concave mirror will travel parallel to the principal axis after reflection.\n\nThis phenomenon is based on the principle of reversibility of light, which states that if the direction of a light ray is reversed, it follows the same path.\n\nSince a ray incident parallel to the principal axis passes through the focus after reflection, a ray passing through the focus must emerge parallel to the principal axis.\n\nThe point where the principal axis meets the mirror surface is called the pole (P), and the center of the sphere from which the mirror is made is the centre of curvature (C).\n\n📌 📌 Additional Information\n\nRay through Centre of Curvature: A ray passing through the centre of curvature of a concave mirror is reflected back along the same path because it strikes the mirror normally (at 90°).\n\nRay parallel to Principal Axis: A ray of light parallel to the principal axis, after reflection, passes through the principal focus.\n\nRay incident at the Pole: A ray incident obliquely to the principal axis towards the pole is reflected obliquely, following the law of reflection where the angle of incidence equals the angle of reflection.\n\nConcave mirrors are also known as converging mirrors because they collect parallel rays of light at a single point called the focus."
+    },
+    {
+      "number": 11,
+      "section": "General Science",
+      "section_question_number": 11,
+      "id": "6a9ed9b1eb5f882611a090e0",
+      "passage": "",
+      "question": "A conservation biologist is designing a strategy to protect the Nilgiri tahr, which is endemic to only a specific region of India. Based on its classification, which method would be most appropriate for its conservation?",
+      "options": {
+        "A": "Relocating the species to other regions",
+        "B": "Creating general wildlife sanctuaries",
+        "C": "Focusing on its endemic habitat in the Western Ghats",
+        "D": "Prioritizing widespread expansion of the species elsewhere"
+      },
+      "correct_option": "C",
+      "correct_answer": "Focusing on its endemic habitat in the Western Ghats",
+      "solution": "The correct answer is - Focusing on its endemic habitat in the Western Ghats\n\n📌 📌 Key Points\n\nEndemic Nature of Nilgiri Tahr\n\nThe Nilgiri tahr (Nilgiritragus hylocrius) is an endemic species, meaning it is naturally found only in a specific geographical area and nowhere else in the world.\n\nIts distribution is restricted to the Western Ghats mountain range in the states of Tamil Nadu and Kerala in India.\n\nBecause endemic species have highly specialized ecological requirements, the most effective conservation strategy is in-situ conservation, which focuses on protecting their natural habitat.\n\nHabitat Specificity\n\nThe species inhabits montane grasslands and rugged terrains (shola-grassland ecosystems) at high altitudes.\n\nProtecting the Western Ghats ensures the preservation of the specific climatic and biological conditions necessary for their survival, making Option 3 the most appropriate method.\n\n📌 📌 Additional Information\n\nConservation Status\n\nThe Nilgiri tahr is classified as Endangered on the IUCN Red List due to its limited range and threats like habitat loss and poaching.\n\nIt is the State Animal of Tamil Nadu, highlighting its cultural and ecological significance to the region.\n\nProtected Areas\n\nMajor populations are found in the Eravikulam National Park (Kerala) and the Anamalai Tiger Reserve (Tamil Nadu).\n\nConservation efforts often involve habitat restoration and preventing the encroachment of invasive species into the high-altitude grasslands.\n\nWhy other options are less suitable\n\nRelocation or widespread expansion (Options 1 and 4) are risky for endemic species because they may not adapt to different ecological niches outside their native range.\n\nGeneral sanctuaries (Option 2) may not provide the specific high-altitude grassland environment required by this particular ungulate."
+    },
+    {
+      "number": 12,
+      "section": "General Science",
+      "section_question_number": 12,
+      "id": "6a9ed9b6e13c2f8aa41f78b4",
+      "passage": "",
+      "question": "During the electrolytic refining of copper, which of the following correctly matches the components and their roles?\n\n| Component | Role in Refining Process |\n| A. Pure Copper | i. Anode |\n| B. Impure Copper | ii. Cathode |\n| C. Acidified Copper Sulphate | iii. Electrolyte |",
+      "options": {
+        "A": "A - iii, B - i, C - ii",
+        "B": "A - i, B - ii, C - iii",
+        "C": "A - ii, B - i, C - iii",
+        "D": "A - ii, B - iii, C - i"
+      },
+      "correct_option": "C",
+      "correct_answer": "A - ii, B - i, C - iii",
+      "solution": "CONCEPT:\n\nElectrolytic Refining of Copper\n\nElectrolytic refining is a process used to obtain high-purity metals from impure samples. In the case of copper, it involves the use of an electrolytic cell where electricity is passed through a solution to transfer metal ions.\n\nThe setup consists of three primary components:\n\nAnode: The positive electrode made of the impure metal to be refined.\n\nCathode: The negative electrode made of a thin strip of pure metal.\n\nElectrolyte: A solution of a soluble salt of the same metal, typically acidified to increase conductivity.\n\nEXPLANATION:\n\nDuring the electrolysis process, the following reactions occur:\n\nAt the Anode (Oxidation): The impure copper atoms lose electrons and dissolve into the electrolyte as copper ions (Cu → Cu2+ + 2e−). Thus, Impure Copper acts as the Anode.\n\nAt the Cathode (Reduction): Copper ions from the electrolyte gain electrons and deposit as pure copper atoms onto the cathode (Cu2+ + 2e− → Cu). Thus, Pure Copper acts as the Cathode.\n\nThe Electrolyte: To facilitate the movement of ions, a solution of Acidified Copper Sulphate (CuSO4 + H2SO4) is used.\n\nMatching the components based on these roles:\n\n| Component | Role |\n| A. Pure Copper | ii. Cathode |\n| B. Impure Copper | i. Anode |\n| C. Acidified Copper Sulphate | iii. Electrolyte |\n\nTherefore, the correct matching is A - ii, B - i, and C - iii."
+    },
+    {
+      "number": 13,
+      "section": "General Science",
+      "section_question_number": 13,
+      "id": "6a9ed9bb5a4f728d1fd4c7af",
+      "passage": "",
+      "question": "Suppose a household replaces all 5 A sockets with 15 A sockets and connects multiple high-power appliances to each. What potential risk does this introduce, and why?",
+      "options": {
+        "A": "It increases the risk of overloading and possible short-circuit due to excessive current",
+        "B": "It prevents the fuse from operating under any circumstances",
+        "C": "It ensures that all appliances will work at lower voltage",
+        "D": "It decreases the risk of electrical hazards in the house"
+      },
+      "correct_option": "A",
+      "correct_answer": "It increases the risk of overloading and possible short-circuit due to excessive current",
+      "solution": "The correct answer is It increases the risk of overloading and possible short-circuit due to excessive current.\n\n📌 📌 Key Points\n\nOverloading occurs when the total current drawn from a circuit exceeds the rated capacity of the wires and components in that circuit.\n\nHousehold circuits are typically divided into two types: 5 A circuits for low-power devices (bulbs, fans) and 15 A circuits for high-power appliances (ACs, geysers).\n\nReplacing a 5 A socket with a 15 A socket does not change the current-carrying capacity of the underlying wiring, which is designed for lower loads.\n\nConnecting multiple high-power appliances to these modified sockets forces the thin wires to carry current far beyond their safety limit.\n\nAccording to Joule's Law of Heating (H = I2Rt), excessive current leads to rapid heat generation in the wires.\n\nThis extreme heat can melt the insulation of the wires, leading to a short-circuit where live and neutral wires come into direct contact.\n\n📌 📌 Additional Information\n\nShort-circuit: A condition where the resistance of the circuit becomes almost zero, causing an abrupt and massive increase in current flow.\n\nSafety Devices: Fuses and MCBs (Miniature Circuit Breakers) are installed to break the circuit during overloading or short-circuits to prevent fires.\n\nIf the fuse rating is also incorrectly increased to match the 15 A socket without upgrading the wires, the fire hazard increases significantly as the fuse will not blow even when the wires are overheating.\n\nProper electrical safety requires that the socket rating, wire thickness, and fuse/MCB rating must all be compatible with each other."
+    },
+    {
+      "number": 14,
+      "section": "General Science",
+      "section_question_number": 14,
+      "id": "6a9ed9bfa26d5caef4e0211d",
+      "passage": "",
+      "question": "If a researcher finds that a plant cell is neither swelling nor shrinking in a specific solution, they can conclude the solution is ____.",
+      "options": {
+        "A": "Pure water",
+        "B": "Isotonic",
+        "C": "Concentrated",
+        "D": "Hypotonic"
+      },
+      "correct_option": "B",
+      "correct_answer": "Isotonic",
+      "solution": "The correct answer is - Isotonic\n\n📌 📌 Key Points\n\nIsotonic Solution\n\nAn isotonic solution is one in which the osmotic pressure is the same as that of the cell sap.\n\nIn this state, the concentration of solutes outside the cell is equal to the concentration of solutes inside the plant cell.\n\nBecause the concentrations are balanced, there is no net movement of water molecules across the semi-permeable cell membrane.\n\nAs a result, the plant cell maintains its original shape and size, neither swelling nor shrinking.\n\n📌 📌 Additional Information\n\nHypotonic Solution\n\nA hypotonic solution has a lower solute concentration (higher water potential) than the cell.\n\nWater enters the cell through endosmosis, causing the plant cell to become turgid or swell.\n\nHypertonic Solution\n\nA hypertonic solution (often referred to as a concentrated solution) has a higher solute concentration than the cell.\n\nWater leaves the cell through exosmosis, leading to plasmolysis where the cell contents shrink away from the cell wall.\n\nOsmosis\n\nOsmosis is the spontaneous net movement of solvent molecules through a selectively permeable membrane into a region of higher solute concentration.\n\nIt is a vital process in biological systems for maintaining homeostasis and nutrient transport."
+    },
+    {
+      "number": 15,
+      "section": "General Science",
+      "section_question_number": 15,
+      "id": "6a9ed9c3d744e2ee3e4e5cbd",
+      "passage": "",
+      "question": "If a force of 1 N displaces an object by 1 m along the line of force, the work done is:",
+      "options": {
+        "A": "0.1 J",
+        "B": "1 J",
+        "C": "10 J",
+        "D": "0.5 J"
+      },
+      "correct_option": "B",
+      "correct_answer": "1 J",
+      "solution": "Concept:\n\nWork Done is defined as the product of the force applied to an object and the displacement of the object in the direction of that force.\n\nThe SI unit of work is the Joule (J).\n\n1 Joule is defined as the amount of work done when a force of 1 Newton displaces an object by 1 meter in the direction of the force.\n\nThe dimensional formula for work is [ML2T−2].\n\nThe mathematical formula for work is:\n\nWork (W) = Force (F) × Displacement (s) × cos(θ)\n\nWhere θ is the angle between the force and the displacement vector. When the displacement is along the line of force, θ = 0° and cos(0°) = 1.\n\nCalculation:\n\nGiven Data:\n\nForce, F = 1 N\n\nDisplacement, s = 1 m\n\nAngle, θ = 0° (along the line of force)\nSolution:\n\nThe formula for work done is:\n\nW = F × s × cos(θ)\n\n⇒ W = 1 × 1 × cos(0°)\n\n⇒ W = 1 × 1 × 1\n\n⇒ W = 1 J\nHence, the work done is 1 J."
+    },
+    {
+      "number": 16,
+      "section": "General Science",
+      "section_question_number": 16,
+      "id": "6a9ed9c75dff102235bde84c",
+      "passage": "",
+      "question": "What is the main function of saliva in the mouth during digestion?",
+      "options": {
+        "A": "It absorbs nutrients",
+        "B": "It transports food to the stomach",
+        "C": "It breaks down starch into simple sugar",
+        "D": "It kills all bacteria"
+      },
+      "correct_option": "C",
+      "correct_answer": "It breaks down starch into simple sugar",
+      "solution": "The correct answer is - It breaks down starch into simple sugar\n\n📌 📌 Key Points\n\nSalivary Amylase (Ptyalin)\n\nSaliva contains a specific enzyme called salivary amylase, also known as ptyalin.\n\nThe primary chemical function of this enzyme is to initiate the digestion of carbohydrates in the oral cavity.\n\nIt acts on complex starch molecules and breaks them down into simpler sugars like maltose.\n\nInitial Digestion\n\nDigestion begins in the mouth as soon as food is mixed with saliva.\n\nAbout 30 percent of starch is hydrolyzed in the buccal cavity by the action of salivary amylase at an optimum pH of 6.8.\n\n📌 📌 Additional Information\n\nLubrication and Bolus Formation\n\nSaliva contains mucus which helps in lubricating and adhering the masticated food particles into a bolus.\n\nThis bolus is then swallowed and passed into the oesophagus by deglutition.\n\nAntibacterial Action\n\nSaliva contains lysozyme, which acts as an antibacterial agent that prevents infections by killing certain types of bacteria, though it does not kill all bacteria.\n\nComposition of Saliva\n\nSaliva is a watery fluid secreted by the salivary glands (parotid, submaxillary, and sublingual).\n\nIt consists of electrolytes (Na+, K+, Cl−, HCO3−) and enzymes that facilitate the early stages of the digestive process."
+    },
+    {
+      "number": 17,
+      "section": "General Science",
+      "section_question_number": 17,
+      "id": "6a9ed9cc4d8c1bb8ea3783df",
+      "passage": "",
+      "question": "In a bacterial cell, the genetic material is found without a surrounding membrane in a region called the __________.",
+      "options": {
+        "A": "Cytoplasm",
+        "B": "Vacuole",
+        "C": "Nucleolus",
+        "D": "Nucleoid"
+      },
+      "correct_option": "D",
+      "correct_answer": "Nucleoid",
+      "solution": "The correct answer is - Nucleoid\n\n📌 📌 Key Points\n\nNucleoid\n\nIn prokaryotic cells like bacteria, there is no well-defined nucleus enclosed by a nuclear membrane.\n\nThe genetic material, which is typically a single circular DNA molecule, is concentrated in an irregularly shaped region called the nucleoid.\n\nBecause it lacks a surrounding nuclear envelope, the DNA is in direct contact with the cytoplasm.\n\n📌 📌 Additional Information\n\nProkaryotic vs. Eukaryotic Cells\n\nProkaryotes (e.g., Bacteria and Archaea) lack membrane-bound organelles and a true nucleus.\n\nEukaryotes (e.g., Plants, Animals, Fungi) possess a true nucleus where genetic material is enclosed within a double membrane.\n\nOther Cellular Components\n\nCytoplasm: The jelly-like substance that fills the cell and surrounds the nucleoid.\n\nNucleolus: A dense structure found inside the nucleus of eukaryotic cells, responsible for ribosome synthesis; it is absent in bacteria.\n\nVacuole: A membrane-bound storage sac found primarily in eukaryotic cells (especially large in plants).\n\nBacterial DNA\n\nBesides the genomic DNA in the nucleoid, many bacteria also contain small, circular, extrachromosomal DNA molecules called plasmids."
+    },
+    {
+      "number": 18,
+      "section": "General Science",
+      "section_question_number": 18,
+      "id": "6a9ed9d1dab090ddf9707b59",
+      "passage": "",
+      "question": "Which pair of compounds will exhibit different chemical properties despite having the same molecular formula?",
+      "options": {
+        "A": "Ethanol and ethanoic acid",
+        "B": "Propanol and methanol",
+        "C": "Ethane and ethene",
+        "D": "Butane and isobutane"
+      },
+      "correct_option": "D",
+      "correct_answer": "Butane and isobutane",
+      "solution": "CONCEPT:\n\nIsomerism in Organic Chemistry\n\nIsomers are compounds that possess the same molecular formula but differ in their structural arrangement or spatial orientation of atoms.\n\nStructural Isomerism (specifically chain isomerism) occurs when compounds have the same molecular formula but different arrangements of the carbon skeleton (straight vs. branched).\n\nBecause of these structural differences, isomers often exhibit different physical and chemical properties, such as boiling points, melting points, and reactivity.\n\nEXPLANATION:\n\nTo identify the pair with the same molecular formula but different properties, we analyze the given options:\n\nEthanol (C2H6O) and Ethanoic acid (C2H4O2): These have different molecular formulas.\n\nPropanol (C3H8O) and Methanol (CH4O): These have different molecular formulas.\n\nEthane (C2H6) and Ethene (C2H4): These have different molecular formulas.\n\nButane and Isobutane: Both share the same molecular formula C4H10.\n\nDetailed analysis of Butane and Isobutane:\n\nn-Butane: A straight-chain alkane where four carbon atoms are linked in a continuous row (CH3-CH2-CH2-CH3).\n\nIsobutane (2-Methylpropane): A branched-chain alkane where three carbon atoms form a main chain and one carbon is attached as a branch to the middle carbon (CH3-CH(CH3)-CH3).\n\nSince they are chain isomers, they have different surface areas and structural environments, leading to different chemical and physical properties despite having the identical molecular formula C4H10.\n\nTherefore, the pair of compounds that exhibit different chemical properties despite having the same molecular formula is Butane and isobutane."
+    },
+    {
+      "number": 19,
+      "section": "General Science",
+      "section_question_number": 19,
+      "id": "6a9ed9d5eb5f882611a09280",
+      "passage": "",
+      "question": "Which of the following most accurately represents a heterogeneous mixture?",
+      "options": {
+        "A": "Sugar and water solution",
+        "B": "Sand and water solution",
+        "C": "Acetic acid and water solution",
+        "D": "Sodium chloride and water"
+      },
+      "correct_option": "B",
+      "correct_answer": "Sand and water solution",
+      "solution": "CONCEPT:\n\nMixtures are substances composed of two or more different types of particles that are physically combined. They are classified into two main categories:\n\nHomogeneous Mixture: A mixture where the components are uniformly distributed throughout the bulk, and there are no visible boundaries of separation. Examples include true solutions like salt or sugar dissolved in water.\n\nHeterogeneous Mixture: A mixture that possesses a non-uniform composition and contains physically distinct parts. The components can usually be seen with the naked eye or under a microscope, and they often settle down over time.\n\nEXPLANATION:\n\nSugar and water solution: When sugar dissolves in water, it forms a homogeneous mixture because the sugar molecules distribute evenly, and the solution appears uniform throughout.\n\nSand and water solution: Sand does not dissolve in water. It forms a suspension where the sand particles remain distinct from the water molecules. Since there is a visible boundary between the sand and water, and the composition is not uniform, it is a heterogeneous mixture.\n\nAcetic acid and water solution: Acetic acid is completely miscible in water, forming a homogeneous mixture (vinegar is a common example).\n\nSodium chloride and water: Sodium chloride (common salt) dissociates into ions and distributes uniformly in water, creating a homogeneous mixture.\n\nTherefore, the sand and water solution most accurately represents a heterogeneous mixture."
+    },
+    {
+      "number": 20,
+      "section": "General Science",
+      "section_question_number": 20,
+      "id": "6a9ed9dad191da9c26e1e8f6",
+      "passage": "",
+      "question": "What primary factor determines whether one element can displace another from its compound?",
+      "options": {
+        "A": "Difference in solution concentration",
+        "B": "Difference in atomic masses",
+        "C": "Difference in physical state",
+        "D": "Relative reactivity of the elements involved"
+      },
+      "correct_option": "D",
+      "correct_answer": "Relative reactivity of the elements involved",
+      "solution": "CONCEPT:\n\nDisplacement Reaction\n\nA displacement reaction is a chemical reaction in which a more reactive element displaces a less reactive element from its compound.\n\nThese reactions are governed by the Reactivity Series (or Activity Series), which ranks elements based on their chemical vigor and ability to lose or gain electrons.\n\nThe general form of a single displacement reaction is:\nA + BC → AC + B\n\nIn this scenario, element A can only displace element B if A is higher in the reactivity series than B.\n\nEXPLANATION:\n\nThe ability of an element to displace another is not dependent on physical factors like atomic mass or the physical state (solid, liquid, or gas) of the reactants.\n\nWhile solution concentration can affect the rate of a reaction, it does not determine the fundamental possibility of the displacement occurring.\n\nThe primary determining factor is the Relative reactivity of the elements involved:\n\nMetals: A more electropositive metal (one that loses electrons more easily) will displace a less electropositive metal from its salt solution. For example, Zinc (Zn) displaces Copper (Cu) from copper sulfate because Zinc is more reactive.\n\nNon-metals: Similarly, a more electronegative halogen (like Chlorine) will displace a less reactive halogen (like Bromine) from its halide solution.\n\nIf the standalone element is less reactive than the element already in the compound, no reaction will take place.\n\nTherefore, the primary factor that determines whether one element can displace another from its compound is the relative reactivity of the elements involved."
+    },
+    {
+      "number": 21,
+      "section": "General Science",
+      "section_question_number": 21,
+      "id": "6a9ed9de8c9cc2f3ad4a768b",
+      "passage": "",
+      "question": "All of the following are ways to restore Earth’s natural systems EXCEPT, _________.",
+      "options": {
+        "A": "Plant trees and practice sustainable farming",
+        "B": "Increase fossil fuel use",
+        "C": "Use solar and wind energy",
+        "D": "Save water and recycle waste"
+      },
+      "correct_option": "B",
+      "correct_answer": "Increase fossil fuel use",
+      "solution": "The correct answer is - Increase fossil fuel use\n\n📌 📌 Key Points\n\nRestoring Earth's Natural Systems\n\nRestoration involves actions that reverse environmental degradation and promote ecological balance.\n\nPlanting trees (afforestation) and sustainable farming help in carbon sequestration and maintaining soil health.\n\nTransitioning to solar and wind energy reduces the carbon footprint and reliance on non-renewable resources.\n\nSaving water and recycling waste are essential practices to conserve natural resources and reduce pollution in ecosystems.\n\nImpact of Fossil Fuels\n\nIncreasing fossil fuel use is a primary driver of global warming and environmental destruction.\n\nBurning coal, oil, and gas releases high amounts of carbon dioxide (CO2) and other greenhouse gases, leading to climate change.\n\nTherefore, increasing their use contradicts the goal of restoring natural systems and instead accelerates their decline.\n\n📌 📌 Additional Information\n\nSustainable Practices\n\nRenewable Energy: Utilizing natural processes that are replenished constantly, such as sunlight and wind, to generate power without depleting resources.\n\nWaste Management: The 3Rs (Reduce, Reuse, Recycle) help minimize the volume of waste sent to landfills and oceans.\n\nConservation: Protecting biodiversity and water bodies ensures that the Earth's self-regulating systems remain functional for future generations."
+    },
+    {
+      "number": 22,
+      "section": "General Science",
+      "section_question_number": 22,
+      "id": "6a9ed9e236bf69eed3845f0c",
+      "passage": "",
+      "question": "When carbon dioxide gas is passed through lime water (calcium hydroxide solution), it produces a white precipitate which is of:",
+      "options": {
+        "A": "calcium sulphate",
+        "B": "calcium carbonate",
+        "C": "calcium oxide",
+        "D": "calcium hydrogen carbonate"
+      },
+      "correct_option": "B",
+      "correct_answer": "calcium carbonate",
+      "solution": "CONCEPT:\n\nReaction of Carbon Dioxide with Lime Water\n\nLime water is a common name for a saturated aqueous solution of calcium hydroxide [Ca(OH)2].\n\nWhen carbon dioxide (CO2) gas is bubbled through lime water, a chemical reaction occurs that results in the formation of an insoluble solid.\n\nThis reaction is a standard laboratory test used to detect the presence of carbon dioxide gas.\n\nEXPLANATION:\n\nThe chemical reaction between calcium hydroxide and carbon dioxide can be represented by the following balanced chemical equation:\n\nCa(OH)2(aq) + CO2(g) → CaCO3(s) + H2O(l)\n\nIn this reaction:\n\nCa(OH)2 is the lime water (calcium hydroxide).\n\nCO2 is the carbon dioxide gas being passed through the solution.\n\nCaCO3 is calcium carbonate, which is formed as a white precipitate.\n\nH2O is water.\n\nThe milky appearance or the formation of a white precipitate in the lime water is due to the presence of calcium carbonate, which is insoluble in water.\n\nNote: If carbon dioxide is passed in excess, the precipitate dissolves to form soluble calcium hydrogen carbonate [Ca(HCO3)2], making the solution clear again. However, the initial white precipitate is always calcium carbonate.\n\nTherefore, the white precipitate produced is calcium carbonate."
+    },
+    {
+      "number": 23,
+      "section": "General Science",
+      "section_question_number": 23,
+      "id": "6a9ed9e784cd2904540a41e2",
+      "passage": "",
+      "question": "A traffic surveillance camera uses a convex mirror with a radius of curvature of 2 m. Where will the image of a car located 3 m from the mirror appear?",
+      "options": {
+        "A": "3 m in front of the mirror",
+        "B": "0.12 m in front of the mirror",
+        "C": "3 m behind the mirror",
+        "D": "0.75 m behind the mirror"
+      },
+      "correct_option": "D",
+      "correct_answer": "0.75 m behind the mirror",
+      "solution": "Concept:\n\nConvex Mirror: A spherical mirror whose reflecting surface is curved outwards. It always forms a virtual, erect, and diminished image.\n\nRadius of Curvature (R): The distance from the pole of the mirror to the center of the sphere. For a convex mirror, it is positive.\n\nFocal Length (f): It is half of the radius of curvature. \\( f = \\frac{R}{2} \\).\n\nMirror Formula: The relationship between object distance (u), image distance (v), and focal length (f) is given by: \\( \\frac{1}{f} = \\frac{1}{v} + \\frac{1}{u} \\)\n\nSign Convention: According to the New Cartesian Sign Convention, distances measured in the direction of incident light are positive, and those opposite are negative.\n\nObject distance (u) is always negative.\n\nFocal length (f) for a convex mirror is positive.\n\nImage distance (v) is positive if the image is formed behind the mirror.\n\nCalculation:\n\nGiven Data:\n\nRadius of curvature, R = +2 m\n\nObject distance, u = −3 m\n\nSolution:\n\nFirst, find the focal length (f):\n\n\\( f = \\frac{R}{2} \\)\n\n⇒ \\( f = \\frac{2}{2} = 1 \\text{ m} \\)\n\nNow, using the mirror formula:\n\n\\( \\frac{1}{v} = \\frac{1}{f} - \\frac{1}{u} \\)\n\n⇒ \\( \\frac{1}{v} = \\frac{1}{1} - \\frac{1}{-3} \\)\n\n⇒ \\( \\frac{1}{v} = 1 + \\frac{1}{3} \\)\n\n⇒ \\( \\frac{1}{v} = \\frac{3 + 1}{3} \\)\n\n⇒ \\( \\frac{1}{v} = \\frac{4}{3} \\)\n\n⇒ \\( v = \\frac{3}{4} \\)\n\n⇒ v = 0.75 m\n\nSince the value of v is positive, the image is formed at a distance of 0.75 m behind the mirror. This indicates the image is virtual and erect.\n\nHence, the image of the car will appear 0.75 m behind the mirror."
+    },
+    {
+      "number": 24,
+      "section": "General Science",
+      "section_question_number": 24,
+      "id": "6a9ed9ebf024b8dd38857ca3",
+      "passage": "",
+      "question": "The IUPAC name for the compound CH3-C(CH3)2-CH2-CH3 is:",
+      "options": {
+        "A": "3,3-Dimethylbutane",
+        "B": "2,3-Dimethylbutane",
+        "C": "1,2-Dimethylbutane",
+        "D": "2,2-Dimethylbutane"
+      },
+      "correct_option": "D",
+      "correct_answer": "2,2-Dimethylbutane",
+      "solution": "CONCEPT:\n\nIUPAC Nomenclature of Alkanes\n\nLongest Chain Rule: Identify the longest continuous carbon chain as the parent alkane.\n\nNumbering: Number the carbon atoms in the parent chain starting from the end that gives the substituents (branching groups) the lowest possible locant numbers.\n\nSubstituents: Identify and name the alkyl groups attached to the parent chain. If multiple identical groups are present, use prefixes like di-, tri-, etc.\n\nAlphabetical Order: List substituents in alphabetical order (ignoring prefixes like di-, tri-) followed by the parent name.\n\nEXPLANATION:\n\nThe given chemical structure is:\nCH3-C(CH3)2-CH2-CH3\n\nStep 1: Identify the longest carbon chain.\n\nThe longest continuous chain of carbon atoms contains 4 carbon atoms.\n\nA four-carbon alkane chain is named butane.\n\nStep 2: Number the parent chain.\n\nWe number the chain from left to right to give the substituents the lowest possible numbers:\n\nC1: CH3\n\nC2: C (with two methyl branches)\n\nC3: CH2\n\nC4: CH3\n\nIf numbered from right to left, the substituents would be at position 3. According to the lowest locant rule, position 2 is preferred.\n\nStep 3: Identify and name the substituents.\n\nThere are two methyl (-CH3) groups attached to the second carbon (C2).\n\nSince there are two identical methyl groups, we use the prefix 'di' and indicate both positions as 2,2.\n\nStep 4: Combine the names.\n\nCombining the locants, substituent name, and parent chain: 2,2-Dimethylbutane.\n\nTherefore, the IUPAC name for the compound is 2,2-Dimethylbutane."
+    },
+    {
+      "number": 25,
+      "section": "General Science",
+      "section_question_number": 25,
+      "id": "6a9ed9ef4b62de7c75a3b164",
+      "passage": "",
+      "question": "Consider the following statements and select the correct option.\n\nStatement 1: Food chains in an ecosystem connect with each other to form a food web.\n\nStatement 2: Food webs show the interdependence of organisms.",
+      "options": {
+        "A": "Both statements are true",
+        "B": "Both statements are false",
+        "C": "Statement 1 is true and Statement 2 is false",
+        "D": "Statement 1 is false and Statement 2 is true"
+      },
+      "correct_option": "A",
+      "correct_answer": "Both statements are true",
+      "solution": "The correct answer is - Both statements are true\n\n📌 📌 Key Points\n\nFood Web Formation\n\nA food chain represents a single, linear pathway through which energy and nutrients flow in an ecosystem.\n\nIn nature, these chains are rarely isolated. Multiple food chains interconnect because most organisms consume more than one type of food and are, in turn, preyed upon by multiple predators.\n\nThis complex network of interconnected food chains is known as a food web, making Statement 1 correct.\n\nInterdependence of Organisms\n\nFood webs provide a more realistic representation of the energy flow and biological interactions within a community.\n\nThey illustrate how different species depend on one another for survival, highlighting the interdependence of producers, consumers, and decomposers.\n\nIf one species is removed or its population changes, it impacts multiple other species within the web, confirming that Statement 2 is correct.\n\n📌 📌 Additional Information\n\nTrophic Levels\n\nBoth food chains and food webs are organized into trophic levels, starting from producers (autotrophs) at the base.\n\nPrimary consumers (herbivores) occupy the second level, followed by secondary and tertiary consumers (carnivores).\n\nEcosystem Stability\n\nA more complex food web generally indicates a more stable ecosystem because it offers alternative food sources if one population declines.\n\nThe interdependence shown in a food web is crucial for maintaining the ecological balance."
+    },
+    {
+      "number": 26,
+      "section": "Mathematics",
+      "section_question_number": 1,
+      "id": "6a9ed9f411b50a92e83f34ad",
+      "passage": "",
+      "question": "What is the value of [(1 + cot2A) + (1 + \\( \\frac{1}{\\cot^2 A} \\))] × sin2A cos2A?",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "5",
+        "D": "4"
+      },
+      "correct_option": "A",
+      "correct_answer": "1",
+      "solution": "📌 📌 Shortcut Trick\n\nSubstitute a standard angle for A. Let A = 45°.\n\nSince cot 45° = 1, sin 45° = 1/√2, and cos 45° = 1/√2.\n\nExpression = [(1 + 12) + (1 + 1/12)] × (1/√2)2 × (1/√2)2\n\n⇒ [2 + 2] × 1/2 × 1/2 = 4 × 1/4 = 1.\n\n∴ The correct answer is 1.\n\nAlternate Method\n\nGiven: [(1 + cot2A) + (1 + 1/cot2A)] × sin2A cos2A\n\nFormula Used:\n\n1 + cot2A = cosec2A\n\n1 + tan2A = sec2A (since 1/cot2A = tan2A)\n\ncosec A = 1/sin A and sec A = 1/cos A\n\nCalculations:\n\n⇒ [(1 + cot2A) + (1 + tan2A)] × sin2A cos2A\n\n⇒ [cosec2A + sec2A] × sin2A cos2A\n\n⇒ [(1/sin2A) + (1/cos2A)] × sin2A cos2A\n\n⇒ [(cos2A + sin2A) / (sin2A cos2A)] × sin2A cos2A\n\n⇒ [1 / (sin2A cos2A)] × sin2A cos2A\n\n⇒ 1\n\n∴ The correct answer is 1.\n\n📌 📌 Additional Information\n\nTrigonometric Identities\n\nThe three fundamental identities are sin2θ + cos2θ = 1, 1 + tan2θ = sec2θ, and 1 + cot2θ = cosec2θ.\n\nReciprocal Relations\n\ntan θ = 1/cot θ, sec θ = 1/cos θ, and cosec θ = 1/sin θ."
+    },
+    {
+      "number": 27,
+      "section": "Mathematics",
+      "section_question_number": 2,
+      "id": "6a9ed9f85dff102235bdebca",
+      "passage": "",
+      "question": "The total surface area of a cube having side 65 cm is:",
+      "options": {
+        "A": "25332 cm2",
+        "B": "25386 cm2",
+        "C": "25350 cm2",
+        "D": "25320 cm2"
+      },
+      "correct_option": "C",
+      "correct_answer": "25350 cm2",
+      "solution": "📌 📌 Shortcut Trick\n\nSide of the cube (a) = 65 cm\n\nTotal Surface Area = 6 × a2\n\nTSA = 6 × 652 = 6 × 4225\n\nTSA = 25350 cm2\n\n∴ The correct answer is 25350 cm2.\n\nAlternate Method\n\nGiven:\n\nSide of the cube (a) = 65 cm\n\nFormula Used:\n\nTotal Surface Area (TSA) of a cube = 6a2\n\n[Image: https://cdn.testbook.com/tb_solImg_fa56cc6d.png/1789385323.png]\n\nCalculations:\n\n⇒ Total Surface Area = 6 × (65)2\n\n⇒ Total Surface Area = 6 × (65 × 65)\n\n⇒ Total Surface Area = 6 × 4225\n\n⇒ Total Surface Area = 25350 cm2\n\n∴ The correct answer is 25350 cm2.\n\n📌 📌 Additional Information\n\nLateral Surface Area of Cube\n\nThe area of the four vertical faces of a cube is given by 4a2.\n\nVolume of Cube\n\nThe total space occupied by the cube is calculated as a3.\n\nDiagonal of Cube\n\nThe longest distance between two opposite corners is √3 × a."
+    },
+    {
+      "number": 28,
+      "section": "Mathematics",
+      "section_question_number": 3,
+      "id": "6a9ed9fde13c2f8aa41f7bda",
+      "passage": "",
+      "question": "What is the value of (9x + 2y), if mean of the following distribution is 64?\n\n| Class | 0-20 | 20-40 | 40-60 | 60-80 | 80-100 | Total |\n| Frequency | 8 | 20 | x | 6 | y | 80 |",
+      "options": {
+        "A": "99",
+        "B": "94",
+        "C": "113",
+        "D": "106"
+      },
+      "correct_option": "C",
+      "correct_answer": "113",
+      "solution": "📌 📌 Shortcut Trick\n\nSum of frequencies: 8 + 20 + x + 6 + y = 80 ⇒ x + y = 46.\n\nUsing the mean formula Σfixi / Σfi = 64 ⇒ 80 + 600 + 50x + 420 + 90y = 64 × 80.\n\nSimplifying the equation: 5x + 9y = 402.\n\nSolving the two linear equations gives x = 3 and y = 43.\n\nValue of (9x + 2y) = 9(3) + 2(43) = 27 + 86 = 113.\n\n∴ The correct answer is 113.\n\nAlternate Method\n\nGiven: Mean = 64, Total Frequency (N) = 80.\n\nFormula Used: Mean (μ) = Σfixi / Σfi, where xi is the class mark (mid-value).\n\n| Class | Frequency (fi) | Mid-value (xi) | fixi |\n| 0-20 | 8 | 10 | 80 |\n| 20-40 | 20 | 30 | 600 |\n| 40-60 | x | 50 | 50x |\n| 60-80 | 6 | 70 | 420 |\n| 80-100 | y | 90 | 90y |\n| Total | 80 | - | 1100 + 50x + 90y |\n\n⇒ From frequency total: 8 + 20 + x + 6 + y = 80\n\n⇒ x + y = 80 − 34 = 46 --- (Eq. 1)\n\n⇒ From mean formula: (1100 + 50x + 90y) / 80 = 64\n\n⇒ 1100 + 50x + 90y = 5120\n\n⇒ 50x + 90y = 4020 ⇒ 5x + 9y = 402 --- (Eq. 2)\n\n⇒ Multiply Eq. 1 by 5: 5x + 5y = 230\n\n⇒ Subtracting from Eq. 2: (5x + 9y) − (5x + 5y) = 402 − 230\n\n⇒ 4y = 172 ⇒ y = 43\n\n⇒ x = 46 − 43 = 3\n\n⇒ Value of (9x + 2y) = 9(3) + 2(43) = 27 + 86 = 113\n\n∴ The correct answer is 113.\n\n📌 📌 Additional Information\n\nClass Mark\n\nThe mid-value of a class interval, calculated as (Upper Limit + Lower Limit) ÷ 2.\n\nArithmetic Mean for Grouped Data\n\nCalculated using the Direct Method: μ = Σfixi / Σfi or the Assumed Mean Method: μ = A + (Σfidi / Σfi).\n\nMissing Frequency\n\nWhen frequencies are missing, use the total sum of frequencies and the mean value to form a system of linear equations."
+    },
+    {
+      "number": 29,
+      "section": "Mathematics",
+      "section_question_number": 4,
+      "id": "6a9eda014d8c1bb8ea378a12",
+      "passage": "",
+      "question": "The weights assigned to four subjects are 2, 3, 4 and 1, respectively. A student scores 60, 70, 80 and 90 in these subjects. What is the weighted mean of the marks?",
+      "options": {
+        "A": "74",
+        "B": "64",
+        "C": "78",
+        "D": "68"
+      },
+      "correct_option": "A",
+      "correct_answer": "74",
+      "solution": "📌 📌 Shortcut Trick\n\nAssume a base mean of 70.\n\nDeviations from 70: (60−70)×2 + (70−70)×3 + (80−70)×4 + (90−70)×1\n\nNet Deviation = (−10×2) + (0×3) + (10×4) + (20×1) = −20 + 0 + 40 + 20 = 40\n\nWeighted Mean = 70 + (40 ÷ Total Weights) = 70 + (40 ÷ 10) = 70 + 4 = 74\n\n∴ The correct answer is 74.\n\nAlternate Method\n\n[Image: https://cdn.testbook.com/tb_solImg_ed769976.png/1789385362.png]\n\nGiven:\n\nScores (x): 60, 70, 80, 90\n\nWeights (w): 2, 3, 4, 1\n\nFormula Used:\n\nWeighted Mean = Σ(wi × xi) ÷ Σwi\n\nCalculations:\n\n⇒ Sum of weighted scores = (60 × 2) + (70 × 3) + (80 × 4) + (90 × 1)\n\n⇒ Sum of weighted scores = 120 + 210 + 320 + 90 = 740\n\n⇒ Sum of weights = 2 + 3 + 4 + 1 = 10\n\n⇒ Weighted Mean = 740 ÷ 10\n\n⇒ Weighted Mean = 74\n\n∴ The correct answer is 74.\n\n📌 📌 Additional Information\n\nWeighted Mean Definition\n\nIt is an average where some data points contribute more than others based on their assigned relative importance or weights.\n\nArithmetic Mean vs Weighted Mean\n\nArithmetic mean treats all observations equally (weight = 1), while weighted mean adjusts for the specific significance of each value.\n\nCombined Mean Formula\n\nIf two groups have means x1 and x2 with sizes n1 and n2, the combined mean is (n1x1 + n2x2) ÷ (n1 + n2)."
+    },
+    {
+      "number": 30,
+      "section": "Mathematics",
+      "section_question_number": 5,
+      "id": "6a9eda054d8c1bb8ea378a40",
+      "passage": "",
+      "question": "A bank offers 6.8% compound interest per annum calculated on a half-yearly basis. A customer deposits ₹3,485 each on 1 January and 1 July of a year. At the end of the year, the amount he would have gained by way of interest is: (round off to two decimal places)",
+      "options": {
+        "A": "₹352.50",
+        "B": "₹348.50",
+        "C": "₹376.50",
+        "D": "₹359.50"
+      },
+      "correct_option": "D",
+      "correct_answer": "₹359.50",
+      "solution": "📌 📌 Shortcut Trick\n\nRate for half-year = 6.8% ÷ 2 = 3.4%.\n\nFirst deposit (1 Jan) earns interest for 2 half-years: 3.4% + 3.4% + (3.4 × 3.4)/100 = 6.9156%.\n\nSecond deposit (1 July) earns interest for 1 half-year: 3.4%.\n\nTotal Interest % on ₹3,485 = 6.9156% + 3.4% = 10.3156%.\n\nInterest = 3485 × 10.3156 / 100 ≈ ₹359.50.\n\n∴ The correct answer is ₹359.50.\n\nAlternate Method\n\nGiven:\n\nPrincipal (P) = ₹3,485 deposited twice.\n\nAnnual Rate (R) = 6.8%.\n\nCompounding period = Half-yearly.\n\n[Image: https://cdn.testbook.com/tb_solImg_b033e58f.png/1789385371.png]\n\nCalculations:\n\n⇒ Half-yearly rate (r) = 6.8% ÷ 2 = 3.4%.\n\n⇒ Interest on 1st deposit (for 2 periods) = 3485 × [(1 + 3.4/100)2 − 1]\n\n⇒ Interest 1 = 3485 × [(1.034)2 − 1] = 3485 × [1.069156 − 1] = 3485 × 0.069156 = ₹241.00866\n\n⇒ Interest on 2nd deposit (for 1 period) = 3485 × [3.4/100]\n\n⇒ Interest 2 = 3485 × 0.034 = ₹118.49\n\n⇒ Total Interest = 241.00866 + 118.49 = ₹359.49866\n\n⇒ Rounding off to two decimal places = ₹359.50\n\n∴ The correct answer is ₹359.50.\n\n📌 📌 Additional Information\n\nHalf-Yearly Compounding\n\nWhen interest is compounded half-yearly, the annual rate is divided by 2 and the number of time periods is multiplied by 2.\n\nEffective Rate of Interest\n\nThe effective annual rate for compounding is given by [ (1 + r/n)n − 1 ] × 100, where n is the number of compounding periods per year.\n\nSuccessive Percentage Formula\n\nFor two periods with rate r, the net interest percentage is r + r + (r × r)/100."
+    },
+    {
+      "number": 31,
+      "section": "Mathematics",
+      "section_question_number": 6,
+      "id": "6a9eda0a5dff102235bded6d",
+      "passage": "",
+      "question": "Arvind bought an article for ₹x. He sold it to Biru at a loss of 26%. Biru spent ₹102 on its transportation and sold it to Minu at a profit of 50%. If Minu bought it for ₹1,374, then what is the value of x?",
+      "options": {
+        "A": "1,060",
+        "B": "1,120",
+        "C": "1,080",
+        "D": "1,100"
+      },
+      "correct_option": "D",
+      "correct_answer": "1,100",
+      "solution": "📌 📌 Shortcut Trick\n\nWork backwards from Minu to Arvind.\n\nBiru's Selling Price = ₹1,374\n\nBiru's Cost Price (including transport) = 1,374 ÷ 1.5 = ₹916\n\nBiru's Purchase Price from Arvind = 916 − 102 = ₹814\n\nArvind's Cost Price (x) = 814 ÷ 0.74 = ₹1,100\n\n∴ The correct answer is 1,100.\n\nAlternate Method\n\nGiven:\n\nCost Price for Arvind = ₹x\n\nLoss percentage for Arvind = 26%\n\nTransportation cost for Biru = ₹102\n\nProfit percentage for Biru = 50%\n\nCost Price for Minu = ₹1,374\n\n[Image: https://cdn.testbook.com/tb_solImg_c9bd5641.png/1789385372.png]\n\nCalculations:\n\n⇒ Selling Price of Arvind = x × (100 − 26)/100 = 0.74x\n\n⇒ Total Cost Price for Biru = Arvind's SP + Transport = 0.74x + 102\n\n⇒ Selling Price of Biru = (0.74x + 102) × (100 + 50)/100\n\n⇒ 1,374 = (0.74x + 102) × 1.5\n\n⇒ 0.74x + 102 = 1,374 ÷ 1.5\n\n⇒ 0.74x + 102 = 916\n\n⇒ 0.74x = 916 − 102\n\n⇒ 0.74x = 814\n\n⇒ x = 814 ÷ 0.74\n\n⇒ x = 1,100\n\n∴ The correct answer is 1,100.\n\n📌 📌 Additional Information\n\nEffective Cost Price\n\nThe effective cost price includes the purchase price plus any overhead expenses like transportation, repairs, or taxes. Effective CP = Purchase Price + Overheads.\n\nSuccessive Transactions\n\nIn a chain of sales, the Selling Price (SP) of the previous person becomes the Cost Price (CP) for the next person in the chain.\n\nProfit and Loss Formula\n\nSP = CP × (100 ± Profit/Loss%)/100. To find CP from SP, use CP = SP × 100 / (100 ± Profit/Loss%)."
+    },
+    {
+      "number": 32,
+      "section": "Mathematics",
+      "section_question_number": 7,
+      "id": "6a9eda0f956bb461ca3e8fa4",
+      "passage": "",
+      "question": "Two chords AB and CD of a circle whose centre is O, meet at the point E. If angle AOC = 54° and angle BOD = 48°, then the value of angle BED is:",
+      "options": {
+        "A": "51°",
+        "B": "53°",
+        "C": "50°",
+        "D": "52°"
+      },
+      "correct_option": "A",
+      "correct_answer": "51°",
+      "solution": "📌 📌 Shortcut Trick\n\nFor two chords AB and CD intersecting at a point E (either inside or outside the circle), the angle formed at the intersection is the average of the angles subtended by the intercepted arcs at the center.\n\nAngle ∠BED = (Angle subtended by arc AC + Angle subtended by arc BD) ÷ 2\n\n⇒ ∠BED = (∠AOC + ∠BOD) ÷ 2\n\n⇒ ∠BED = (54° + 48°) ÷ 2 = 102° ÷ 2 = 51°\n\n∴ The correct answer is 51degree.\n\nAlternate Method\n\nGiven:\n\n∠AOC = 54° (Angle subtended by arc AC at center O)\n\n∠BOD = 48° (Angle subtended by arc BD at center O)\n\nFormula Used:\n\nThe angle subtended by an arc at the circumference is half the angle subtended by it at the center.\n\n[Image: https://cdn.testbook.com/tb_solImg_3657b6a6.png/1789385376.png]\n\nCalculations:\n\n⇒ Join AD or BC. Let us join AD.\n\n⇒ In arc AC, ∠ADC = (1/2) × ∠AOC\n\n⇒ ∠ADC = (1/2) × 54° = 27°\n\n⇒ In arc BD, ∠BAD = (1/2) × ∠BOD\n\n⇒ ∠BAD = (1/2) × 48° = 24°\n\n⇒ In triangle ADE, ∠BED is the exterior angle at vertex E.\n\n⇒ ∠BED = ∠EAD + ∠EDA\n\n⇒ ∠BED = ∠BAD + ∠ADC\n\n⇒ ∠BED = 24° + 27° = 51°\n\n∴ The correct answer is 51degree.\n\n📌 📌 Additional Information\n\nIntersecting Chords Theorem\n\nWhen two chords intersect inside a circle, the product of the segments of one chord is equal to the product of the segments of the other: AE × EB = CE × ED.\n\nAngle Subtended by Arc\n\nThe angle subtended by an arc at the center is double the angle subtended by it at any point on the remaining part of the circle.\n\nExterior Angle Theorem\n\nThe exterior angle of a triangle is equal to the sum of the two opposite interior angles."
+    },
+    {
+      "number": 33,
+      "section": "Mathematics",
+      "section_question_number": 8,
+      "id": "6a9eda13a8823305c88c5dc7",
+      "passage": "",
+      "question": "The marked price of a cooker is same at four shops I, II, III and IV. Shop I allows two successive discounts of 84% and 97%, shop II allows successive discounts of 42% and 94%, shop III allows successive discounts of 50% and 85% and shop IV allows successive discounts of 89%, 37% and 82% on the marked price of the cooker. Which shop is selling the cooker at the lowest price?",
+      "options": {
+        "A": "I",
+        "B": "III",
+        "C": "IV",
+        "D": "II"
+      },
+      "correct_option": "A",
+      "correct_answer": "I",
+      "solution": "📌 📌 Shortcut Trick\n\nTo find the lowest price, we need to find the shop offering the highest total discount.\n\nThe multiplier for the final price is (1 − d1) × (1 − d2) × ...\n\nShop I: 0.16 × 0.03 = 0.0048 (Price is 0.48% of MP)\n\nShop II: 0.58 × 0.06 = 0.0348 (Price is 3.48% of MP)\n\nShop III: 0.50 × 0.15 = 0.0750 (Price is 7.5% of MP)\n\nShop IV: 0.11 × 0.63 × 0.18 = 0.012474 (Price is 1.2474% of MP)\n\n∴ The correct answer is I.\n\nAlternate Method\n\nGiven:\n\nMarked Price (MP) is same for all shops. Let MP = 100.\n\n[Image: https://cdn.testbook.com/tb_solImg_7f7d471c.png/1789385382.png]\n\nCalculations:\n\nSelling Price (SP) = MP × (100 − d1)/100 × (100 − d2)/100 ...\n\nShop I:\n\n⇒ SP = 100 × (100 − 84)/100 × (100 − 97)/100\n\n⇒ SP = 100 × 16/100 × 3/100 = 0.48\n\nShop II:\n\n⇒ SP = 100 × (100 − 42)/100 × (100 − 94)/100\n\n⇒ SP = 100 × 58/100 × 6/100 = 3.48\n\nShop III:\n\n⇒ SP = 100 × (100 − 50)/100 × (100 − 85)/100\n\n⇒ SP = 100 × 50/100 × 15/100 = 7.50\n\nShop IV:\n\n⇒ SP = 100 × (100 − 89)/100 × (100 − 37)/100 × (100 − 82)/100\n\n⇒ SP = 100 × 11/100 × 63/100 × 18/100 = 1.2474\n\nComparing the Selling Prices: 0.48 < 1.2474 < 3.48 < 7.50.\n\n∴ The correct answer is I.\n\n📌 📌 Additional Information\n\nSuccessive Discount Formula\n\nFor two successive discounts a% and b%, the single equivalent discount is (a + b − ab/100)%.\n\nMarked Price and Selling Price\n\nSelling Price = Marked Price × (1 − Discount1) × (1 − Discount2) ..."
+    },
+    {
+      "number": 34,
+      "section": "Mathematics",
+      "section_question_number": 9,
+      "id": "6a9eda170450a5994029232c",
+      "passage": "",
+      "question": "Find the value of \\( \\frac{\\sqrt{264} \\times \\sqrt{330} \\times \\sqrt{1125}}{\\sqrt{1296} \\times \\sqrt{400}} \\).",
+      "options": {
+        "A": "\\( \\frac{11}{2} \\)",
+        "B": "\\( \\frac{89}{6} \\)",
+        "C": "\\( \\frac{38}{3} \\)",
+        "D": "\\( \\frac{55}{4} \\)"
+      },
+      "correct_option": "D",
+      "correct_answer": "\\( \\frac{55}{4} \\)",
+      "solution": "Given:\n\n\\(\\frac{\\sqrt{264} \\times \\sqrt{330} \\times \\sqrt{1125}}{\\sqrt{1296} \\times \\sqrt{400}}\\)\n\nFormula used:\n\n√(a × b) = √a × √b\n\n√a2 = a\n\nCalculations:\n\nFirst, let us find the prime factors or square roots of the individual terms:\n\n√264 = √(4 × 66) = 2√66\n\n√330 = √(5 × 66)\n\n√1125 = √(225 × 5) = 15√5\n\n√1296 = 36\n\n√400 = 20\n\nNow, substitute these values into the expression:\n\n⇒ \\(\\frac{2\\sqrt{66} \\times \\sqrt{5} \\times \\sqrt{66} \\times 15\\sqrt{5}}{36 \\times 20}\\)\n\nCombine the square root terms:\n\n⇒ \\(\\frac{2 \\times (\\sqrt{66} \\times \\sqrt{66}) \\times (\\sqrt{5} \\times \\sqrt{5}) \\times 15}{36 \\times 20}\\)\n\n⇒ \\(\\frac{2 \\times 66 \\times 5 \\times 15}{36 \\times 20}\\)\n\nSimplify the numerator and denominator:\n\n⇒ \\(\\frac{132 \\times 75}{720}\\)\n\n⇒ \\(\\frac{9900}{720}\\)\n\nDivide both by 180:\n\n⇒ \\(\\frac{990}{72} = \\frac{110}{8} = \\frac{55}{4}\\)\n\n∴ The correct answer is option 4."
+    },
+    {
+      "number": 35,
+      "section": "Mathematics",
+      "section_question_number": 10,
+      "id": "6a9eda1bd191da9c26e1ee33",
+      "passage": "",
+      "question": "Pipe A can fill a tank in 6 hours, pipe B can fill the same tank in 28 hours and pipe C can fill the same tank in 21 hours. The time taken (in hours) by them to fill one-fourth of the same tank if they operate together is:",
+      "options": {
+        "A": "1",
+        "B": "3",
+        "C": "4",
+        "D": "2"
+      },
+      "correct_option": "A",
+      "correct_answer": "1",
+      "solution": "📌 📌 Shortcut Trick\n\nTotal Work (LCM of 6, 28, 21) = 84 units.\n\nEfficiency of A = 14, B = 3, C = 4. Combined Efficiency = 14 + 3 + 4 = 21.\n\nOne-fourth of tank = 84 ÷ 4 = 21 units.\n\nTime taken = 21 ÷ 21 = 1 hour.\n\n∴ The correct answer is 1 hour.\n\nAlternate Method\n\nGiven:\n\nTime taken by Pipe A = 6 hours\n\nTime taken by Pipe B = 28 hours\n\nTime taken by Pipe C = 21 hours\n\n| Pipe | Time (Hours) | Total Capacity (LCM) | Efficiency (units/hr) |\n| Pipe A | 6 | 84 | 14 |\n| Pipe B | 28 | 3 |\n| Pipe C | 21 | 4 |\n\nCalculations:\n\n⇒ Total Capacity of the tank = LCM(6, 28, 21) = 84 units\n\n⇒ Combined efficiency of A, B, and C = 14 + 3 + 4 = 21 units/hour\n\n⇒ One-fourth of the tank capacity = 84 ÷ 4 = 21 units\n\n⇒ Time taken to fill 1/4th tank = (One-fourth Capacity) ÷ (Combined Efficiency)\n\n⇒ Time taken = 21 ÷ 21 = 1 hour\n\n∴ The correct answer is 1 hour.\n\n📌 📌 Additional Information\n\nPipes and Cisterns Efficiency\n\nEfficiency is inversely proportional to the time taken. If a pipe fills a tank in 'x' hours, its work done in 1 hour is 1/x.\n\nCombined Work Formula\n\nIf three pipes fill a tank in x, y, and z hours respectively, the time taken together is 1 / (1/x + 1/y + 1/z)."
+    },
+    {
+      "number": 36,
+      "section": "Mathematics",
+      "section_question_number": 11,
+      "id": "6a9eda204d8c1bb8ea378b76",
+      "passage": "",
+      "question": "A student scores 80 on an assignment that carries a weight of 40%, and 70 on a project that carries a weight of 60%. What is the weighted average score?",
+      "options": {
+        "A": "70",
+        "B": "72",
+        "C": "74",
+        "D": "80"
+      },
+      "correct_option": "C",
+      "correct_answer": "74",
+      "solution": "📌 📌 Shortcut Trick\n\nWeighted Average = (Score 1 × Weight 1) + (Score 2 × Weight 2)\n\nWeighted Average = (80 × 0.40) + (70 × 0.60)\n\nWeighted Average = 32 + 42 = 74\n\n∴ The correct answer is 74.\n\nAlternate Method\n\nGiven:\n\nScore in Assignment = 80\n\nWeight of Assignment = 40%\n\nScore in Project = 70\n\nWeight of Project = 60%\n\nFormula Used:\n\nWeighted Average = Σ(Scorei × Weighti) / ΣWeighti\n\n[Image: https://cdn.testbook.com/tb_solImg_6499109b.png/1789385442.png]\n\nCalculations:\n\n⇒ Contribution of Assignment = 80 × (40/100) = 32\n\n⇒ Contribution of Project = 70 × (60/100) = 42\n\n⇒ Total Weighted Average = 32 + 42\n\n⇒ Total Weighted Average = 74\n\n∴ The correct answer is 74.\n\n📌 📌 Additional Information\n\nWeighted Average Concept\n\nIt is used when different data points contribute differently to the final result. The sum of weights must equal 100% or 1 when using decimals.\n\nCombined Average\n\nIf two groups have averages A1 and A2 with sizes n1 and n2, the combined average is (n1A1 + n2A2) / (n1 + n2)."
+    },
+    {
+      "number": 37,
+      "section": "Mathematics",
+      "section_question_number": 12,
+      "id": "6a9eda240450a599402923e5",
+      "passage": "",
+      "question": "As the multiple pie charts below depict, School A spends 33.3% of its budget on teacher salaries while School B spends 25.5% of its budget on the same. If both have equal total budgets of ₹36,00,000, how much more (in ₹) does School A spend on salaries than School B?\n\n[Image: https://cdn.testbook.com/4f0fe10b-3204-4ee1-b8ac-4fb3b5718bac.png/1788795253.png] [Image: https://cdn.testbook.com/ba1d9352-cf43-436b-ab74-72f596e37c8e.png/1788795252.png]",
+      "options": {
+        "A": "5,00,000",
+        "B": "4,00,000",
+        "C": "2,00,000",
+        "D": "2,80,800"
+      },
+      "correct_option": "D",
+      "correct_answer": "2,80,800",
+      "solution": "Given:\n\n| School | Teacher Salaries (%) | Other Spending (%) |\n| School A | 33.3% | 66.7% |\n| School B | 25.5% | 74.5% |\n\nTotal budget for each school = ₹36,00,000\n\nFormula Used:\n\nAmount spent on Salaries = (Percentage of Salary ÷ 100) × Total Budget\n\nDifference in Spending = Amount spent by School A − Amount spent by School B\n\nCalculation:\n\nAccording to the question,\n\n⇒ Amount spent by School A on salaries = 33.3% of 36,00,000\n\n⇒ Amount spent by School A = (33.3 ÷ 100) × 36,00,000 = 0.333 × 36,00,000 = ₹11,98,800\n\n⇒ Amount spent by School B on salaries = 25.5% of 36,00,000\n\n⇒ Amount spent by School B = (25.5 ÷ 100) × 36,00,000 = 0.255 × 36,00,000 = ₹9,18,000\n\n⇒ Difference in spending = ₹11,98,800 − ₹9,18,000\n\n⇒ Difference = ₹2,80,800\n\nAlternatively, since the total budget is the same:\n\n⇒ Difference in percentage = 33.3% − 25.5% = 7.8%\n\n⇒ Difference in amount = 7.8% of 36,00,000 = (7.8 ÷ 100) × 36,00,000 = 0.078 × 36,00,000 = ₹2,80,800\n\n∴ The correct answer is 2,80,800."
+    },
+    {
+      "number": 38,
+      "section": "Mathematics",
+      "section_question_number": 13,
+      "id": "6a9eda2a33a783a975330733",
+      "passage": "",
+      "question": "What is the mean proportional between \\( 3 + \\sqrt{2} \\) and \\( 12 - \\sqrt{32} \\)?",
+      "options": {
+        "A": "\\( 3\\sqrt{7} \\)",
+        "B": "\\( 3\\sqrt{6} \\)",
+        "C": "\\( 2\\sqrt{6} \\)",
+        "D": "\\( 2\\sqrt{7} \\)"
+      },
+      "correct_option": "D",
+      "correct_answer": "\\( 2\\sqrt{7} \\)",
+      "solution": "📌 📌 Shortcut Trick\n\nMean proportional between a and b is given by √(a × b).\n\nGiven values: a = 3 + √2 and b = 12 − √32.\n\nSimplify b: 12 − √(16 × 2) = 12 − 4√2 = 4(3 − √2).\n\nMean Proportional = √[(3 + √2) × 4(3 − √2)] = √[4 × (32 − (√2)2)] = √[4 × (9 − 2)] = √(4 × 7) = 2√7.\n\n∴ The correct answer is 2√7.\n\nAlternate Method\n\nGiven:\n\nFirst number (a) = 3 + √2\n\nSecond number (b) = 12 − √32\n\nFormula Used:\n\nMean Proportional (M.P.) = √(a × b)\n\n[Image: https://cdn.testbook.com/tb_solImg_427f14b3.png/1789385456.png]\n\nCalculations:\n\n⇒ b = 12 − √(16 × 2) = 12 − 4√2\n\n⇒ b = 4(3 − √2)\n\n⇒ M.P. = √[(3 + √2) × 4(3 − √2)]\n\n⇒ M.P. = √[4 × (3 + √2)(3 − √2)]\n\n⇒ Using identity (x + y)(x − y) = x2 − y2\n\n⇒ M.P. = √[4 × (32 − (√2)2)]\n\n⇒ M.P. = √[4 × (9 − 2)]\n\n⇒ M.P. = √(4 × 7)\n\n⇒ M.P. = 2√7\n\n∴ The correct answer is 2√7.\n\n📌 📌 Additional Information\n\nThird Proportional\n\nThe third proportional of two numbers a and b is defined as the value c such that a : b = b : c, which gives c = b2/a.\n\nFourth Proportional\n\nThe fourth proportional of three numbers a, b, and c is the value d such that a : b = c : d, which gives d = (b × c)/a.\n\nContinued Proportion\n\nThree quantities a, b, c are in continued proportion if a/b = b/c, where b is the mean proportional between a and c."
+    },
+    {
+      "number": 39,
+      "section": "Mathematics",
+      "section_question_number": 14,
+      "id": "6a9eda2f56d9ddd4e2605431",
+      "passage": "",
+      "question": "If \\( \\cos A = \\frac{9}{41} \\), A is an acute angle, then find the value of \\( \\text{cosec}A \\cos A + \\sec A \\sin A \\).",
+      "options": {
+        "A": "\\( 5\\frac{317}{360} \\)",
+        "B": "\\( 4\\frac{241}{360} \\)",
+        "C": "\\( 2\\frac{131}{180} \\)",
+        "D": "\\( 3\\frac{119}{180} \\)"
+      },
+      "correct_option": "B",
+      "correct_answer": "\\( 4\\frac{241}{360} \\)",
+      "solution": "📌 📌 Shortcut Trick\n\nGiven cos A = 9/41. This belongs to the Pythagorean triplet (9, 40, 41).\n\nThe expression is cosec A cos A + sec A sin A, which simplifies to cot A + tan A.\n\nSince cos A = Base/Hypotenuse, then Base = 9 and Perpendicular = 40.\n\nExpression = 9/40 + 40/9 = (81 + 1600) / 360 = 1681/360.\n\n∴ The correct answer is 4(241)/(360).\n\nAlternate Method\n\n[Image: https://cdn.testbook.com/tb_solImg_b882afb0.png/1789385457.png]\n\nGiven: cos A = 9/41, where A is an acute angle.\n\nFormula Used:\n\n⇒ cos A = Base / Hypotenuse\n\n⇒ sin A = Perpendicular / Hypotenuse\n\n⇒ cosec A = 1 / sin A | sec A = 1 / cos A\n\nCalculations:\n\n⇒ Base (B) = 9, Hypotenuse (H) = 41\n\n⇒ Perpendicular (P) = √(H2 − B2) = √(412 − 92) = √(1681 − 81) = √1600 = 40\n\n⇒ Expression = cosec A cos A + sec A sin A\n\n⇒ Expression = (1/sin A) × cos A + (1/cos A) × sin A\n\n⇒ Expression = cos A / sin A + sin A / cos A = cot A + tan A\n\n⇒ Expression = 9/40 + 40/9\n\n⇒ Expression = (9 × 9 + 40 × 40) / (40 × 9)\n\n⇒ Expression = (81 + 1600) / 360 = 1681 / 360\n\n⇒ Expression = 4 + 241/360 = 4(241)/(360)\n\n∴ The correct answer is 4(241)/(360).\n\n📌 📌 Additional Information\n\nTrigonometric Identities\n\nThe fundamental identity is sin2A + cos2A = 1. Also, tan A + cot A = 1/(sin A cos A) = sec A cosec A.\n\nPythagorean Triplets\n\nCommon triplets include (3, 4, 5), (5, 12, 13), (8, 15, 17), (7, 24, 25), and (9, 40, 41).\n\nReciprocal Relations\n\nsin A = 1/cosec A, cos A = 1/sec A, and tan A = 1/cot A."
+    },
+    {
+      "number": 40,
+      "section": "Mathematics",
+      "section_question_number": 15,
+      "id": "6a9eda33e13c2f8aa41f7e58",
+      "passage": "",
+      "question": "Simplify the following expression:\n\n(2a + 3b + 4c)2 + (2a − 3b − 4c)2 − 8a2 − 18b2 −32c2",
+      "options": {
+        "A": "12bc",
+        "B": "48bc",
+        "C": "24ab",
+        "D": "16ac"
+      },
+      "correct_option": "B",
+      "correct_answer": "48bc",
+      "solution": "📌 📌 Shortcut Trick\n\nUse the algebraic identity: (x + y)2 + (x − y)2 = 2(x2 + y2).\n\nLet x = 2a and y = (3b + 4c).\n\nThe expression becomes: 2[(2a)2 + (3b + 4c)2] − 8a2 − 18b2 − 32c2.\n\nExpanding gives: 8a2 + 2(9b2 + 16c2 + 24bc) − 8a2 − 18b2 − 32c2 = 48bc.\n\n∴ The correct answer is 48bc.\n\nAlternate Method\n\nGiven: (2a + 3b + 4c)2 + (2a − 3b − 4c)2 − 8a2 − 18b2 − 32c2\n\nFormula Used: (x + y + z)2 = x2 + y2 + z2 + 2xy + 2yz + 2zx\n\n⇒ Expand (2a + 3b + 4c)2: 4a2 + 9b2 + 16c2 + 12ab + 24bc + 16ca\n\n⇒ Expand (2a − 3b − 4c)2: 4a2 + 9b2 + 16c2 − 12ab + 24bc − 16ca\n\n⇒ Adding both expansions: (4a2 + 4a2) + (9b2 + 9b2) + (16c2 + 16c2) + (12ab − 12ab) + (24bc + 24bc) + (16ca − 16ca)\n\n⇒ Result of addition: 8a2 + 18b2 + 32c2 + 48bc\n\n⇒ Subtracting the remaining terms: (8a2 + 18b2 + 32c2 + 48bc) − 8a2 − 18b2 − 32c2\n\n⇒ Final simplified value: 48bc\n\n∴ The correct answer is 48bc.\n\n📌 📌 Additional Information\n\nSquare of a Trinomial\n\nThe general expansion is (a + b + c)2 = a2 + b2 + c2 + 2(ab + bc + ca). Signs of terms change based on the signs of a, b, and c.\n\nSum and Difference of Squares\n\n(x + y)2 + (x − y)2 = 2(x2 + y2) and (x + y)2 − (x − y)2 = 4xy.\n\nAlgebraic Identities\n\nStandard identities like (a − b)2 = a2 − 2ab + b2 are essential for simplifying complex polynomial expressions."
+    },
+    {
+      "number": 41,
+      "section": "Mathematics",
+      "section_question_number": 16,
+      "id": "6a9eda379bf5d7d6e9141ea3",
+      "passage": "",
+      "question": "A cylindrical tank of radius 2 m and height 7 m is completely filled with water. After 10% of the water leaks out, in a larger tank the remaining water is mixed with milk in the ratio 4 : 1. How many litres of milk is added to the water in the larger tank? (Use π = 22/7)",
+      "options": {
+        "A": "19800",
+        "B": "18400",
+        "C": "17800",
+        "D": "19400"
+      },
+      "correct_option": "A",
+      "correct_answer": "19800",
+      "solution": "📌 📌 Shortcut Trick\n\nVolume of cylinder = πr2h = (22/7) × 22 × 7 = 88 m3.\n\nRemaining water after 10% leak = 90% of 88 = 79.2 m3.\n\nConvert to litres: 79.2 × 1000 = 79200 litres.\n\nMilk added (Ratio Water:Milk = 4:1) = 79200 ÷ 4 = 19800 litres.\n\n∴ The correct answer is 19800.\n\nAlternate Method\n\nGiven:\n\nRadius of cylindrical tank (r) = 2 m\n\nHeight of cylindrical tank (h) = 7 m\n\nLeakage percentage = 10%\n\nRatio of Water to Milk in larger tank = 4 : 1\n\n[Image: https://cdn.testbook.com/tb_solImg_b02b583c.png/1789385479.png]\n\nCalculations:\n\n⇒ Total Volume of the tank = π × r2 × h\n\n⇒ Volume = (22/7) × 2 × 2 × 7 = 88 m3\n\n⇒ Since 1 m3 = 1000 litres, Total Water = 88 × 1000 = 88000 litres\n\n⇒ Water leaked = 10% of 88000 = 8800 litres\n\n⇒ Remaining water = 88000 − 8800 = 79200 litres\n\n⇒ According to the ratio Water : Milk = 4 : 1\n\n⇒ 4 units = 79200 litres\n\n⇒ 1 unit (Milk) = 79200 ÷ 4\n\n⇒ Milk added = 19800 litres\n\n∴ The correct answer is 19800.\n\n📌 📌 Additional Information\n\nVolume of Cylinder\n\nThe volume of a cylinder is calculated as V = πr2h, where r is the radius and h is the height.\n\nUnit Conversion\n\nIn metric measurements, 1 cubic metre (m3) is exactly equal to 1000 litres.\n\nRatio and Proportion\n\nIf a quantity is divided in ratio a:b, the value of the second part is (b/a) × first part."
+    },
+    {
+      "number": 42,
+      "section": "Mathematics",
+      "section_question_number": 17,
+      "id": "6a9eda3c4d8c1bb8ea378e4a",
+      "passage": "",
+      "question": "Given that 1160.26 = x, 1160.1 = y and xz = y4, then the value of z is close to:",
+      "options": {
+        "A": "2.42",
+        "B": "1.54",
+        "C": "3.39",
+        "D": "0.58"
+      },
+      "correct_option": "B",
+      "correct_answer": "1.54",
+      "solution": "Given:\n\n1160.26 = x\n\n1160.1 = y\n\nxz = y4\n\nFormula used:\n\n(am)n = am × n\n\nIf am = an, then m = n\n\nCalculations:\n\nSubstitute the values of x and y in the given equation xz = y4:\n\n⇒ (1160.26)z = (1160.1)4\n\nUsing the power rule (am)n = am × n:\n\n⇒ 1160.26 × z = 1160.1 × 4\n\n⇒ 1160.26z = 1160.4\n\nSince the bases are equal, we can equate the exponents:\n\n⇒ 0.26z = 0.4\n\n⇒ z = 0.4 ÷ 0.26\n\n⇒ z = 40 ÷ 26\n\n⇒ z = 20 ÷ 13\n\n⇒ z ≈ 1.5384...\n\nRounding to two decimal places, we get z ≈ 1.54.\n\n∴ The correct answer is option 2 (1.54)."
+    },
+    {
+      "number": 43,
+      "section": "Mathematics",
+      "section_question_number": 18,
+      "id": "6a9eda40e13c2f8aa41f7f4d",
+      "passage": "",
+      "question": "A bus leaves City A at 7:00 a.m. and travels at 48 km/h. At 10:00 a.m., the driver stops for a 30-minute break. Then he continues at 60 km/h. Find the time he reaches City B, which is 300 km from City A.",
+      "options": {
+        "A": "1:10 pm",
+        "B": "12:56 pm",
+        "C": "1:06 pm",
+        "D": "1:30 pm"
+      },
+      "correct_option": "C",
+      "correct_answer": "1:06 pm",
+      "solution": "📌 📌 Shortcut Trick\n\nDistance covered in first 3 hours (7 am to 10 am) = 48 × 3 = 144 km.\n\nRemaining distance = 300 − 144 = 156 km.\n\nTime for remaining distance = 156 ÷ 60 = 2.6 hours = 2 hours 36 minutes.\n\nTotal time after 10 am = 30 min (break) + 2 hours 36 min = 3 hours 6 minutes.\n\nArrival time = 10:00 am + 3 hours 6 minutes = 1:06 pm.\n\n∴ The correct answer is 1:06 pm.\n\nAlternate Method\n\nGiven: Total distance = 300 km, Initial speed = 48 km/h, Break time = 30 min, New speed = 60 km/h.\n\nFormula Used: Distance = Speed × Time; Time = Distance ÷ Speed\n\n[Image: https://cdn.testbook.com/tb_solImg_0ebb3e3a.png/1789385512.png]\n\n⇒ Distance covered from 7:00 am to 10:00 am = 48 km/h × 3 h = 144 km.\n\n⇒ Remaining distance to City B = 300 km − 144 km = 156 km.\n\n⇒ Time taken to cover remaining distance = 156 ÷ 60 = 2.6 hours.\n\n⇒ Convert 0.6 hours to minutes: 0.6 × 60 = 36 minutes.\n\n⇒ Total time spent after 10:00 am = Break time + Travel time = 30 min + 2 h 36 min = 3 h 06 min.\n\n⇒ Arrival time at City B = 10:00 am + 3 hours 06 minutes = 1:06 pm.\n\n∴ The correct answer is 1:06 pm.\n\n📌 📌 Additional Information\n\nAverage Speed with Breaks\n\nAverage Speed = Total Distance ÷ Total Time (including stoppage time). In this case, Total Time = 6 hours 6 minutes.\n\nRelative Speed\n\nWhen two objects move in the same direction, relative speed is the difference of their speeds; in opposite directions, it is the sum.\n\nUnit Conversion\n\nTo convert km/h to m/s, multiply by 5/18. To convert m/s to km/h, multiply by 18/5."
+    },
+    {
+      "number": 44,
+      "section": "Mathematics",
+      "section_question_number": 19,
+      "id": "6a9eda453ed28e7aa26cb606",
+      "passage": "",
+      "question": "In a local club election, the two candidates received votes in the ratio 7 : 5. If the total number of votes cast was 360, how many votes did the winning candidate receive?",
+      "options": {
+        "A": "200",
+        "B": "240",
+        "C": "180",
+        "D": "210"
+      },
+      "correct_option": "D",
+      "correct_answer": "210",
+      "solution": "📌 📌 Shortcut Trick\n\nRatio of votes = 7 : 5\n\nTotal ratio parts = 7 + 5 = 12 units\n\n12 units = 360 votes ⇒ 1 unit = 30 votes\n\nWinning candidate (higher ratio) = 7 units = 7 × 30 = 210\n\n∴ The correct answer is 210.\n\nAlternate Method\n\nGiven:\n\nRatio of votes between two candidates = 7 : 5\n\nTotal number of votes cast = 360\n\nFormula Used:\n\nValue of a part = (Total Value ÷ Sum of Ratio parts) × Specific Ratio part\n\n[Image: https://cdn.testbook.com/tb_solImg_1dc7840c.png/1789385542.png]\n\nCalculations:\n\n⇒ Let the votes received by the candidates be 7x and 5x.\n\n⇒ Total votes = 7x + 5x = 12x\n\n⇒ 12x = 360\n\n⇒ x = 360 ÷ 12\n\n⇒ x = 30\n\n⇒ Votes for winning candidate = 7x = 7 × 30\n\n⇒ Votes for winning candidate = 210\n\n∴ The correct answer is 210.\n\n📌 📌 Additional Information\n\nRatio and Proportion\n\nIf a total quantity 'T' is divided in the ratio a : b, then the first part is [a/(a+b)] × T and the second part is [b/(a+b)] × T.\n\nWinning Margin\n\nThe margin of victory is the difference between the winner's votes and the runner-up's votes. In this case, (7x − 5x) = 2x = 60 votes."
+    },
+    {
+      "number": 45,
+      "section": "Mathematics",
+      "section_question_number": 20,
+      "id": "6a9eda485a4f728d1fd4cf5a",
+      "passage": "",
+      "question": "Evaluate: 16 - 5 × 3 + 19",
+      "options": {
+        "A": "20",
+        "B": "22",
+        "C": "18",
+        "D": "19"
+      },
+      "correct_option": "A",
+      "correct_answer": "20",
+      "solution": "Given:\n\nExpression: 16 − 5 × 3 + 19\n\nFormula used:\n\nAccording to the BODMAS/VBODMAS rule, the order of operations is:\n\n1. Multiplication (×)\n\n2. Addition (+)\n\n3. Subtraction (−)\n\nCalculations:\n\nThe given expression is 16 − 5 × 3 + 19\n\nFirst, perform the multiplication:\n\n⇒ 16 − 15 + 19\n\nNext, perform the addition (grouping positive terms):\n\n⇒ 16 + 19 − 15\n\n⇒ 35 − 15\n\nFinally, perform the subtraction:\n\n⇒ 20\n\n∴ The correct answer is option (1)."
+    },
+    {
+      "number": 46,
+      "section": "Mathematics",
+      "section_question_number": 21,
+      "id": "6a9eda4dd191da9c26e1f212",
+      "passage": "",
+      "question": "Weight of Manoj is \\( \\frac{5}{7} \\) times of weight of Sanju. By what fraction weight of Sanju is more than the weight of Manoj?",
+      "options": {
+        "A": "\\( \\frac{3}{7} \\)",
+        "B": "\\( \\frac{2}{5} \\)",
+        "C": "\\( \\frac{7}{5} \\)",
+        "D": "\\( \\frac{2}{7} \\)"
+      },
+      "correct_option": "B",
+      "correct_answer": "\\( \\frac{2}{5} \\)",
+      "solution": "📌 📌 Shortcut Trick\n\nRatio of weights of Manoj and Sanju is 5 : 7.\n\nDifference in weight units = 7 − 5 = 2 units.\n\nFraction more = Difference / Manoj's weight = 2 / 5.\n\n∴ The correct answer is (2)/(5).\n\nAlternate Method\n\nGiven:\n\nWeight of Manoj = (5/7) × Weight of Sanju\n\n[Image: https://cdn.testbook.com/tb_solImg_3718250d.png/1789385544.png]\n\nCalculations:\n\n⇒ Let the weight of Sanju be 7 units.\n\n⇒ Weight of Manoj = (5/7) × 7 = 5 units.\n\n⇒ Difference in weight = Weight of Sanju − Weight of Manoj\n\n⇒ Difference = 7 − 5 = 2 units.\n\n⇒ Required fraction = Difference / Weight of Manoj\n\n⇒ Required fraction = 2 / 5.\n\n∴ The correct answer is (2)/(5).\n\n📌 📌 Additional Information\n\nPercentage Increase\n\nTo find the percentage by which Sanju is heavier than Manoj: (Difference / Manoj) × 100 = (2/5) × 100 = 40%.\n\nRatio and Proportion\n\nIf A = (x/y)B, then the ratio A : B is x : y. The fraction by which B is more than A is (y − x) / x."
+    },
+    {
+      "number": 47,
+      "section": "Mathematics",
+      "section_question_number": 22,
+      "id": "6a9eda55ad8f28736fa547d6",
+      "passage": "",
+      "question": "A man covered a total distance of 800 km on motor bike. For the first 12 hours, the speed was 50 km/hr and for the rest of the journey, it came down to 25 km/hr. The average speed (in km/hr) was:",
+      "options": {
+        "A": "48",
+        "B": "36",
+        "C": "40",
+        "D": "42"
+      },
+      "correct_option": "C",
+      "correct_answer": "40",
+      "solution": "📌 📌 Shortcut Trick\n\nDistance 1 = 12 hours × 50 km/hr = 600 km\n\nDistance 2 = 800 km − 600 km = 200 km\n\nTime 2 = 200 km ÷ 25 km/hr = 8 hours\n\nAverage Speed = Total Distance ÷ Total Time = 800 km ÷ (12 + 8) hours\n\n∴ The correct answer is 40 km/hr.\n\nAlternate Method\n\nGiven:\n\nTotal Distance = 800 km\n\nTime for first part (t1) = 12 hours\n\nSpeed for first part (s1) = 50 km/hr\n\nSpeed for second part (s2) = 25 km/hr\n\nFormula Used:\n\nDistance = Speed × Time\n\nAverage Speed = Total Distance ÷ Total Time\n\n[Image: https://cdn.testbook.com/tb_solImg_3caa90f4.png/1789385576.png]\n\nCalculations:\n\n⇒ Distance covered in first 12 hours = 12 × 50 = 600 km\n\n⇒ Remaining distance = 800 − 600 = 200 km\n\n⇒ Time taken for remaining distance = 200 ÷ 25 = 8 hours\n\n⇒ Total time taken = 12 + 8 = 20 hours\n\n⇒ Average speed = 800 ÷ 20 = 40 km/hr\n\n∴ The correct answer is 40 km/hr.\n\n📌 📌 Additional Information\n\nAverage Speed (Equal Distances)\n\nIf a journey is divided into two equal distances with speeds x and y, Average Speed = 2xy ÷ (x + y).\n\nRelative Speed\n\nFor two objects moving in the same direction, relative speed is the difference of speeds; in opposite directions, it is the sum of speeds.\n\nUnit Conversion\n\nTo convert km/hr to m/s, multiply by 5/18. To convert m/s to km/hr, multiply by 18/5."
+    },
+    {
+      "number": 48,
+      "section": "Mathematics",
+      "section_question_number": 23,
+      "id": "6a9eda5a0450a5994029268a",
+      "passage": "",
+      "question": "A sum of ₹5,000 is invested for 2 years at 8% per annum. Find the difference between the compound interest and the simple interest (in ₹), if the interest is compounded annually.",
+      "options": {
+        "A": "₹20",
+        "B": "₹50",
+        "C": "₹80",
+        "D": "₹32"
+      },
+      "correct_option": "D",
+      "correct_answer": "₹32",
+      "solution": "📌 📌 Shortcut Trick\n\nFor a period of 2 years, the difference between Compound Interest (CI) and Simple Interest (SI) is given by the formula: Difference = P × (R/100)2.\n\nDifference = 5000 × (8/100) × (8/100)\n\nDifference = 5000 × (64/10000) = 5 × 6.4 = 32\n\n∴ The correct answer is ₹32.\n\nAlternate Method\n\nGiven:\n\nPrincipal (P) = ₹5,000\n\nRate (R) = 8% per annum\n\nTime (T) = 2 years\n\n[Image: https://cdn.testbook.com/tb_solImg_dc597973.png/1789385566.png]\n\nCalculations:\n\n⇒ Simple Interest (SI) for 2 years = (P × R × T) / 100\n\n⇒ SI = (5000 × 8 × 2) / 100 = ₹800\n\n⇒ Amount (A) for Compound Interest = P(1 + R/100)T\n\n⇒ A = 5000(1 + 8/100)2 = 5000(1.08)2\n\n⇒ A = 5000 × 1.1664 = ₹5832\n\n⇒ Compound Interest (CI) = A − P = 5832 − 5000 = ₹832\n\n⇒ Difference = CI − SI = 832 − 800 = ₹32\n\n∴ The correct answer is ₹32.\n\n📌 📌 Additional Information\n\nDifference for 3 Years\n\nThe difference between CI and SI for 3 years is given by P(R/100)2 × (3 + R/100).\n\nEffective Rate Method\n\nFor 2 years at R%, effective SI is 2R% and effective CI is (2R + R2/100)%. The difference is always (R2/100)% of Principal."
+    },
+    {
+      "number": 49,
+      "section": "Mathematics",
+      "section_question_number": 24,
+      "id": "6a9eda5ed015f3173c4f51b2",
+      "passage": "",
+      "question": "Find the simple interest (in ₹) on ₹1,200 at an interest rate of 6% per month in 10 months.",
+      "options": {
+        "A": "80",
+        "B": "720",
+        "C": "60",
+        "D": "120"
+      },
+      "correct_option": "B",
+      "correct_answer": "720",
+      "solution": "📌 📌 Shortcut Trick\n\nTotal interest percentage = Rate per month × Number of months\n\nTotal interest % = 6% × 10 = 60%\n\nSimple Interest = 60% of ₹1,200 = 0.60 × 1,200 = ₹720\n\n∴ The correct answer is ₹720.\n\nAlternate Method\n\n[Image: https://cdn.testbook.com/tb_solImg_5c42d840.png/1789385573.png]\n\nGiven:\n\nPrincipal (P) = ₹1,200\n\nRate of Interest (R) = 6% per month\n\nTime (T) = 10 months\n\nFormula Used:\n\nSimple Interest (SI) = (P × R × T) / 100\n\nCalculations:\n\n⇒ SI = (1,200 × 6 × 10) / 100\n\n⇒ SI = 12 × 6 × 10\n\n⇒ SI = 72 × 10\n\n⇒ SI = 720\n\n∴ The correct answer is ₹720.\n\n📌 📌 Additional Information\n\nRate and Time Units\n\nAlways ensure that the Rate and Time are in the same unit (e.g., both per month or both per year) before applying the formula.\n\nTotal Amount Formula\n\nThe total amount (A) to be paid back is the sum of Principal and Interest: A = P + SI.\n\nAnnual Equivalent Rate\n\nA rate of 6% per month is equivalent to an annual simple interest rate of 6% × 12 = 72% per annum."
+    },
+    {
+      "number": 50,
+      "section": "Mathematics",
+      "section_question_number": 25,
+      "id": "6a9eda6368b5f82f80f99f8c",
+      "passage": "",
+      "question": "The income of Raman is ₹43,000. He saves 26% of his income. If his income increases by 20% and expenditure increases by 40%, then his savings will:",
+      "options": {
+        "A": "decrease by ₹4,133",
+        "B": "increase by ₹4,133",
+        "C": "increase by ₹4,131",
+        "D": "decrease by ₹4,128"
+      },
+      "correct_option": "D",
+      "correct_answer": "decrease by ₹4,128",
+      "solution": "📌 📌 Shortcut Trick\n\nInitial Income = 100, Savings = 26, Expenditure = 74.\n\nNew Income = 100 + 20% = 120.\n\nNew Expenditure = 74 + 40% of 74 = 74 + 29.6 = 103.6.\n\nNew Savings = 120 − 103.6 = 16.4.\n\nChange in Savings = 16.4 − 26 = −9.6 units.\n\nValue of 100 units = ₹43,000 ⇒ 1 unit = ₹430. Change = 9.6 × 430 = ₹4,128 (Decrease).\n\n∴ The correct answer is decrease by ₹4,128.\n\nAlternate Method\n\nGiven: Initial Income = ₹43,000, Savings % = 26%, Income Increase = 20%, Expenditure Increase = 40%.\n\nFormula Used: Income = Expenditure + Savings\n\n[Image: https://cdn.testbook.com/tb_solImg_0c1f4286.png/1789385599.png]\n\n⇒ Initial Savings = 26% of 43,000 = 0.26 × 43,000 = ₹11,180\n\n⇒ Initial Expenditure = 43,000 − 11,180 = ₹31,820\n\n⇒ New Income = 43,000 + 20% of 43,000 = 43,000 + 8,600 = ₹51,600\n\n⇒ New Expenditure = 31,820 + 40% of 31,820 = 31,820 + 12,728 = ₹44,548\n\n⇒ New Savings = 51,600 − 44,548 = ₹7,052\n\n⇒ Change in Savings = 11,180 − 7,052 = ₹4,128\n\n⇒ Since New Savings < Initial Savings, it is a decrease.\n\n∴ The correct answer is decrease by ₹4,128.\n\n📌 📌 Additional Information\n\nPercentage Change Formula\n\nPercentage change = (Final Value − Initial Value) / Initial Value × 100. A negative result indicates a decrease.\n\nIncome-Expenditure Relation\n\nIncome = Expenditure + Savings. If income and expenditure change by different percentages, the savings change can be calculated using the weighted average or deviation method."
+    },
+    {
+      "number": 51,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 1,
+      "id": "6a9eda68ba8a037a5d9f1d6a",
+      "passage": "",
+      "question": "Each letter in the word YANKING is arranged in the English alphabetical order. How many letters are there in the English alphabetical order between the letter which is first from the left and the one which is fourth from the right in the new letter cluster thus formed?",
+      "options": {
+        "A": "12",
+        "B": "9",
+        "C": "13",
+        "D": "11"
+      },
+      "correct_option": "B",
+      "correct_answer": "9",
+      "solution": "The logic follows here,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab632571efbcaa920899be1.png] Original Word: YANKING\n\n| Given Letters | Y(25) | A(1) | N(14) | K(11) | I(9) | N(14) | G(7) |\n| Alphabetical Order | A(1) | G(7) | I(9) | K(11) | N(14) | N(14) | Y(25) |\n\nNew letter-group: AGIKNNY\n\nLeft A G I K N N Y Right\n\nThe letter which is first from the left is A.\n\nThe letter which is fourth from the right is K\n\nThe letters between A and K are: B, C, D, E, F, G, H, I, J\n\nTotal 9 letters.\n\nHence, the correct answer is \"Option 2\""
+    },
+    {
+      "number": 52,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 2,
+      "id": "6a9eda6ce13c2f8aa41f8187",
+      "passage": "",
+      "question": "In this question, a question is followed by two statements numbered (I) and (II). You have to decide whether the data provided in the statements are sufficient to answer the question. Read both the statements and decide the appropriate answer.\n\nAmong five sticks, V, H, Y, D and N each having a different height, which stick is the tallest?\n\n(I) H is shorter than V but taller than Y.\n\n(II) D is taller than N.",
+      "options": {
+        "A": "Data in Statement II alone is sufficient to answer the question while data in statement I is not",
+        "B": "Both statements I and II together are NOT sufficient to answer the question",
+        "C": "Data in Statement I alone is sufficient to answer the question while data in statement II is not",
+        "D": "Both statements I and II together (and not statement I alone or statement II alone) are sufficient to answer the question."
+      },
+      "correct_option": "B",
+      "correct_answer": "Both statements I and II together are NOT sufficient to answer the question",
+      "solution": "To determine which stick is the tallest among five sticks V, H, Y, D, and N, we need to analyze the information provided in the statements.\n\nFrom Statement (I):\n\nH is shorter than V but taller than Y.: V > H > Y\n\nFrom this statement alone, we know that V is taller than H and Y. However, we have no information about sticks D and N. Therefore, Statement (I) alone is not sufficient to identify the tallest stick.\n\nFrom Statement (II):\n\nD is taller than N.D > N\n\nFrom this statement alone, we only know the relative height of two sticks. We have no information about V, H, or Y. Therefore, Statement (II) alone is not sufficient to identify the tallest stick.\n\nCombining Statement (I) and Statement (II):\n\nWhen we combine both statements, we have two separate sets of comparisons:\n\nV > H > Y\n\nD > N\n\nEven after combining the data, there is no information provided to compare the heights of the sticks in the first group (V, H, Y) with the sticks in the second group (D, N). We cannot determine if V is taller than D or if D is taller than V.\n\nSince we cannot establish a definitive relationship between all five sticks, we cannot identify which one is the tallest.\n\nThus, both statements I and II together are NOT sufficient to answer the question.\n\nHence, the correct answer is \"option 2\"."
+    },
+    {
+      "number": 53,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 3,
+      "id": "6a9eda7111b50a92e83f3c53",
+      "passage": "",
+      "question": "If ‘A’ stands for ‘+’, ‘B’ stands for ‘−’, ‘C’ stands for ‘×’ and ‘D’ stands for ‘÷’, then what will come in place of the question mark (?) in the following equation?\n\n80 D 10 C 3 A 12 B 7 = ?",
+      "options": {
+        "A": "29",
+        "B": "30",
+        "C": "27",
+        "D": "28"
+      },
+      "correct_option": "A",
+      "correct_answer": "29",
+      "solution": "The logic follows here,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab6335c3fe2fdfb16b67bd5.png] Given Operators:\n\n| Letter | Operator |\n| A | + |\n| B | − |\n| C | × |\n| D | ÷ |\n\nGiven Equation :80 D 10 C 3 A 12 B 7 = ?\n\nReplace the letters with their respective mathematical signs using BODMAS:\n\n= 80 ÷ 10 × 3 + 12 − 7\n\n= 8 × 3 + 12 − 7\n\n= 24 + 12 − 7\n\n= 36 − 7\n\n= 29\n\nThe final value of the expression is 29.\n\nHence, the correct answer is \"option 1\""
+    },
+    {
+      "number": 54,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 4,
+      "id": "6a9eda750dd989dcf70dc412",
+      "passage": "",
+      "question": "Refer to the given number series and answer the question that follows. Counting to be done from left to right only. All numbers are single-digit numbers.\n\n(Left) 6 3 7 1 2 3 8 6 4 2 9 7 1 3 8 5 3 2 1 9 6 4 (Right)\n\nHow many such odd digits are there, each of which is immediately preceded by an even digit and also immediately followed by an even digit?",
+      "options": {
+        "A": "Three",
+        "B": "None",
+        "C": "One",
+        "D": "Two"
+      },
+      "correct_option": "C",
+      "correct_answer": "One",
+      "solution": "The given number series is:\n\n(Left) 6 3 7 1 2 3 8 6 4 2 9 7 1 3 8 5 3 2 1 9 6 4 (Right)\n\nRequired condition: Even Digit → Odd Digit → Even Digit\n\n(Left) 6 3 7 1 2 3 8 6 4 2 9 7 1 3 8 5 3 2 1 9 6 4 (Right)\n\nThere is only one such odd digit that is preceded by an even digit and followed by an even digit. 2 3 8\n\nHence, the correct answer is 'Option 3'."
+    },
+    {
+      "number": 55,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 5,
+      "id": "6a9eda7a3ed28e7aa26cb989",
+      "passage": "",
+      "question": "A question is followed by two statements numbered (I) and (II). You have to decide whether the data provided in the statements is sufficient to answer the question. Read both the statements and select the appropriate answer.\n\nQ. Amu, Bari, Cona, Dinu and Ess are sitting around a circular table, facing the centre. Who sits to the immediate right of Cona?\n\n(I) Amu sits second to the right of Bari. Cona sits second to the left of Bari.\n\n(II) Dinu sits second to the right of Ess. Amu sits to the immediate right of Dinu.",
+      "options": {
+        "A": "Data in statements I and II together are NOT sufficient to answer the question.",
+        "B": "Both statements I and II together (and not statement I alone or statement II alone) are sufficient to answer the question.",
+        "C": "Data in statement II alone is sufficient to answer the question while data in statement I is not.",
+        "D": "Data in statement I alone is sufficient to answer the question while data in statement II is not."
+      },
+      "correct_option": "B",
+      "correct_answer": "Both statements I and II together (and not statement I alone or statement II alone) are sufficient to answer the question.",
+      "solution": "To determine who sits to the immediate right of Cona, we need to analyze the seating arrangement of five people (Amu, Bari, Cona, Dinu, and Ess) around a circular table facing the centre.\n\nFrom Statement (I): Amu sits second to the right of Bari. Cona sits second to the left of Bari.\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab63532a2b39eb3f95d93cc.png]\nTherefore, we cannot determine who is to the immediate right of Cona. Statement I alone is not sufficient.\n\nFrom Statement (II):\n\nDinu sits second to the right of Ess. Amu sits to the immediate right of Dinu.\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab63532a2b39eb3f95d93ce.png]\nStatement II gives the relative positions of Ess, Dinu, and Amu, but it does not mention Cona. Therefore, Statement II alone is not sufficient.\n\nCombining Statement (I) and Statement (II):\n\n1. From Statement I: Bari is the reference. Amu is 2nd to the right, and Cona is 2nd to the left (which is 3rd to the right).\n\n2. From Statement II: Amu is to the immediate right of Dinu. This means Dinu must be 1st to the right of Bari.\n\nBy combining both statements, we find that Ess sits to the immediate right of Cona.\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab63532a2b39eb3f95d93cf.png]\n\nBoth statements I and II together are necessary to answer the question.\n\nHence, the correct answer is \"option 2\""
+    },
+    {
+      "number": 56,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 6,
+      "id": "6a9eda7e5a4f728d1fd4d25e",
+      "passage": "",
+      "question": "B, D, E, P, S, T and W are sitting around a circular table, facing the centre of the table.\n\nOnly two people sit between B and T when counted from the left of T. E sits third to the left of W. P sits to the immediate right of W. P sits second to the left of B. S is not an immediate neighbor of E. How many people sit between D and W when counted from the right of D?",
+      "options": {
+        "A": "One",
+        "B": "Two",
+        "C": "Four",
+        "D": "Three"
+      },
+      "correct_option": "A",
+      "correct_answer": "One",
+      "solution": "Given: B, D, E, P, S, T and W are sitting around a circular table, facing the centre of the table.\n\nOnly two people sit between B and T when counted from the left of T.\n\nE sits third to the left of W.\n\nP sits to the immediate right of W.\n\nP sits second to the left of B.\n\nS is not an immediate neighbor of E.\n\nThe final arrangement is,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab63a12fe9cac09299d4477.png]\n\nOne people sit between D and W when counted from the right of D\n\nHence, the correct answer is Option 1."
+    },
+    {
+      "number": 57,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 7,
+      "id": "6a9eda820931f19b221e081c",
+      "passage": "",
+      "question": "Refer to the following letter, number, symbol series and answer the question. All numbers are single digit numbers only. Counting to be done from left to right only.\n\n(Left) 1 T 5 # 6 % G F 4 & J @ S R 7 ! N * Q H $ (Right)\n\nHow many such symbols are there, which are immediately preceded by a letter and also immediately followed by a number?",
+      "options": {
+        "A": "None",
+        "B": "Two",
+        "C": "Three",
+        "D": "One"
+      },
+      "correct_option": "A",
+      "correct_answer": "None",
+      "solution": "The given series is:\n\n(Left) 1 T 5 # 6 % G F 4 & J @ S R 7 ! N * Q H $ (Right)\n\nRequired condition: Letter - Symbol - Number\n\n(Left) 1 T 5 # 6 % G F 4 & J @ S R 7 ! N * Q H $ (Right)\n\nThere are no symbols in the series that are immediately preceded by a letter and immediately followed by a number.\n\nHence, the correct answer is \"Option 1\""
+    },
+    {
+      "number": 58,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 8,
+      "id": "6a9eda8784cd2904540a4d99",
+      "passage": "",
+      "question": "QP 5 is related to TL -6 in a certain way. In the same way, HG 9 is related to KC -2. To which of the following is LK 19 related, following the same logic?",
+      "options": {
+        "A": "DG 7",
+        "B": "JI 5",
+        "C": "FT 6",
+        "D": "OG 8"
+      },
+      "correct_option": "D",
+      "correct_answer": "OG 8",
+      "solution": "[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab6422edae19dca82f36f59.png] The logioc follows here,\n\nQP 5 is related to TL -6 ,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab6422edae19dca82f36f5b.png]\n\nHG 9 is related to KC -2,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab6422edae19dca82f36f5f.png]\n\nLK 19 related to,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab6422fdae19dca82f36f61.png]\n\nCombining the results, we get OG 8.\n\nHence, the correct answer is \"Option 4\"."
+    },
+    {
+      "number": 59,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 9,
+      "id": "6a9eda8b9c72fe5f31532c4e",
+      "passage": "",
+      "question": "Which of the following letter-clusters should replace # and % so that the pattern and relationship followed between the letter-cluster pair on the left side of :: is the same as that on the right side of ::?\n\nGOT : # :: % : SFM",
+      "options": {
+        "A": "# = GRW, % = PGJ",
+        "B": "# = JRW, % = PCJ",
+        "C": "# = KPS, % = PGJ",
+        "D": "# = JPW, % = PCJ"
+      },
+      "correct_option": "B",
+      "correct_answer": "# = JRW, % = PCJ",
+      "solution": "The logic followed in this pattern is a consistent alphabetical shift applied to each letter of the cluster to form the corresponding pair.\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab65ed16e4d79415874c4d5.png]\n\n1.# = GRW, % = PGJ\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab65ed26e4d79415874c4d7.png]\n\n2. # = JRW, % = PCJ\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab65ed26e4d79415874c4da.png]\n\n3.# = KPS, % = PGJ\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab65ed36e4d79415874c4e1.png]\n\n4.# = JPW, % = PCJ\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab65ed36e4d79415874c4e2.png]\n\nBy applying the +3 shift logic to both sides of the analogy, we find that # = JRW and % = PCJ.\n\nHence, the correct answer is 'Option 2'."
+    },
+    {
+      "number": 60,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 10,
+      "id": "6a9eda90ba8a037a5d9f1fef",
+      "passage": "",
+      "question": "The question is based on the given words.\n\n(Left) TOFU, BOTH, FARE, SANE, ZERO (Right)\n\nHow many letters in the English alphabetical order are there between the fourth letter of the first word from the left and the first letter of the first word from the right?",
+      "options": {
+        "A": "Four",
+        "B": "Three",
+        "C": "One",
+        "D": "Two"
+      },
+      "correct_option": "A",
+      "correct_answer": "Four",
+      "solution": "[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab6431c45717f3b47710aa9.png] The given sequence of words is:\n\n(Left) TOFU, BOTH, FARE, SANE, ZERO (Right)\n\nThe first word from the left is TOFU.\n\nThe fourth letter is U.\n\nThe first word from the right is ZERO.\n\nThe first letter is Z.\n\nThe letters between U and Z are:V, W, X, Y\n\nThere are Four letters between U and Z.\n\nHence, the correct answer is \"option 1\""
+    },
+    {
+      "number": 61,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 11,
+      "id": "6a9eda955a4f728d1fd4d31a",
+      "passage": "",
+      "question": "A, G, H, P, S and Y live on six different floors of the same building. The lowermost floor in the building is numbered 1, the floor above it is numbered 2 and so on, till the topmost floor, which is numbered 6.\n\nS lives on floor number 5. G lives on a floor above S. Only Y lives below H. P lives on an even-numbered floor.\n\nHow many people live below A?",
+      "options": {
+        "A": "Four",
+        "B": "Three",
+        "C": "One",
+        "D": "Two"
+      },
+      "correct_option": "D",
+      "correct_answer": "Two",
+      "solution": "Given: A, G, H, P, S and Y live on six different floors of the same building. The lowermost floor in the building is numbered 1, the floor above it is numbered 2 and so on, till the topmost floor, which is numbered 6.\n\nS lives on floor number 5.\n\nG lives on a floor above S.\n\nOnly Y lives below H.\n\nP lives on an even-numbered floor.\n\nThe Final Arrangement is,\n\n| Floor Number | Person |\n| 6 | G |\n| 5 | S |\n| 4 | P |\n| 3 | A |\n| 2 | H |\n| 1 | Y |\n\nTherefore, there are two people living below A.\n\nHence, the correct answer is 'Option 4'."
+    },
+    {
+      "number": 62,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 12,
+      "id": "6a9eda9ae13c2f8aa41f857c",
+      "passage": "",
+      "question": "In a certain code language, ‘learn from mistakes’ is coded as ‘wg ht kc’ and ‘mistakes shape us’ is coded as ‘aq sn ht’. How is ‘mistakes’ coded in the given language? (All codes are two-letter codes.)",
+      "options": {
+        "A": "kc",
+        "B": "ht",
+        "C": "aq",
+        "D": "wg"
+      },
+      "correct_option": "B",
+      "correct_answer": "ht",
+      "solution": "The logic follows here,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab6442658d80046864711cc.png] Therefore, the code for 'mistakes' is 'ht'.\n\nHence, the correct answer is \"option 2\"."
+    },
+    {
+      "number": 63,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 13,
+      "id": "6a9eda9e9c72fe5f31532da2",
+      "passage": "",
+      "question": "What should come in place of '?' in the given series?\n\n7 21 43 73 111 ?",
+      "options": {
+        "A": "157",
+        "B": "151",
+        "C": "163",
+        "D": "153"
+      },
+      "correct_option": "A",
+      "correct_answer": "157",
+      "solution": "The logic follows here,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab64907622c4b975522f278.png]\n\nThus, the missing term in the series is 157.\n\nHence, the correct answer is 'Option 1'."
+    },
+    {
+      "number": 64,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 14,
+      "id": "6a9edaa38c9cc2f3ad4a82f0",
+      "passage": "",
+      "question": "Based on the English alphabetical order, three of the following four letter cluster pairs are alike in a certain way and thus form a group. Which is the one that does not belong to that group?\n\n(Note: The odd man out is not based on the number of consonants/vowels or their position in the letter cluster)",
+      "options": {
+        "A": "IK - NQ",
+        "B": "EG - JL",
+        "C": "QS - VX",
+        "D": "MO - RT"
+      },
+      "correct_option": "A",
+      "correct_answer": "IK - NQ",
+      "solution": "The logic follows here,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab649ef01efc60bc6fa45ba.png] Option 1) IK - NQ\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab649f001efc60bc6fa45bc.png]\n\nOption 2) EG - JL\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab649f001efc60bc6fa45bd.png]\n\nOption 3) QS - VX\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab649f001efc60bc6fa45c0.png]\n\nOption 4) MO - RT\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab649f101efc60bc6fa45e3.png]\n\nTherefore, the letter-cluster pair that does not belong to the group is IK - NQ.\n\nHence, the correct answer is Option 1."
+    },
+    {
+      "number": 65,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 15,
+      "id": "6a9edaa9d015f3173c4f578b",
+      "passage": "",
+      "question": "Seven boxes I, J, K, Q, R, S and T are kept one over the other but not necessarily in the same order. Only Q is kept above I. Only R is kept between J and K. Only S is kept below J. How many boxes are kept between R and Q?",
+      "options": {
+        "A": "Two",
+        "B": "Three",
+        "C": "Four",
+        "D": "One"
+      },
+      "correct_option": "B",
+      "correct_answer": "Three",
+      "solution": "Given:Seven boxes I, J, K, Q, R, S and T are kept one over the other but not necessarily in the same order.\n\nOnly Q is kept above I.\n\nOnly R is kept between J and K.\n\nOnly S is kept below J\n\nFinal Arrangement:\n\n| 7 | Q |\n| 6 | I |\n| 5 | T |\n| 4 | K |\n| 3 | R |\n| 2 | J |\n| 1 | S |\n\nThe boxes kept between R (position 3) and Q (position 7) are K, T, and I.\n\nThus, there are three boxes kept between R and Q.\n\nHence, the correct answer is 'Option 2'."
+    },
+    {
+      "number": 66,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 16,
+      "id": "6a9edaae6297e8d56bc85384",
+      "passage": "",
+      "question": "A question is followed by two statements numbered (I) and (II). You have to decide whether the data provided in the statements are sufficient to answer the question. Read both the statements and decide the appropriate answer.\n\nAmong five sticks, V, H, Y, D and N each having a different height, which stick is the tallest?\n\n(I) Y is shorter than N.\n\n(II) D is taller than N.",
+      "options": {
+        "A": "Both statements I and II together (and not statement I alone or statement II alone) are sufficient to answer the question.",
+        "B": "Data in Statement I alone is sufficient to answer the question while data in statement II is not",
+        "C": "Both statements I and II together are NOT sufficient to answer the question",
+        "D": "Data in Statement II alone is sufficient to answer the question while data in statement I is not"
+      },
+      "correct_option": "C",
+      "correct_answer": "Both statements I and II together are NOT sufficient to answer the question",
+      "solution": "To determine which stick is the tallest among five sticks V, H, Y, D, and N, we need to analyze the information provided in the statements.\n\nFrom Statement (I):Y is shorter than N : N > Y- This statement only gives information about two sticks. We do not know the positions of V, H, or D. Therefore, Statement (I) alone is not sufficient to identify the tallest stick.\n\nFrom Statement (II):D is taller than N.This can be represented as: D > N-This statement also only compares two sticks. We have no information regarding V, H, or Y. Therefore, Statement (II) alone is not sufficient to identify the tallest stick.\n\nCombining Statement (I) and Statement (II):\n\nBy combining both statements, we get the following relationship:D > N > Y- From this combined data, we know that D is taller than N and Y. However, we still have no information about the heights of sticks V and H relative to D, N, or Y.Since the relative heights of V and H are unknown, any of the sticks D, V, or H could potentially be the tallest. The data provided is incomplete to reach a unique conclusion.\n\nTherefore, both statements I and II together are NOT sufficient to answer the question.\n\nHence, the correct answer is \"option 3\"."
+    },
+    {
+      "number": 67,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 17,
+      "id": "6a9edab468b5f82f80f9a61c",
+      "passage": "",
+      "question": "Refer to the given number series and answer the question that follows. Counting to be done from left to right only. All numbers are single-digit numbers.\n\n(Left) 7 1 5 9 2 7 6 5 8 2 3 2 5 9 7 8 6 4 2 8 (Right)\n\nHow many such even digits are there, each of which is immediately preceded by an odd digit and also immediately followed by an odd digit?",
+      "options": {
+        "A": "Three",
+        "B": "Four",
+        "C": "Two",
+        "D": "One"
+      },
+      "correct_option": "A",
+      "correct_answer": "Three",
+      "solution": "The given number series is:\n\n(Left) 7 1 5 9 2 7 6 5 8 2 3 2 5 9 7 8 6 4 2 8 (Right)\n\nRequired pattern is: Odd Digit → Even Digit → Odd Digit.\n\n(Left) 7 1 5 9 2 7 6 5 8 2 3 2 5 9 7 8 6 4 2 8 (Right)\n\nThe three instances satisfying the condition are: 927, 765, and 325.The total count of such even digits is Three.\n\nHence, the correct answer is 'Option 1'."
+    },
+    {
+      "number": 68,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 18,
+      "id": "6a9edab8e13c2f8aa41f870b",
+      "passage": "",
+      "question": "Each vowel in the word MAGNIFIERS is changed to the letter immediately following it in the English alphabetical order and each consonant is changed to the second letter preceding it in the English alphabetical order. Which of the following letters will appear exactly twice in the group of letters thus formed?",
+      "options": {
+        "A": "J",
+        "B": "L",
+        "C": "F",
+        "D": "D"
+      },
+      "correct_option": "A",
+      "correct_answer": "J",
+      "solution": "[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab653e2ffc2cdd15eafbaf5.png] The logic follows here,\n\nVowels (A, E, I, O, U) are replaced by the immediately following letter (+1).\n\nConsonants are replaced by the second preceding letter (−2).\n\nApplying the transformation to MAGNIFIERS:\n\n| Word | M(13) | A(1) | G(7) | N(14) | I(9) | F(6) | I(9) | E(5) | R(18) | S(19) |\n| Condition | Consonant → −2 | Vowel → +1 | Consonant → −2 | Consonant → −2 | Vowel → +1 | Consonant → −2 | Vowel → +1 | Vowel → +1 | Consonant → −2 | Consonant → −2 |\n| New Letter | K(11) | B(2) | E(5) | L(12) | J(10) | D(4) | J(10) | F(6) | P(16) | Q(17) |\n\nThe group of letters formed is: K, B, E, L, J, D, J, F, P, Q.\n\nThe letter that appears exactly twice is J.\n\nHence, the correct answer is \"option 1\""
+    },
+    {
+      "number": 69,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 19,
+      "id": "6a9edabdad8f28736fa54cfd",
+      "passage": "",
+      "question": "The question is based on the following words.\n\n(Left) EYE, SAT, EAR, CAT (Right)\n\nHow many letters in the English alphabetical order are there between the third letter of the third word from the right and the second letter of the first word from the left?",
+      "options": {
+        "A": "Five",
+        "B": "Six",
+        "C": "Four",
+        "D": "Three"
+      },
+      "correct_option": "C",
+      "correct_answer": "Four",
+      "solution": "[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab654a713c2783e13cffcf2.png] The logic follows here,\n\n(Left) EYE, SAT, EAR, CAT (Right)\n\nThe third word from the right is SAT.\n\nThe third letter of SAT is T.\n\nThe first word from the left is EYE.\n\nThe second letter of EYE is Y.\n\nThe letters between T and Y are: U, V, W, X.\n\nThe letters are U (21), V (22), W (23), and X (24), which totals four letters.\n\nHence, the correct answer is \"option 3\""
+    },
+    {
+      "number": 70,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 20,
+      "id": "6a9edac2d744e2ee3e4e6ee7",
+      "passage": "",
+      "question": "In a certain code language,\n\nA # B means ‘A is the son of B’,\n\nA % B means ‘A is the brother of B’,\n\nA − B means ‘A is the wife of B’ and\n\nA @ B means ‘ A is the father of B’.\n\nHow is M related to K if ‘M % E # W − P @ K’?",
+      "options": {
+        "A": "Father",
+        "B": "Son",
+        "C": "Brother",
+        "D": "Husband"
+      },
+      "correct_option": "C",
+      "correct_answer": "Brother",
+      "solution": "[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab6555ad7712b119d11bac5.png]\n\n| A is |\n| Symbol | # | % | − | @ |\n| Meaning | Son | Brother | Wife | Father |\n| of B |\n\nGiven: M % E # W − P @ K\n\n1) M % E - 'M is the brother of E'.\n\n2) E # W - 'E is the son of W'.\n\n3) W − P - 'W is the wife of P'.\n\n4) P @ K - 'P is the father of K'.\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab6555bd7712b119d11bae2.png] [Image: https://cdn.testbook.com/tb_solImg_39eb6e07.png/1789385780.png]\n\nFrom the family tree, it is clear that M, E, and K are the children of W and P. Since M is a male (brother of E), M is the brother of K.\n\nHence, the correct answer is \"Option 3\"."
+    },
+    {
+      "number": 71,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 21,
+      "id": "6a9edac6e13c2f8aa41f87dc",
+      "passage": "",
+      "question": "What should come in place of the question mark (?) in the given series based on the English alphabetical order?\n\nSHR APZ IXH QFP ?",
+      "options": {
+        "A": "NXY",
+        "B": "YNI",
+        "C": "YNX",
+        "D": "NYX"
+      },
+      "correct_option": "C",
+      "correct_answer": "YNX",
+      "solution": "The logic follows here,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab6567dbba03d716ba98271.png]\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab6567ebba03d716ba98274.png]\n\nThe missing cluster is YNX.\n\nHence, the correct answer is \"option 3\"."
+    },
+    {
+      "number": 72,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 22,
+      "id": "6a9edaca36bf69eed3846be3",
+      "passage": "",
+      "question": "57 is related to 173 following a certain logic. Following the same logic, 65 is related to 197. To which of the given options is 49 related, following the same logic?\n\n(NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+      "options": {
+        "A": "136",
+        "B": "175",
+        "C": "149",
+        "D": "122"
+      },
+      "correct_option": "C",
+      "correct_answer": "149",
+      "solution": "The logic followed in the given number pairs is:\n\nLogic: Second Number = (First Number × 3) + 2\n\nFor the first pair 57 : 173\n\n⇒ (57 × 3) + 2\n\n⇒ 171 + 2 = 173.\n\nFor the second pair 65 : 197\n\n⇒ (65 × 3) + 2\n\n⇒ 195 + 2 = 197.\n\nApplying the same logic to the required number 49\n\n49 : ?\n\n⇒ (49 × 3) + 2\n\n⇒ 147 + 2 = 149.\n\nHence, the correct answer is Option 3."
+    },
+    {
+      "number": 73,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 23,
+      "id": "6a9edacfd191da9c26e1fc39",
+      "passage": "",
+      "question": "In the following triad, each group of letters is related to the subsequent one following a certain logic. Select from the given options, the one which follows the same logic.\n\nBUNK - BKNU - KNUB\n\nPOUR - PRUO - RUOP",
+      "options": {
+        "A": "MONK - OMNK - KONM",
+        "B": "RING - RNIG - GNIR",
+        "C": "VENT - VETN - ENTV",
+        "D": "DEAR - DRAE - RAED"
+      },
+      "correct_option": "D",
+      "correct_answer": "DEAR - DRAE - RAED",
+      "solution": "The logic followed in the given triads is based on the rearrangement of positions of the letters within each word.\n\nLet the positions of letters in the first word be 1-2-3-4.\n\nFor BUNK - BKNU - KNUB:\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab65887fc4b317dc14afe38.png]\n\nFor POUR - PRUO - RUOP:\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab65887fc4b317dc14afe3c.png]\n\nApplying to the same logic, DEAR - DRAE - RAED:\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab65888fc4b317dc14afe3f.png]\n\nThe pattern matches perfectly with the given triads.\n\nHence, the correct answer is \"option 4\""
+    },
+    {
+      "number": 74,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 24,
+      "id": "6a9edad3956bb461ca3e9b27",
+      "passage": "",
+      "question": "All 54 people are standing in a row facing North. Aruna is 18th from the left end while Tripti is 17th from the right end. How many people are there between Aruna and Tripti?",
+      "options": {
+        "A": "17",
+        "B": "18",
+        "C": "19",
+        "D": "20"
+      },
+      "correct_option": "C",
+      "correct_answer": "19",
+      "solution": "The logic followed here is based on the standard formula for finding the number of people between two individuals in a row when their positions from opposite ends are known.\n\nGiven Data:\n\nTotal number of people = 54\n\nPosition of Aruna from Left = 18\n\nPosition of Tripti from Right = 17\n\nSum of positions = Position from Left + Position from Right\n\nSum of positions = 18 + 17 = 35\n\nSince the Total number of people (54) is greater than the Sum of positions (35), there is no overlap between Aruna and Tripti.The formula to find the number of people between them is:\n\nNumber of people between = Total - (Position from Left + Position from Right)\n\nNumber of people between = 54 − (18 + 17)\n\nNumber of people between = 54 − 35\n\nNumber of people between = 19\n\nThere are 19 people standing between Aruna and Tripti.\n\nHence, the correct answer is \"option 3\""
+    },
+    {
+      "number": 75,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 25,
+      "id": "6a9edad8ba8a037a5d9f2516",
+      "passage": "",
+      "question": "Each of the digits in the number 6743219 is arranged in ascending order from left to right. What will be the sum of the digits which are second from the left and second from the right in the new number thus formed?",
+      "options": {
+        "A": "10",
+        "B": "11",
+        "C": "9",
+        "D": "8"
+      },
+      "correct_option": "C",
+      "correct_answer": "9",
+      "solution": "The given number is: 6743219\n\nWhen the digits of the number are arranged in ascending order from left to right, the new sequence formed is:\n\n| Given Digits | 6 | 7 | 4 | 3 | 2 | 1 | 9 |\n| Ascending Order | 1 | 2 | 3 | 4 | 6 | 7 | 9 |\n\nLeft 1 2 3 4 6 7 9 Right\n\nThe digit which is second from the left is: 2\n\nThe digit which is second from the right is: 7\n\nThe sum of these two digits is: 2 + 7 = 9\n\nHence, the correct answer is 'Option 3'."
+    },
+    {
+      "number": 76,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 26,
+      "id": "6a9edadcf63843e4ceab1ef2",
+      "passage": "",
+      "question": "Seven people, P, Q, S, T, U, V, and W, are sitting in a row, all facing the north. There are exactly five people between P and T. W sits immediately to the left of T. There is exactly one person between W and Q. S sits somewhere to the left of U but to the right of V. Based on the given information, who is sitting third from the left end of the line?",
+      "options": {
+        "A": "S",
+        "B": "W",
+        "C": "Q",
+        "D": "P"
+      },
+      "correct_option": "A",
+      "correct_answer": "S",
+      "solution": "Given: Seven people, P, Q, S, T, U, V, and W, are sitting in a row, all facing the north.\n\nThere are exactly five people between P and T.\n\nW sits immediately to the left of T.\n\nThere is exactly one person between W and Q.\n\nS sits somewhere to the left of U but to the right of V.\n\nThe Final Arrangement is,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab65a7c7b0909c9320f69c1.png]\n\nS is sitting third from the left end of the line.\n\nHence, the correct answer is \"option 1\""
+    },
+    {
+      "number": 77,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 27,
+      "id": "6a9edae08c9cc2f3ad4a8613",
+      "passage": "",
+      "question": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which is the one that does not belong to that group?\n\n(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+      "options": {
+        "A": "EJH",
+        "B": "XBA",
+        "C": "ZDC",
+        "D": "WAZ"
+      },
+      "correct_option": "A",
+      "correct_answer": "EJH",
+      "solution": "The logic follows here,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab65b3ab7e561c8bb39fd0b.png]\n\nOption 1) EJH\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab65b3ab7e561c8bb39fd10.png]\n\nOption 2) XBA\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab65b3bb7e561c8bb39fd11.png]\n\nOption 3) ZDC\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab65b3bb7e561c8bb39fd13.png]\n\nOption 4) WAZ\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab65b3bb7e561c8bb39fd16.png]\n\nTherefore, EJH is the odd letter-cluster that does not belong to the group.\n\nHence, the correct answer is Option 1."
+    },
+    {
+      "number": 78,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 28,
+      "id": "6a9edae54d8c1bb8ea379ccc",
+      "passage": "",
+      "question": "33 is related to 136 following a certain logic. Following the same logic, 28 is related to 116. To which of the given options is 18 related, following the same logic?\n\n(NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding to/subtracting from/multiplying with 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+      "options": {
+        "A": "76",
+        "B": "77",
+        "C": "84",
+        "D": "74"
+      },
+      "correct_option": "A",
+      "correct_answer": "76",
+      "solution": "The logic followed in the given number pairs is:\n\nLogic: Second Number = (First Number × 4) + 4\n\nFor the first pair 33 : 136\n\n⇒ (33 × 4) + 4\n\n⇒ 132 + 4 = 136.\n\nFor the second pair 28 : 116\n\n⇒ (28 × 4) + 4\n\n⇒ 112 + 4 = 116.\n\nApplying the same logic to the required pair\n\n18 : ?\n\n⇒ (18 × 4) + 4\n\n⇒ 72 + 4 = 76.\n\nHence, the number 18 is related to 76."
+    },
+    {
+      "number": 79,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 29,
+      "id": "6a9edaea011c821bef18a91b",
+      "passage": "",
+      "question": "If 1 is added to each even digit and 1 is subtracted from each odd digit in the number 5891632, what will be the difference between the greatest and smallest digits in the number thus formed?",
+      "options": {
+        "A": "9",
+        "B": "7",
+        "C": "5",
+        "D": "8"
+      },
+      "correct_option": "A",
+      "correct_answer": "9",
+      "solution": "The given number is: 5891632\n\nAccording to the condition:\n\nIf the digit is even, add 1 to it.\n\nIf the digit is odd, subtract 1 from it.\n\nApplying these operations to each digit of 5891632:\n\n| Original Digit | 5 | 8 | 9 | 1 | 6 | 3 | 2 |\n| Condition | Odd −1 | Even +1 | Odd −1 | Odd −1 | Even +1 | Odd −1 | Even +1 |\n| New Digit | 4 | 9 | 8 | 0 | 7 | 2 | 3 |\n\nThe new number formed is: 4980723\n\nThe greatest digit is: 9\n\nThe smallest digit is: 0\n\nThe difference between the greatest and smallest digits is: 9 − 0 = 9\n\nHence, the correct answer is 'Option 1'."
+    },
+    {
+      "number": 80,
+      "section": "General Intelligence & Reasoning",
+      "section_question_number": 30,
+      "id": "6a9edaee33a783a97533142d",
+      "passage": "",
+      "question": "In a certain code language,\n\nA @ B means ‘A is the mother of B’\n\nA # B means ‘A is the brother of B’\n\nA $ B means ‘A is the wife of B’\n\nA % B means ‘A is the father of B’.\n\nHow is Cori related to Marsha if ‘Cori @ Ashley $ Shana % Jess # Marsha’?",
+      "options": {
+        "A": "Mother's mother",
+        "B": "Mother's sister",
+        "C": "Father's mother",
+        "D": "Father's sister"
+      },
+      "correct_option": "A",
+      "correct_answer": "Mother's mother",
+      "solution": "[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab65c91e9edc33eb94cb224.png]\n\n| A is |\n| Symbol | @ | # | $ | % |\n| Meaning | Mother | Brother | Wife | Father |\n| of B |\n\nGiven : Cori @ Ashley $ Shana % Jess # Marsha\n\n1) Cori @ Ashley - Cori is the mother of Ashley.\n\n2) Ashley $ Shana - Ashley is the wife of Shana.\n\n3) Shana % Jess - Shana is the father of Jess.\n\n4) Jess # Marsha - Jess is the brother of Marsha.\n\nThe Family Tree Diagarm,\n\n[Image: https://cdn.testbook.com/images/production/quesImages/qImage6ab65c91e9edc33eb94cb226.png]\n\nJess and Marsha are siblings (children of Shana and Ashley).Ashley is the mother of Marsha.Cori is the mother of Ashley.\n\nTherefore, Cori is the mother's mother of Marsha.\n\nHence, the correct answer is 'Option 1'."
+    },
+    {
+      "number": 81,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 1,
+      "id": "6a9edaf25afb676c88e40cb5",
+      "passage": "",
+      "question": "On 3 January 2026, the US military conducted \"Operation Resolve\" — a surprise raid on which country's capital to capture its president, who was then flown to New York to face narco-terrorism charges?",
+      "options": {
+        "A": "Colombia",
+        "B": "Venezuela",
+        "C": "Cuba",
+        "D": "Bolivia"
+      },
+      "correct_option": "B",
+      "correct_answer": "Venezuela",
+      "solution": "The correct answer is Venezuela.\n\n📌 📌 Key Points\n\nOn January 3, 2026, the United States military executed a high-stakes mission known as Operation Resolve. This operation involved a surprise raid on Caracas, the capital city of Venezuela.\n\nThe primary objective of the mission was the capture of the Venezuelan President, who had been under intense international scrutiny and legal pressure from the U.S. Department of Justice.\n\nFollowing the successful raid, the leader was immediately extracted and flown to New York City to be presented before a federal court.\n\nThe charges brought against the leader include narco-terrorism, conspiracy to import cocaine into the United States, and related weapons charges, alleging the use of the state apparatus to facilitate drug trafficking.\n\nThis event marked a significant escalation in U.S.-Venezuela relations and was justified by U.S. officials as an enforcement of long-standing criminal indictments issued by the Southern District of New York.\n\n📌 📌 Additional Information\n\nNarco-terrorism Charges:\n\nThe U.S. government has historically accused the Cartel of the Suns (Cártel de los Soles), allegedly composed of high-ranking Venezuelan officials, of collaborating with extremist groups like the FARC to flood the U.S. with narcotics.\n\nThe legal basis for Operation Resolve stems from the 2020 indictments where the U.S. State Department offered multi-million dollar rewards for information leading to the arrest or conviction of top Venezuelan leaders.\n\nGeopolitical Context:\n\nVenezuela holds the world's largest proven oil reserves, and its political instability has been a focal point of Western foreign policy for over a decade.\n\nThe capture mirrors historical precedents such as the 1989 Operation Just Cause in Panama, where Manuel Noriega was captured by U.S. forces to face similar drug trafficking charges."
+    },
+    {
+      "number": 82,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 2,
+      "id": "6a9edaf7d59038e5aae8e870",
+      "passage": "",
+      "question": "What achievement is associated with Siddhant Banthia in recent Indian sports news of May month of 2026?",
+      "options": {
+        "A": "Claiming a doubles tennis title with Alexander Donski",
+        "B": "Receiving the Arjuna Award for excellence",
+        "C": "Captaining the Indian cricket team in a series win",
+        "D": "Winning a national badminton championship"
+      },
+      "correct_option": "A",
+      "correct_answer": "Claiming a doubles tennis title with Alexander Donski",
+      "solution": "The correct answer is Claiming a doubles tennis title with Alexander Donski.\n\n📌 📌 Key Points\n\nIndian tennis player Siddhant Banthia achieved a significant milestone in May 2026 by clinching the men's doubles title at an ITF World Tennis Tour event.\n\nHe partnered with Bulgarian player Alexander Donski to secure the championship, demonstrating excellent coordination and tactical play throughout the tournament.\n\nThe duo faced a tough challenge in the finals but managed to defeat their opponents in straight sets to lift the trophy, marking a successful month for Indian tennis on the international circuit.\n\nThis victory is part of Siddhant Banthia's consistent rise in the ATP doubles rankings, showcasing his prowess as a specialist in the doubles format.\n\nThe achievement highlights the growing synergy between Indian and international players in the ITF circuit, contributing to the development of the sport in the region.\n\n📌 📌 Additional Information\n\nSiddhant Banthia:\n\nHe is a promising Indian tennis player who has represented India in various junior Grand Slams and international tournaments.\n\nBanthia has been a regular participant in the ITF Men's World Tennis Tour, focusing on improving his global standing in both singles and doubles.\n\nAlexander Donski:\n\nA professional tennis player from Bulgaria, known for his strong serve and net play, making him a compatible partner for Banthia.\n\nITF World Tennis Tour:\n\nThis tour serves as the entry-level for professional tennis, organized by the International Tennis Federation (ITF), providing a pathway to the ATP and WTA tours."
+    },
+    {
+      "number": 83,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 3,
+      "id": "6a9edafbf63843e4ceab20b8",
+      "passage": "",
+      "question": "Which organization launched the Young Scientists Programme, YUVIKA-2026, to nurture scientific curiosity among young students in India?",
+      "options": {
+        "A": "Council of Scientific and Industrial Research",
+        "B": "Indian Space Research Organisation",
+        "C": "Ministry of Education",
+        "D": "National Council of Educational Research and Training"
+      },
+      "correct_option": "B",
+      "correct_answer": "Indian Space Research Organisation",
+      "solution": "The correct answer is Indian Space Research Organisation.\n\n📌 📌 Key Points\n\nThe Indian Space Research Organisation (ISRO) launched the Young Scientist Programme, also known as YUva VIgyani KAryakram (YUVIKA), to impart basic knowledge on Space Technology, Space Science, and Space Applications to younger students.\n\nThe primary objective of YUVIKA-2026 is to nurture scientific curiosity and encourage students to pursue careers in Science, Technology, Engineering, and Mathematics (STEM) fields.\n\nThe program is specifically designed for school children (typically those who have finished Class 9), focusing on those from rural areas to ensure a wide geographical representation across India.\n\nDuring the residential program, students visit ISRO centers, interact with eminent scientists, and participate in practical demonstrations and lab visits to understand the complexities of satellite launches and space exploration.\n\nThe selection process is based on academic performance in Class 8, participation in science fairs, Olympiads, and extracurricular activities like NCC or Scouts and Guides.\n\n📌 📌 Additional Information\n\nIndian Space Research Organisation (ISRO):\n\nHeadquarters: Bengaluru, Karnataka.\n\nFounding: Established on August 15, 1969, by Dr. Vikram Sarabhai, who is known as the father of the Indian Space Programme.\n\nMajor Achievements: Successful missions like Chandrayaan-3 (Lunar South Pole landing), Mars Orbiter Mission (Mangalyaan), and the development of launch vehicles like PSLV and GSLV Mk III (LVM3).\n\nCouncil of Scientific and Industrial Research (CSIR):\n\nIt is India's largest Research and Development (R&D) organization, operating under the Ministry of Science and Technology. It focuses on diverse fields from oceanography to nanotechnology.\n\nNational Council of Educational Research and Training (NCERT):\n\nAn autonomous organization that assists the Ministry of Education in formulating and implementing policies for school education and publishing textbooks.\n\nMinistry of Education:\n\nThe central government body responsible for the implementation of the National Education Policy (NEP) 2020 and overseeing primary, secondary, and higher education in India."
+    },
+    {
+      "number": 84,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 4,
+      "id": "6a9edb00d744e2ee3e4e72aa",
+      "passage": "",
+      "question": "Which National Park was in the news in 2026 after nine cheetahs from Botswana were released into quarantine enclosures under Project Cheetah?",
+      "options": {
+        "A": "Hemis National Park, Ladakh",
+        "B": "Kuno National Park, Madhya Pradesh",
+        "C": "Gir National Park, Gujarat",
+        "D": "Kaziranga National Park, Assam"
+      },
+      "correct_option": "B",
+      "correct_answer": "Kuno National Park, Madhya Pradesh",
+      "solution": "The correct answer is Kuno National Park, Madhya Pradesh.\n\n📌 📌 Key Points\n\nIn 2026, the Government of India expanded the scope of Project Cheetah by introducing a new batch of nine cheetahs sourced from Botswana.\n\nThese cheetahs were released into quarantine enclosures (bomas) at Kuno National Park in Madhya Pradesh to undergo mandatory health monitoring and acclimatization before being released into the wild.\n\nProject Cheetah is the world's first intercontinental large wild carnivore translocation project, aimed at re-establishing the species in India after it was declared extinct in the country in 1952.\n\nThe selection of Kuno National Park is based on its suitable grassland-woodland habitat, abundant prey base (such as Chital and Sambar), and the absence of human settlements within the core area.\n\nThe National Tiger Conservation Authority (NTCA), in collaboration with the Madhya Pradesh Forest Department, oversees the management and security of these animals.\n\n📌 📌 Additional Information\n\nKuno National Park:\n\nLocated in the Sheopur and Morena districts of Madhya Pradesh.\n\nIt was originally established as a wildlife sanctuary in 1981 and upgraded to a National Park in 2018.\n\nThe park is part of the Khathiar-Gir dry deciduous forests ecoregion.\n\nOther National Parks in Options:\n\nHemis National Park: Located in Ladakh, it is the largest national park in India and is famous for the Snow Leopard.\n\nGir National Park: Situated in Gujarat, it is the only natural habitat in the world for the Asiatic Lion.\n\nKaziranga National Park: Located in Assam, it is a UNESCO World Heritage Site known for hosting two-thirds of the world's Great One-horned Rhinoceroses.\n\nProject Cheetah Timeline:\n\nThe first batch of 8 cheetahs arrived from Namibia in September 2022.\n\nThe second batch of 12 cheetahs arrived from South Africa in February 2023.\n\nThe 2026 arrival from Botswana marks a significant diversification of the genetic pool for the Indian cheetah population."
+    },
+    {
+      "number": 85,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 5,
+      "id": "6a9edb04a26d5caef4e03739",
+      "passage": "",
+      "question": "Which organisation had signed a Memorandum of Understanding with ISRO Telemetry, Tracking and Command Network (ISTRAC) in May 2026 for technological advancement in deep space missions and development of indigenous high power systems?",
+      "options": {
+        "A": "Semiconductor Applications and Microwave Engineering Research",
+        "B": "Space Applications for Microwave Engineering and Research",
+        "C": "Society for Applied Microwave Electronics Engineering and Research",
+        "D": "Scientific Association for Microwave Electronics and Radar"
+      },
+      "correct_option": "C",
+      "correct_answer": "Society for Applied Microwave Electronics Engineering and Research",
+      "solution": "The correct answer is Society for Applied Microwave Electronics Engineering and Research.\n\n📌 📌 Key Points\n\nIn May 2026, the Society for Applied Microwave Electronics Engineering and Research (SAMEER) entered into a strategic partnership with the ISRO Telemetry, Tracking and Command Network (ISTRAC).\n\nThe primary objective of this Memorandum of Understanding (MoU) is to foster technological advancement specifically tailored for deep space missions, which require highly precise and robust communication frameworks.\n\nA significant focus of this collaboration is the indigenous development of high power systems, including advanced amplifiers and microwave components, to reduce dependency on foreign technology for interplanetary exploration.\n\nThe partnership leverages SAMEER's expertise in RF (Radio Frequency) and microwave engineering to enhance the capabilities of ISTRAC's ground station networks located across the globe.\n\nThis initiative aligns with the Atmanirbhar Bharat vision, ensuring that critical hardware for Deep Space Network (DSN) operations is designed and manufactured within India.\n\n📌 📌 Additional Information\n\nSociety for Applied Microwave Electronics Engineering and Research (SAMEER):\n\nIt is an autonomous R&D institution under the Ministry of Electronics and Information Technology (MeitY), Government of India.\n\nHeadquartered in Mumbai, it specializes in the areas of microwave engineering, electromagnetic interference (EMI), and compatibility (EMC).\n\nThe institution plays a vital role in developing Linear Accelerators (LINAC) for cancer treatment and radar systems for meteorological applications.\n\nISRO Telemetry, Tracking and Command Network (ISTRAC):\n\nISTRAC is a key unit of the Indian Space Research Organisation (ISRO) responsible for providing mission software and ground support for all satellite and launch vehicle missions.\n\nIt operates the Indian Deep Space Network (IDSN) at Byalalu, which is essential for tracking missions like Chandrayaan and Mangalyaan.\n\nThe network ensures health monitoring and orbit determination for spacecraft throughout their operational life."
+    },
+    {
+      "number": 86,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 6,
+      "id": "6a9edb08e13c2f8aa41f8b76",
+      "passage": "",
+      "question": "In May 2026, Indian sprinting witnessed a historic moment at the Federation Cup in Ranchi. Who became the first Indian man to break the 10.10-second barrier in the 100m?",
+      "options": {
+        "A": "Yashas P",
+        "B": "Animesh Kujur",
+        "C": "Gurindervir Singh",
+        "D": "Vishal TK"
+      },
+      "correct_option": "C",
+      "correct_answer": "Gurindervir Singh",
+      "solution": "The correct answer is Gurindervir Singh.\n\n📌 📌 Key Points\n\nIn a landmark achievement for Indian athletics, Gurindervir Singh scripted history at the 27th National Federation Cup Athletics Championships held in Ranchi, Jharkhand, in May 2026.\n\nHe became the first Indian male sprinter to officially break the 10.10-second barrier in the 100m sprint, clocking a sensational time of 10.07 seconds during the finals.\n\nThis performance shattered the previous National Record of 10.26 seconds (held by Amiya Kumar Mallick since 2016), marking a significant leap in India's standing in global short-distance sprinting.\n\nThe feat was achieved at the Birsa Munda Athletics Stadium, where the wind assistance was recorded within the permissible limit of +2.0 m/s, making the record eligible for official ratification by the Athletics Federation of India (AFI).\n\nWith this timing, Gurindervir Singh also secured the automatic qualification standard for the upcoming World Athletics Championships, surpassing the rigorous entry criteria set by the international governing body.\n\n📌 📌 Additional Information\n\nGurindervir Singh:\n\nHailing from Punjab, he has been a consistent performer in the domestic circuit, previously winning gold at the Asian Junior Athletics Championships.\n\nHis 10.07-second dash places him among the elite sprinters in Asia, narrowing the gap with top-tier athletes from nations like Japan and China.\n\nAnimesh Kujur:\n\nA rising talent from Odisha, he finished second in the same race with a timing of 10.14 seconds, which also bettered the previous long-standing national record.\n\nHe is primarily known for his prowess in the 200m category, where he has consistently clocked sub-21 second timings.\n\nFederation Cup 2026:\n\nThe 2026 edition served as a crucial selection trial for major international events, including the Asian Games and Diamond League circuits.\n\nThe event saw multiple meet records being broken, reflecting the improving infrastructure and coaching standards in Indian Track and Field."
+    },
+    {
+      "number": 87,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 7,
+      "id": "6a9edb0c3ed28e7aa26cc1d4",
+      "passage": "",
+      "question": "The second edition of the International Conference on Spacecraft Mission Operations (SMOPS-2026), organised with the participation of ISRO and international space organisations, had been held in which Indian city?",
+      "options": {
+        "A": "Chennai",
+        "B": "Hyderabad",
+        "C": "Bengaluru",
+        "D": "Pune"
+      },
+      "correct_option": "C",
+      "correct_answer": "Bengaluru",
+      "solution": "The correct answer is Bengaluru.\n\n📌 📌 Key Points\n\nThe second edition of the International Conference on Spacecraft Mission Operations (SMOPS-2026) was hosted in Bengaluru, Karnataka.\n\nThe conference was organized by the Indian Space Research Organisation (ISRO) in collaboration with the Italian Space Agency (ASI) and the International Academy of Astronautics (IAA).\n\nThe primary objective of SMOPS-2026 was to bring together global experts, space agencies, and industry leaders to discuss emerging technologies and challenges in spacecraft mission operations, including automation, artificial intelligence, and space situational awareness.\n\nThe event served as a platform for international cooperation, focusing on the increasing complexity of deep space missions and the management of satellite constellations.\n\nBengaluru, often referred to as the Space City of India, was chosen as the venue due to it being the headquarters of ISRO and the hub for major space-related research and development centers like ISTRAC (ISRO Telemetry, Tracking and Command Network).\n\n📌 📌 Additional Information\n\nISRO (Indian Space Research Organisation):\n\nHeadquarters: Bengaluru.\n\nFounded: August 15, 1969.\n\nCurrent Chairman (as of 2026): S. Somanath.\n\nSMOPS Series:\n\nThe first edition of the International Conference on Spacecraft Mission Operations (SMOPS-2023) was also held in Bengaluru in June 2023.\n\nThe conference emphasizes the shift from traditional mission control to autonomous operations and cybersecurity in space assets.\n\nOther Cities in Options:\n\nHyderabad: Home to the National Remote Sensing Centre (NRSC), which handles satellite data reception and processing.\n\nChennai: Proximity to the Satish Dhawan Space Centre (SDSC) SHAR in Sriharikota, India's primary spaceport.\n\nPune: A major center for astrophysics and inter-university research, housing the Giant Metrewave Radio Telescope (GMRT)."
+    },
+    {
+      "number": 88,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 8,
+      "id": "6a9edb1136bf69eed38472e1",
+      "passage": "",
+      "question": "The Asian Weightlifting Championships 2026, in which India won 10 medals, had been held in which city?",
+      "options": {
+        "A": "Pune",
+        "B": "Birmingham",
+        "C": "Gandhinagar",
+        "D": "Jiangshan"
+      },
+      "correct_option": "C",
+      "correct_answer": "Gandhinagar",
+      "solution": "The correct answer is Gandhinagar.\n\n📌 📌 Key Points\n\nThe Asian Weightlifting Championships 2026 was hosted in Gandhinagar, the capital city of Gujarat, India.\n\nThis prestigious continental event saw participation from top weightlifters across Asia, serving as a crucial platform for athletes to improve their international rankings.\n\nIndia delivered a stellar performance on home soil, securing a total of 10 medals, which included a mix of Gold, Silver, and Bronze across various weight categories.\n\nThe event was organized under the aegis of the Asian Weightlifting Federation (AWF) in collaboration with the Indian Weightlifting Federation (IWLF).\n\nThe hosting of this championship in Gandhinagar highlighted India's growing capability as a hub for international sporting events and its commitment to promoting weightlifting at the grassroots and elite levels.\n\n📌 📌 Additional Information\n\nIndian Weightlifting Federation (IWLF):\n\nIt is the national governing body for the sport of weightlifting in India, headquartered in New Delhi.\n\nThe federation is responsible for selecting athletes for major international competitions like the Olympics, Commonwealth Games, and Asian Games.\n\nAsian Weightlifting Federation (AWF):\n\nThe AWF is the official governing body for weightlifting in the Asian continent and is affiliated with the International Weightlifting Federation (IWF).\n\nIt oversees the technical regulations and organization of the Asian Championships held annually.\n\nGandhinagar as a Sports Hub:\n\nThe city features world-class infrastructure, including the Sports Authority of India (SAI) training centers, which frequently host national and international camps.\n\nThe 2026 Championships utilized the state-of-the-art facilities in the city to accommodate hundreds of international delegates and athletes."
+    },
+    {
+      "number": 89,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 9,
+      "id": "6a9edb1568b5f82f80f9ac91",
+      "passage": "",
+      "question": "At the 2026 World Athletics Indoor Championships in Toruń, Poland, which athlete broke the men's indoor heptathlon world record, surpassing a mark that had stood since the 2012 Istanbul Championships?",
+      "options": {
+        "A": "Damian Warner",
+        "B": "Simon Ehammer",
+        "C": "Niklas Kaul",
+        "D": "Kevin Mayer"
+      },
+      "correct_option": "B",
+      "correct_answer": "Simon Ehammer",
+      "solution": "The correct answer is Simon Ehammer.\n\n📌 📌 Key Points\n\nSwiss multi-event specialist Simon Ehammer achieved a historic milestone at the 2026 World Athletics Indoor Championships held in Toruń, Poland.\n\nHe broke the long-standing men's indoor heptathlon world record by accumulating a total of 6,652 points, surpassing the previous mark of 6,645 points.\n\nThe previous world record had been held by Ashton Eaton of the USA, which was set during the 2012 World Indoor Championships in Istanbul.\n\nEhammer's performance was anchored by his exceptional strength in the long jump and 60m hurdles, which allowed him to maintain a record-breaking pace throughout the seven events.\n\nThis victory marked the first time a Swiss athlete has held the world record in the indoor heptathlon, solidifying Ehammer's position as one of the premier combined-events athletes in the world.\n\n📌 📌 Additional Information\n\nMen's Indoor Heptathlon:\n\nThe competition consists of seven events contested over two days: 60 metres, long jump, shot put, high jump, 60 metres hurdles, pole vault, and 1000 metres.\n\nThe 2026 Championships in Toruń saw high-level competition, with several national records being shattered alongside the world record.\n\nOther Athletes in the Field:\n\nDamian Warner: The Canadian Olympic decathlon champion who has consistently been a top contender in indoor heptathlon events.\n\nKevin Mayer: The French athlete who holds the decathlon world record and is a former world indoor champion.\n\nNiklas Kaul: The German athlete known for his incredible second-day performances in multi-event competitions."
+    },
+    {
+      "number": 90,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 10,
+      "id": "6a9edb19ad8f28736fa55301",
+      "passage": "",
+      "question": "Which prominent tribal icon and former three-time chief minister of Jharkhand was officially conferred with the Padma Bhushan award posthumously in 2026?",
+      "options": {
+        "A": "Shri Madhu Koda",
+        "B": "Shri Babulal Marandi",
+        "C": "Shri Shibu Soren",
+        "D": "Shri Arjun Munda"
+      },
+      "correct_option": "C",
+      "correct_answer": "Shri Shibu Soren",
+      "solution": "The correct answer is Shri Shibu Soren.\n\n📌 📌 Key Points\n\nShri Shibu Soren, popularly known as 'Dishom Guru' or 'Guruji', was posthumously honored with the Padma Bhushan in 2026 for his distinguished service in the field of Public Affairs.\n\nHe was a towering figure in the Jharkhand statehood movement and served as the Chief Minister of Jharkhand on three separate occasions (2005, 2008–2009, and 2009–2010).\n\nAs the co-founder and long-time president of the Jharkhand Mukti Morcha (JMM), he played a pivotal role in the socio-political mobilization of the tribal communities in the Chota Nagpur plateau.\n\nHis leadership was instrumental in the eventual creation of Jharkhand as a separate state on November 15, 2000.\n\nBeyond state politics, he also served as a Union Cabinet Minister for Coal in the Government of India and was a multi-term member of the Lok Sabha representing the Dumka constituency.\n\n📌 📌 Additional Information\n\nShri Babulal Marandi:\n\nHe served as the first Chief Minister of Jharkhand following its formation in 2000.\n\nHe was initially a leader of the Bharatiya Janata Party (BJP), later formed the Jharkhand Vikas Morcha (Prajatantrik), and eventually returned to the BJP.\n\nShri Arjun Munda:\n\nA prominent tribal leader who served as the Chief Minister of Jharkhand multiple times and also held the position of Union Minister of Tribal Affairs.\n\nHe is known for his contributions to tribal welfare and sports promotion, particularly archery, in the state.\n\nShri Madhu Koda:\n\nHe served as the fourth Chief Minister of Jharkhand from 2006 to 2008.\n\nNotably, he was only the third independent legislator in Indian history to serve as a Chief Minister of a state.\n\nPadma Bhushan:\n\nIt is the third-highest civilian award in the Republic of India, preceded by the Bharat Ratna and the Padma Vibhushan, and followed by the Padma Shri.\n\nThe award is announced annually on the eve of Republic Day."
+    },
+    {
+      "number": 91,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 11,
+      "id": "6a9edb1d9c72fe5f31533447",
+      "passage": "",
+      "question": "In the West Bengal Legislative Assembly elections of April–May 2026, which political party secured its first-ever victory in terms of winning Assembly representation in the state?",
+      "options": {
+        "A": "Trinamool Congress",
+        "B": "Left Front",
+        "C": "Indian National Congress",
+        "D": "Bharatiya Janata Party"
+      },
+      "correct_option": "D",
+      "correct_answer": "Bharatiya Janata Party",
+      "solution": "The correct answer is Bharatiya Janata Party.\n\n📌 📌 Key Points\n\nIn the West Bengal Legislative Assembly elections held in April–May 2026, the Bharatiya Janata Party (BJP) achieved a historic milestone by securing its first-ever victory in terms of winning seats in the state assembly.\n\nWhile the party had previously contested multiple elections in the state, the 2026 elections marked the definitive entry of the BJP into the West Bengal Legislative Assembly with elected representatives, fundamentally altering the state's political landscape.\n\nThe election results reflected a significant shift in voter sentiment, allowing the Bharatiya Janata Party to establish a formal legislative presence in a state traditionally dominated by the Left Front and the Trinamool Congress.\n\nThis victory is considered a landmark event in Indian politics, as it signifies the expansion of the party's footprint into the eastern region of India, specifically within the 294-member West Bengal Assembly.\n\n📌 📌 Additional Information\n\nTrinamool Congress (TMC):\n\nFounded by Mamata Banerjee in 1998 after splitting from the Indian National Congress.\n\nIt first came to power in West Bengal in 2011, ending the 34-year rule of the Left Front.\n\nLeft Front:\n\nA coalition of political parties in West Bengal, led by the Communist Party of India (Marxist) [CPI(M)].\n\nGoverned the state uninterruptedly from 1977 to 2011, making it one of the longest-serving democratically elected communist governments in the world.\n\nIndian National Congress (INC):\n\nOne of the oldest political parties in India, which held power in West Bengal during the early decades after Independence.\n\nIts influence in the state has seen a gradual decline since the rise of regional and ideological blocs in the late 1970s."
+    },
+    {
+      "number": 92,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 12,
+      "id": "6a9edb225afb676c88e40f7c",
+      "passage": "",
+      "question": "In February 2026, Union Minister of Minority Affairs Kiren Rijiju launched the NIGRANI App under which scheme to help bridge infrastructural gaps across India?",
+      "options": {
+        "A": "Pradhan Mantri Jan Vikas Karyakram",
+        "B": "Prime Minister Employment Generation Programme",
+        "C": "National Urban Livelihoods Mission",
+        "D": "Pradhan Mantri Gram Sadak Yojana"
+      },
+      "correct_option": "A",
+      "correct_answer": "Pradhan Mantri Jan Vikas Karyakram",
+      "solution": "The correct answer is Pradhan Mantri Jan Vikas Karyakram.\n\n📌 📌 Key Points\n\nIn February 2026, the Union Minister of Minority Affairs, Kiren Rijiju, launched the NIGRANI App (National Infrastructure Governance and Real-time Analysis Network Interface) to enhance transparency and monitoring.\n\nThe app is specifically designed for the Pradhan Mantri Jan Vikas Karyakram (PMJVK), which is a Centrally Sponsored Scheme aimed at improving socio-economic conditions and providing basic amenities in identified areas.\n\nThe primary objective of the NIGRANI App is to bridge infrastructural gaps by allowing real-time tracking of projects such as schools, hospitals, and skill centers being built under the scheme.\n\nIt utilizes Geo-tagging technology to ensure that the physical progress of the assets matches the financial expenditure, thereby preventing delays and leakages in fund utilization.\n\nThe PMJVK was formerly known as the Multi-sectoral Development Programme (MsDP) and was restructured to cover all districts across India where minority populations are significant.\n\n📌 📌 Additional Information\n\nPradhan Mantri Jan Vikas Karyakram (PMJVK):\n\nFocus Areas: It prioritizes sectors like Education, Health, and Skill Development to reduce the imbalance in development parameters.\n\nImplementation: The scheme is implemented by the Ministry of Minority Affairs in collaboration with State Governments and Union Territory administrations.\n\nTarget Group: While it focuses on Minority Concentration Areas (MCAs), the created assets are available for use by all sections of society in those regions.\n\nOther Schemes Mentioned:\n\nPrime Minister Employment Generation Programme (PMEGP): A credit-linked subsidy scheme for setting up micro-enterprises in non-farm sectors, managed by the Ministry of MSME.\n\nNational Urban Livelihoods Mission (NULM): Focuses on reducing poverty and vulnerability of urban poor households by enabling them to access self-employment and skilled wage employment.\n\nPradhan Mantri Gram Sadak Yojana (PMGSY): A nationwide plan to provide all-weather road connectivity to unconnected habitations in rural areas."
+    },
+    {
+      "number": 93,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 13,
+      "id": "6a9edb2684cd2904540a58e8",
+      "passage": "",
+      "question": "In November 2025, ICMR licensed indigenous diagnostic tools for the rapid detection of vector-borne diseases. Which technology primarily enables this single-tube simultaneous detection of Dengue, Chikungunya, and Zika?",
+      "options": {
+        "A": "CRISPR-Cas9 Based Fever-Scan Tool",
+        "B": "Single-tube Multiplex Real-Time RT-PCR Method",
+        "C": "Portable RT-PCR device",
+        "D": "AI-Enabled Dengue Sentinel Platform"
+      },
+      "correct_option": "B",
+      "correct_answer": "Single-tube Multiplex Real-Time RT-PCR Method",
+      "solution": "The correct answer is Single-tube Multiplex Real-Time RT-PCR Method.\n\n📌 📌 Key Points\n\nIn November 2025, the Indian Council of Medical Research (ICMR) officially licensed indigenous diagnostic technologies to private manufacturers to enhance the detection of vector-borne diseases.\n\nThe primary technology licensed is the Single-tube Multiplex Real-Time RT-PCR Method, which was developed by the ICMR-Regional Medical Research Centre (RMRC), Dibrugarh.\n\nThis method is specifically designed for the simultaneous detection of three major viral infections: Dengue, Chikungunya, and Zika, using a single clinical sample in a single reaction tube.\n\nThe multiplexing capability allows for high-throughput screening, significantly reducing the turnaround time and the cost per test compared to individual testing for each virus.\n\nBy utilizing Real-Time Reverse Transcription Polymerase Chain Reaction (RT-PCR), the tool ensures high sensitivity and specificity, which is crucial for early clinical management and outbreak surveillance.\n\n📌 📌 Additional Information\n\nVector-Borne Diseases (VBDs):\n\nThese are human illnesses caused by parasites, viruses, and bacteria that are transmitted by vectors like mosquitoes (Aedes aegypti), ticks, and flies.\n\nDengue, Chikungunya, and Zika share similar clinical symptoms such as fever, joint pain, and rashes, making differential diagnosis essential for effective treatment.\n\nSignificance of Indigenous Licensing:\n\nThe licensing under the Make in India initiative aims to reduce dependency on imported diagnostic kits and ensure affordability for the Indian healthcare system.\n\nThe ICMR plays a pivotal role in bridging the gap between laboratory research and commercial production to strengthen public health infrastructure.\n\nTechnical Advantages:\n\nThe Single-tube format minimizes the risk of cross-contamination and requires less reagent volume, making it suitable for resource-limited settings.\n\nIt supports the National Vector Borne Disease Control Programme (NVBDCP) in monitoring the prevalence of co-infections in endemic regions."
+    },
+    {
+      "number": 94,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 14,
+      "id": "6a9edb2a0931f19b221e1326",
+      "passage": "",
+      "question": "The Jan Vishwas (Amendment of Provisions) Bill, 2026, builds upon the Jan Vishwas Act, 2023, by promoting which major shift in India’s regulatory enforcement framework?",
+      "options": {
+        "A": "Decriminalising minor offences to improve ease of doing business",
+        "B": "Centralising all regulatory powers under the Union Government",
+        "C": "Expanding preventive detention for economic offences",
+        "D": "Replacing civil penalties with mandatory imprisonment"
+      },
+      "correct_option": "A",
+      "correct_answer": "Decriminalising minor offences to improve ease of doing business",
+      "solution": "The correct answer is Decriminalising minor offences to improve ease of doing business.\n\n📌 📌 Key Points\n\nThe Jan Vishwas (Amendment of Provisions) Bill, 2026, is a significant legislative step aimed at further reducing the compliance burden on individuals and businesses by decriminalising a wide range of minor procedural and technical lapses.\n\nBuilding on the foundation of the Jan Vishwas Act, 2023, this 2026 Bill identifies several provisions across multiple central acts where imprisonment is replaced with monetary penalties or fines.\n\nThe primary objective of this shift is to foster a trust-based governance model, ensuring that entrepreneurs and citizens are not subjected to criminal proceedings for minor offences that do not involve any malafide intent or serious harm to the public interest.\n\nBy removing the fear of imprisonment for administrative defaults, the Bill directly contributes to improving the Ease of Doing Business (EoDB) and the Ease of Living in India.\n\nThe Bill also introduces a mechanism for the periodic revision of fines and penalties, typically increasing them by 10 percent every three years to maintain their deterrent effect without resorting to criminal sanctions.\n\n📌 📌 Additional Information\n\nRegulatory Enforcement Framework:\n\nThe shift involves moving from Criminal Jurisprudence to Administrative Adjudication for minor defaults.\n\nIt empowers Adjudicating Officers to levy penalties, thereby reducing the backlog of cases in the Judiciary.\n\nThe 2026 Bill covers diverse sectors including Environment, Agriculture, Media and Broadcasting, and Information Technology.\n\nThis legislative reform aligns with the Minimum Government, Maximum Governance philosophy by streamlining regulatory hurdles that hinder economic growth."
+    },
+    {
+      "number": 95,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 15,
+      "id": "6a9edb2e68b5f82f80f9af4f",
+      "passage": "",
+      "question": "Which multilateral naval exercise did the Indian Navy host off the coast of Visakhapatnam in February 2026, involving 42 ships and 29 aircraft?",
+      "options": {
+        "A": "Varuna",
+        "B": "Konkan",
+        "C": "Malabar",
+        "D": "MILAN"
+      },
+      "correct_option": "D",
+      "correct_answer": "MILAN",
+      "solution": "The correct answer is MILAN.\n\n📌 📌 Key Points\n\nThe Indian Navy hosted the 13th edition of the MILAN multilateral naval exercise in Visakhapatnam (the City of Destiny) from February 19 to 27, 2026.\n\nThis biennial exercise saw the participation of over 50 countries, making it one of the largest naval congregations in the Indian Ocean Region.\n\nThe 2026 edition featured a massive deployment of naval assets, including 42 ships and 29 aircraft, along with unmanned maritime systems.\n\nThe exercise was conducted in two phases: the Harbour Phase, which included professional exchanges and cultural events, and the Sea Phase, which involved advanced air defense, anti-submarine, and surface gunnery drills.\n\nThe primary objective of MILAN 2026 was to strengthen maritime cooperation, enhance interoperability, and promote the vision of SAGAR (Security and Growth for All in the Region).\n\n📌 📌 Additional Information\n\nMILAN Exercise History:\n\nIt was first launched in 1995 at the Andaman and Nicobar Command with the participation of only four countries: Indonesia, Singapore, Sri Lanka, and Thailand.\n\nThe exercise shifted its venue from Port Blair to Visakhapatnam in 2022 to accommodate a larger number of participants and deeper waters for complex maneuvers.\n\nOther Naval Exercises:\n\nVaruna: A bilateral naval exercise between the Indian Navy and the French Navy, initiated in 1993.\n\nKonkan: A bilateral maritime exercise conducted between the Indian Navy and the Royal Navy of the United Kingdom.\n\nMalabar: A high-profile multilateral naval exercise involving the Quad nations (India, USA, Japan, and Australia)."
+    },
+    {
+      "number": 96,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 16,
+      "id": "6a9edb33a26d5caef4e039ec",
+      "passage": "",
+      "question": "Which Indian body hosted the 68th Session of the Governing Body Meeting of the Asian Productivity Organization in May 2026?",
+      "options": {
+        "A": "Ministry of External Affairs",
+        "B": "NITI Aayog",
+        "C": "National Productivity Council",
+        "D": "All India Business & Community Foundation"
+      },
+      "correct_option": "C",
+      "correct_answer": "National Productivity Council",
+      "solution": "The correct answer is National Productivity Council.\n\n📌 📌 Key Points\n\nThe 68th Session of the Governing Body Meeting (GBM) of the Asian Productivity Organization (APO) was hosted by the National Productivity Council (NPC) of India in May 2026.\n\nThe National Productivity Council, an autonomous organization under the Department for Promotion of Industry and Internal Trade (DPIIT), Ministry of Commerce and Industry, serves as the focal point for APO activities in India.\n\nThe Governing Body is the supreme organ of the APO, composed of directors designated by each member government, meeting annually to decide on policies, programs, and budget allocations.\n\nHosting this session in New Delhi underscored India's leadership in promoting sustainable productivity, digital transformation, and green growth across the Asia-Pacific region.\n\nThe meeting focused on the APO Vision 2025 and beyond, emphasizing the integration of Artificial Intelligence (AI) and Smart Manufacturing to enhance regional competitiveness.\n\n📌 📌 Additional Information\n\nAsian Productivity Organization (APO):\n\nEstablished on May 11, 1961, as a regional intergovernmental organization.\n\nHeadquartered in Tokyo, Japan, it currently comprises 21 member economies.\n\nIts primary objective is to contribute to the socioeconomic development of Asia and the Pacific through productivity enhancement.\n\nNational Productivity Council (NPC):\n\nEstablished in 1958, it is a constituent of the Tokyo-based APO.\n\nIt provides consultancy, training, and research services in areas like industrial engineering, energy management, and quality control.\n\nThe Union Minister of Commerce and Industry is the President of the NPC, while the Secretary of DPIIT serves as the Chairman.\n\nNITI Aayog:\n\nThe premier policy think tank of the Government of India, providing directional and policy inputs.\n\nWhile it focuses on cooperative federalism and long-term policy frameworks, it is not the designated host body for APO technical sessions."
+    },
+    {
+      "number": 97,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 17,
+      "id": "6a9edb37d191da9c26e20246",
+      "passage": "",
+      "question": "As per the announcement by the Union Finance Minister of India, how many Day Care Cancer Centres will the Government set up in district hospitals in 2025–26?",
+      "options": {
+        "A": "300",
+        "B": "500",
+        "C": "400",
+        "D": "200"
+      },
+      "correct_option": "D",
+      "correct_answer": "200",
+      "solution": "The correct answer is 200.\n\n📌 📌 Key Points\n\nThe Union Finance Minister, while presenting the Union Budget 2025–26, announced a significant expansion in healthcare infrastructure specifically targeting oncology care.\n\nThe government has committed to setting up 200 Day Care Cancer Centres in district hospitals across the country during the fiscal year 2025–26.\n\nThese centres are designed to provide chemotherapy and other essential cancer treatments that do not require overnight hospitalization, thereby reducing the financial and logistical burden on patients.\n\nThe initiative aims to decentralize cancer care, ensuring that patients in rural and semi-urban areas do not have to travel to metropolitan cities for routine life-saving treatments.\n\nThis move is part of a broader strategy to strengthen the public health system and improve the accessibility and affordability of specialized medical services under the National Health Mission.\n\n📌 📌 Additional Information\n\nCancer Care Infrastructure in India:\n\nThe National Programme for Prevention and Control of Cancer, Diabetes, Cardiovascular Diseases and Stroke (NPCDCS) is the primary framework for managing non-communicable diseases.\n\nThe Tertiary Care Cancer Centres (TCCC) scheme and the State Cancer Institutes (SCI) are being supported to provide comprehensive care.\n\nThe Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (PM-JAY) provides health cover of up to 5 lakh rupees per family per year, which includes various oncology packages.\n\nThe Pradhan Mantri Bhartiya Janaushadhi Pariyojana (PMBJP) has been instrumental in providing anti-cancer drugs at significantly lower prices through Jan Aushadhi Kendras.\n\nThe focus on Day Care Centres aligns with global trends in ambulatory care, which optimizes hospital bed occupancy for critical surgeries while maintaining treatment continuity for chronic patients."
+    },
+    {
+      "number": 98,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 18,
+      "id": "6a9edb3a011c821bef18b062",
+      "passage": "",
+      "question": "Under the modified interest subvention scheme, what is the new credit limit for loans taken through Kisan Credit Cards as per Budget 2025?",
+      "options": {
+        "A": "₹4 lakh",
+        "B": "₹5 lakh",
+        "C": "₹6 lakh",
+        "D": "₹3 lakh"
+      },
+      "correct_option": "B",
+      "correct_answer": "₹5 lakh",
+      "solution": "The correct answer is ₹5 lakh.\n\n📌 📌 Key Points\n\nIn the Union Budget 2025, the Government of India announced a significant enhancement to the Modified Interest Subvention Scheme (MISS) to provide greater financial support to the agricultural sector.\n\nThe credit limit for short-term crop loans and allied activities under the Kisan Credit Card (KCC) scheme has been increased from the previous limit of ₹3 lakh to a new ceiling of ₹5 lakh.\n\nThis modification aims to address the rising costs of agricultural inputs such as seeds, fertilizers, and labor, ensuring that farmers have access to adequate institutional credit at affordable rates.\n\nUnder this scheme, farmers receive an interest subvention of 2% per annum, and an additional 3% prompt repayment incentive is provided to those who repay their loans on time, bringing the effective interest rate down significantly.\n\nThe expansion of the limit to ₹5 lakh is expected to benefit over 7.5 crore KCC holders across the country, including those involved in animal husbandry, dairy, and fisheries.\n\n📌 📌 Additional Information\n\nKisan Credit Card (KCC) Scheme:\n\nLaunched in 1998 based on the recommendations of the R.V. Gupta Committee to provide timely credit to farmers.\n\nIt is implemented by Commercial Banks, RRBs, Small Finance Banks, and Cooperatives.\n\nThe scheme was extended to Animal Husbandry and Fisheries farmers in the Union Budget 2018-19.\n\nModified Interest Subvention Scheme (MISS):\n\nThe scheme ensures that the short-term agriculture loan is available to farmers at an interest rate of 7% per annum for loans up to the specified limit.\n\nWith the Prompt Repayment Incentive (PRI) of 3%, the effective interest rate for diligent farmers becomes 4% per annum.\n\nThe Ministry of Agriculture and Farmers Welfare oversees the implementation of this scheme to reduce the debt burden on the rural population."
+    },
+    {
+      "number": 99,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 19,
+      "id": "6a9edb3dba8a037a5d9f2dbf",
+      "passage": "",
+      "question": "Which week-long governance and capacity-building initiative, observed from 2–8 April 2026 to mark the Foundation Day of the Capacity Building Commission and five years of Mission Karmayogi, included an interactive session on Indian Knowledge Systems (IKS) organised by the Department of Higher Education?",
+      "options": {
+        "A": "Sadhana Saptah 2026",
+        "B": "Karmayogi Governance Week 2026",
+        "C": "National Education Advancement Week 2026",
+        "D": "Viksit Bharat Saptah 2026"
+      },
+      "correct_option": "A",
+      "correct_answer": "Sadhana Saptah 2026",
+      "solution": "The correct answer is Sadhana Saptah 2026.\n\n📌 📌 Key Points\n\nSadhana Saptah 2026 was a week-long initiative observed from 2–8 April 2026 to commemorate the Foundation Day of the Capacity Building Commission (CBC) and the completion of five years of Mission Karmayogi.\n\nThe initiative focused on governance, capacity building, and the professional development of civil servants across various departments of the Government of India.\n\nAs part of this week, the Department of Higher Education, under the Ministry of Education, organized a specialized interactive session on Indian Knowledge Systems (IKS).\n\nThe session aimed to integrate traditional Indian wisdom with modern administrative practices, highlighting the importance of indigenous knowledge in contemporary policy-making and governance.\n\nThe Capacity Building Commission, established in April 2021, serves as the custodian of the National Programme for Civil Services Capacity Building (NPCSCB), also known as Mission Karmayogi.\n\n📌 📌 Additional Information\n\nMission Karmayogi:\n\nLaunched in September 2020, it is a flagship program designed to reform Indian bureaucracy by shifting from a 'rule-based' to a 'role-based' human resource management system.\n\nIt utilizes the iGOT-Karmayogi platform (Integrated Government Online Training) to provide continuous learning opportunities to over 4.6 million central government employees.\n\nIndian Knowledge Systems (IKS):\n\nThe IKS Division was established by the Ministry of Education at AICTE to promote interdisciplinary research on all aspects of Indian Knowledge Systems.\n\nIt seeks to preserve and disseminate traditional knowledge in fields such as mathematics, linguistics, agriculture, and sustainable architecture.\n\nCapacity Building Commission (CBC):\n\nThe CBC is responsible for preparing the Annual State of Civil Services Report and facilitating the Annual Capacity Building Plans for all ministries and departments.\n\nIt ensures functional supervision over all Central Training Institutions to standardize training quality across the country."
+    },
+    {
+      "number": 100,
+      "section": "General Awareness and Current Affairs",
+      "section_question_number": 20,
+      "id": "6a9edb40956bb461ca3ea2b1",
+      "passage": "",
+      "question": "What had been the theme of the International Conference on Carbon Markets–Prakriti 2026 organised by the Bureau of Energy Efficiency under the Ministry of Power and Ministry of Environment, Forest and Climate Change in New Delhi?",
+      "options": {
+        "A": "Promoting Green Technology for Net Zero and Energy Security",
+        "B": "Unlocking Carbon Finance for NDC Implementation through Global Partnerships and Digital Pathways",
+        "C": "Accelerating Renewable Energy for Sustainable Industrial Transformation",
+        "D": "Building Climate Resilience through Clean Energy Innovation and Finance"
+      },
+      "correct_option": "B",
+      "correct_answer": "Unlocking Carbon Finance for NDC Implementation through Global Partnerships and Digital Pathways",
+      "solution": "The correct answer is Unlocking Carbon Finance for NDC Implementation through Global Partnerships and Digital Pathways.\n\n📌 📌 Key Points\n\nThe International Conference on Carbon Markets–Prakriti 2026 was organized in New Delhi as a collaborative initiative by the Bureau of Energy Efficiency (BEE) under the Ministry of Power and the Ministry of Environment, Forest and Climate Change (MoEFCC).\n\nThe central theme of the 2026 conference was 'Unlocking Carbon Finance for NDC Implementation through Global Partnerships and Digital Pathways', focusing on the mobilization of financial resources to meet Nationally Determined Contributions (NDCs).\n\nThe event aimed to streamline the Indian Carbon Market (ICM) framework, ensuring it aligns with international standards under Article 6 of the Paris Agreement.\n\nA significant focus of the conference was the integration of Digital Pathways, such as Blockchain and IoT-based monitoring, to enhance the Measurement, Reporting, and Verification (MRV) processes within carbon trading.\n\nThe conference facilitated high-level dialogues on Global Partnerships, emphasizing the need for cross-border cooperation to stabilize carbon prices and encourage private sector investment in decarbonization technologies.\n\n📌 📌 Additional Information\n\nBureau of Energy Efficiency (BEE):\n\nEstablished under the Energy Conservation Act, 2001, its primary objective is to reduce the energy intensity of the Indian economy.\n\nIt plays a pivotal role in implementing the Carbon Credit Trading Scheme (CCTS) in India, which transitioned from the earlier Perform, Achieve and Trade (PAT) scheme.\n\nNationally Determined Contributions (NDCs):\n\nThese are non-binding national plans highlighting climate actions, including targets for greenhouse gas emission reductions.\n\nIndia's updated NDCs aim to reduce the Emissions Intensity of its GDP by 45 percent by 2030 from 2005 levels.\n\nCarbon Finance:\n\nRefers to resources provided to projects generating greenhouse gas emission reductions in the form of carbon credits.\n\nIt is a key instrument for funding renewable energy, reforestation, and energy efficiency projects in developing nations."
+    }
+  ]
+}

@@ -2425,8 +2425,8 @@ function bp(){
     const onFixedDecision = event => {
       const d = event && event.detail;
       if (!d || !d.key) return;
-      const grade = d.result === "fail" ? "again" : "good";
-      G(prev => ({ ...prev, [d.key]: pp(prev[d.key] || { status: "learning" }, grade) }));
+      const grade = d.result === "fail" ? "again" : (d.completed ? "easy" : "good");
+      G(prev => { const row = pp(prev[d.key] || { status: "learning" }, grade); if (d.completed) { row.status = "mastered"; row.diff = "easy"; if (row.autoTag && row.autoTag !== "right") row.autoTag = null; } return { ...prev, [d.key]: row }; });
       Ue();
     };
     window.addEventListener("zz:fixed-decision", onFixedDecision);
@@ -2709,6 +2709,12 @@ function bp(){
 
   // Step through exactly what the user selected in the active top-panel mode
   function zzStepQuestion(dir) {
+    // The docked Revision panel can take over stepping, so Next / Prev / auto-next
+    // walk the list filter the user picked there instead of the mock/chapter order.
+    if (!zzExam && typeof window.zzStepOverride === "function") {
+      const zzTakeover = window.zzStepOverride(dir);
+      if (zzTakeover && zzTakeover.mockNum != null && zzTakeover.qNum != null) return zzTakeover;
+    }
     if (!zzExam && lt === "mock" && We) {
       const zzMockList = [];
       el.forEach(s => {
@@ -3686,7 +3692,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
 <script src="timetable.js"></script>
 
   <style id="zz-fixed-srs-base-style">
-    .fixed-srs-overlay { position: fixed; inset: 0; z-index: 99999; background: #070b13; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; }
+    .fixed-srs-overlay { position: fixed; inset: 0; z-index: 99999; background: var(--bg); overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; }
     .fixed-srs-overlay[hidden] { display: none !important; }
     #fixedSrsHost { display: block; min-height: 100vh; }
   </style>
@@ -3722,6 +3728,22 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     --radius-sm: 12px;
     --shadow: 0 20px 55px rgba(0, 0, 0, 0.30);
     --timer: #5eead4;
+  }
+
+  /* Follow the app's Day/Night theme instead of forcing the dark palette */
+  :host-context([data-theme="day"]) .fsrs-root {
+    --bg: #f1f5f9;
+    --bg-glow: rgba(13, 148, 136, 0.08);
+    --panel: #ffffff;
+    --panel-2: #f8fafc;
+    --surface: #ffffff;
+    --surface-2: #f8fafc;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --muted: #64748b;
+    --faint: #94a3b8;
+    --shadow: 0 18px 45px rgba(15, 23, 42, 0.12);
   }
 
   * { box-sizing: border-box; }
@@ -3853,11 +3875,9 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   }
   #view-study { display: flex; flex-direction: column; }
   #view-study .study-layout { order: 1; }
-  #view-study .dashboard { order: 2; margin-top: 16px; margin-bottom: 0; }
+  #view-study .dashboard { order: 2; margin-top: 16px; margin-bottom: 0; display: block; }
   .dashboard {
-    display: grid;
-    grid-template-columns: minmax(0, 1.02fr) minmax(0, 1.45fr);
-    gap: 16px;
+    display: block;
     margin-bottom: 16px;
   }
   .today-panel { padding: 23px; display: flex; align-items: center; gap: 22px; min-width: 0; }
@@ -3895,7 +3915,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   .hero-sub { margin: 0; color: var(--muted); font-size: 12.5px; line-height: 1.55; }
   .today-stats {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 8px;
     margin-top: 15px;
   }
@@ -3907,7 +3927,20 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   }
   .today-stats span { display: block; font-size: 9.5px; color: var(--faint); letter-spacing: 0.02em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .today-stats strong { display: block; margin-top: 2px; font-size: 17px; font-variant-numeric: tabular-nums; }
-  .overview-panel { padding: 21px 22px; min-width: 0; }
+
+  /* Compact today card stacked above the live question list */
+  .study-main-col .today-panel { padding: 16px 18px; gap: 18px; flex-wrap: wrap; align-items: center; }
+  .live-list-panel .today-panel { margin: 2px 0 16px; background: rgba(255, 255, 255, 0.018); box-shadow: none; }
+  .live-list-panel .study-panel { min-height: 0; margin: 0 0 16px; padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
+  .study-main-col .today-panel .progress-ring { width: 92px; height: 92px; padding: 7px; box-shadow: none; }
+  .study-main-col .today-panel .ring-inner strong { font-size: 25px; }
+  .study-main-col .today-panel .ring-inner span { font-size: 9px; margin-top: 3px; }
+  .study-main-col .today-panel .today-copy h2 { font-size: 19px; margin: 4px 0 3px; }
+  .study-main-col .today-panel .hero-sub { font-size: 11.5px; }
+  .study-main-col .today-panel .today-stats { margin-top: 10px; }
+  .study-main-col .today-panel .today-stats div { padding: 6px 8px; }
+  .study-main-col .today-panel .today-stats strong { font-size: 15px; }
+  .overview-panel { padding: 14px 16px; min-width: 0; }
   .panel-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
   .panel-head h2 { margin: 5px 0 0; font-size: 21px; letter-spacing: -0.03em; font-weight: 750; }
   .panel-head h2 .muted { font-size: 14px; font-weight: 550; letter-spacing: 0; }
@@ -3922,14 +3955,14 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     display: flex; width: 100%; height: 9px;
     border-radius: 999px; overflow: hidden;
     background: rgba(148, 163, 184, 0.10);
-    margin: 17px 0 13px;
+    margin: 12px 0 0;
   }
   .stack-bar span { display: block; height: 100%; transition: width .35s ease; }
   .seg-completed { background: var(--blue); }
   .seg-mastered { background: var(--violet); }
   .seg-good { background: var(--green); }
   .seg-hard { background: var(--amber); }
-  .seg-unseen { background: #334155; }
+  .seg-unseen { background: #7c8ca5; }
   .overview-grid {
     display: grid;
     grid-template-columns: repeat(6, minmax(0, 1fr));
@@ -3951,6 +3984,18 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   .dot-good { background: var(--green); }
   .dot-hard { background: var(--amber); }
   .dot-completed { background: var(--blue); }
+  .dot-learning { background: #94a3b8; }
+  .dot-due { background: #fb7185; }
+  .ov-sub { margin: 3px 0 0; font-size: 10.5px; color: var(--faint); }
+  .ov-legend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 8px 0 0; font-size: 10px; font-weight: 600; color: var(--muted); }
+  .ov-legend i { display: inline-block; width: 9px; height: 9px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; box-shadow: 0 0 0 1px rgba(148, 163, 184, 0.45); }
+  .ov-group-label { margin: 13px 0 6px; font-size: 9.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--faint); }
+  .ov-facts { display: grid; gap: 7px; margin-top: 10px; }
+  .ov-fact-group { display: grid; grid-template-columns: 92px repeat(4, minmax(0, 1fr)); align-items: baseline; gap: 0 10px; }
+  .ov-fact-head { font-size: 9.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--faint); }
+  .ov-fact { font-size: 11px; color: var(--muted); white-space: nowrap; padding-left: 11px; border-left: 1px solid rgba(148, 163, 184, 0.14); }
+  .ov-fact b { font-size: 15px; color: var(--text); margin-right: 4px; font-variant-numeric: tabular-nums; }
+  .ov-group-label .ov-group-note { margin-left: 5px; letter-spacing: .02em; text-transform: none; font-weight: 600; opacity: .8; }
 
   /* ---------- Study layout ---------- */
   .study-layout {
@@ -4204,6 +4249,20 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   .start-step-title { font-size: 14px; font-weight: 750; color: var(--text); }
   .start-step-sub { font-size: 11.5px; color: var(--muted); line-height: 1.5; }
   .start-step-sub b { color: var(--text); }
+  .open-q-row {
+    display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+    margin: 10px 0 0; padding: 9px 11px;
+    border: 1px dashed var(--border-strong); border-radius: 11px;
+    background: rgba(56, 189, 248, 0.05);
+  }
+  .open-q-row span { color: var(--muted); font-size: 11.5px; line-height: 1.4; }
+  .btn-open-q {
+    display: inline-flex; align-items: center; gap: 6px;
+    border: 1px solid #38bdf8; background: rgba(56, 189, 248, 0.16); color: #38bdf8;
+    font-weight: 800; font-size: 12px; letter-spacing: -0.01em;
+    padding: 7px 12px; border-radius: 9px; cursor: pointer; white-space: nowrap;
+  }
+  .btn-open-q:hover { background: rgba(56, 189, 248, 0.26); }
   .btn-solve-q {
     appearance: none; cursor: pointer; border: 0; border-radius: 10px;
     padding: 11px 16px; font-size: 12.5px; font-weight: 800; letter-spacing: 0.01em;
@@ -4544,9 +4603,465 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   @media (max-width: 680px) {
     .live-list-panel { padding: 15px 14px; }
     .live-list-grid { grid-template-columns: repeat(auto-fill, minmax(90px, 1fr)); max-height: 280px; }
+    .live-quick-stats { grid-template-columns: 1fr; }
   }
 
-    </style>
+  /* ---------- Live list: current question header ---------- */
+  .live-current { margin: 0 0 14px; padding-bottom: 13px; border-bottom: 1px dashed var(--border); }
+  .live-current:empty { display: none; }
+  .lc-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+  .lc-main { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .lc-id { min-width: 0; }
+  .lc-id h3 { margin: 0; font-size: clamp(22px, 2.6vw, 31px); letter-spacing: -.04em; line-height: 1.05; }
+  .lc-sub { display: flex; align-items: center; gap: 8px; margin-top: 7px; flex-wrap: wrap; }
+  .lc-chapter { color: var(--muted); font-size: 10.5px; }
+  .live-current .timer { flex: 0 0 auto; min-width: 196px; }
+  @media (max-width: 680px) { .live-current .timer { min-width: 0; width: 100%; } }
+
+  /* ---------- Live list: today / tomorrow bands ---------- */
+  .live-quick-stats {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+    margin-top: 12px;
+  }
+  .study-main-col .today-panel .live-quick-stats { flex: 1 1 100%; margin-top: 2px; }
+  .live-quick-stats .lqs-cell { flex-direction: row; align-items: baseline; justify-content: flex-end; gap: 8px; flex-wrap: wrap; border: 0; background: none; padding: 0; }
+  .live-quick-stats .lqs-cell b { font-size: 13px; }
+  .live-quick-stats .lqs-cell small { font-size: 9.5px; }
+  .lqs-cell {
+    display: flex; flex-direction: column; gap: 2px;
+    border: 1px solid var(--border); border-radius: 10px;
+    background: rgba(255, 255, 255, 0.02);
+    padding: 8px 11px; min-width: 0;
+  }
+  .lqs-cell span { font-size: 8.5px; font-weight: 800; letter-spacing: .09em; text-transform: uppercase; color: var(--faint); }
+  .lqs-cell b { font-size: 17px; line-height: 1.05; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+  .lqs-cell small { font-size: 9.5px; color: var(--muted); line-height: 1.3; }
+  .lqs-cell.is-today b { color: var(--accent); }
+  .lqs-cell.is-tomorrow b { color: #fda4af; }
+  .live-filter-row-meta { margin-top: 0; margin-bottom: 10px; }
+  .live-all-filters { border-style: dashed; cursor: default; }
+  .live-all-filters.is-active { border-style: solid; }
+
+  /* ---------- Live list: mock-test tile + chapter tag ---------- */
+  .qc-chapter {
+    display: block; max-width: 100%;
+    margin-top: 1px;
+    padding: 2px 5px; border-radius: 4px;
+    background: rgba(148, 163, 184, 0.13);
+    color: #94a3b8;
+    font-size: 8px; font-weight: 800; letter-spacing: .03em; text-transform: uppercase;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  }
+  .q-chip.qc-tile { position: relative; padding: 9px 10px 8px; }
+  .q-chip.qc-tile .qc-num { font-size: 13.5px; font-weight: 800; }
+  .q-chip.qc-tile .qc-meta { color: inherit; opacity: .85; font-weight: 650; }
+  .q-chip.qc-tile .qc-chapter { color: inherit; background: rgba(255, 255, 255, 0.14); }
+  .q-chip.tile-mastered { background: linear-gradient(160deg, #10b981, #059669); border-color: #047857; color: #fff; padding-bottom: 20px; }
+  .q-chip.tile-mastered .qc-mark { color: #fff; }
+  .q-chip.tile-mastered::after { content: "MASTERED"; display: block; position: absolute; left: 4px; right: 4px; bottom: 4px; text-align: center; font-size: 8px; line-height: 1; font-weight: 900; letter-spacing: .06em; color: #ecfdf5; }
+  .q-chip.tile-weak { background: linear-gradient(160deg, #f43f5e, #e11d48); border-color: #be123c; color: #fff; }
+  .q-chip.tile-hard { background: linear-gradient(160deg, #ef4444, #dc2626); border-color: #b91c1c; color: #fff; }
+  .q-chip.tile-good { background: linear-gradient(160deg, #facc15, #eab308); border-color: #ca8a04; color: #3f2d00; }
+  .q-chip.tile-good .qc-chapter { background: rgba(63, 45, 0, 0.14); }
+  .q-chip.tile-completed { background: linear-gradient(160deg, #38bdf8, #0284c7); border-color: #0369a1; color: #04202b; }
+  .q-chip.tile-skip { background: #334155; border-color: #475569; color: #e2e8f0; }
+  .q-chip.tile-revise { background: rgba(56, 189, 248, 0.12); border-color: rgba(56, 189, 248, 0.42); }
+
+  /* ---------- Per-question flags popup ---------- */
+  .flags-pop-backdrop {
+    position: fixed; inset: 0; z-index: 85;
+    display: flex; align-items: center; justify-content: center;
+    padding: 18px;
+    background: rgba(2, 7, 16, 0.76);
+    backdrop-filter: blur(7px);
+  }
+  .flags-pop {
+    width: 100%; max-width: 520px; max-height: 86vh;
+    display: flex; flex-direction: column;
+    border: 1px solid var(--border-strong); border-radius: 16px;
+    background: #0e1624;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+    animation: modalIn .16s ease-out;
+  }
+  .flags-pop-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; padding: 16px 18px 12px; border-bottom: 1px solid var(--border); }
+  .flags-pop-head h3 { margin: 4px 0 0; font-size: 19px; letter-spacing: -.03em; }
+  .flags-pop-sub { margin: 6px 0 0; font-size: 10.5px; color: var(--muted); }
+  .flags-pop-body { padding: 14px 18px 16px; overflow-y: auto; }
+  .flags-pop-foot { display: flex; justify-content: flex-end; gap: 8px; padding: 12px 18px; border-top: 1px solid var(--border); background: rgba(255, 255, 255, 0.015); }
+  .flags-srs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; margin-bottom: 14px; }
+  .flags-srs div { border: 1px solid var(--border); border-radius: 8px; padding: 7px 8px; min-width: 0; }
+  .flags-srs span { display: block; font-size: 8px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--faint); }
+  .flags-srs b { display: block; margin-top: 2px; font-size: 11.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .flags-row { display: grid; grid-template-columns: 74px 1fr; gap: 8px; align-items: start; padding: 7px 0; border-top: 1px dashed var(--border); }
+  .flags-row:first-child { border-top: 0; }
+  .flags-row-label { font-size: 8.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--faint); padding-top: 3px; }
+  .flags-vals { display: flex; flex-wrap: wrap; gap: 5px; }
+  .flags-val { font-size: 10px; font-weight: 700; border: 1px solid var(--border); border-radius: 999px; padding: 3px 8px; color: var(--faint); }
+  .flags-val.is-on { color: var(--text); border-color: var(--border-strong); background: rgba(255, 255, 255, 0.055); }
+  .flags-row.is-filter { background: rgba(94, 234, 212, 0.055); border-radius: 8px; padding: 7px 8px; margin: 0 -8px; }
+  .flags-row.is-filter .flags-row-label { color: var(--accent); }
+  .flags-empty { color: var(--faint); font-size: 11px; padding: 8px 0; }
+
+  /* ---------- Compact one-view layout ---------- */
+  .shell { padding: 0 18px 30px; }
+  .study-main-col { gap: 12px; }
+  .today-panel { padding: 15px 17px; gap: 16px; }
+  .progress-ring { width: 118px; height: 118px; padding: 8px; }
+  .ring-inner strong { font-size: 29px; }
+  .ring-inner span { font-size: 10px; margin-top: 4px; }
+  .today-copy h2 { font-size: 21px; }
+  .hero-sub { font-size: 11.5px; }
+  .today-stats { margin-top: 10px; }
+  .step2-head { margin-top: 8px; }
+  .track-options { gap: 7px; margin-top: 7px; }
+  .track-option { padding: 10px 10px 9px; gap: 6px; border-radius: 12px; }
+  .track-name { font-size: 9.5px; }
+  .track-reviews { font-size: 8px; }
+  .track-hint { font-size: 9px; }
+  .track-chain { font-size: 8.5px; gap: 2px 1px; }
+  .track-first { font-size: 8px; }
+  .track-start { padding: 6px 8px; font-size: 9.5px; }
+
+  .live-list-panel { padding: 14px 16px; }
+  .live-list-panel .study-panel { margin: 0 0 10px; }
+  .live-list-panel .today-panel { padding: 10px 12px; gap: 12px; margin: 0 0 10px; }
+  .live-list-panel .today-panel .progress-ring { width: 62px; height: 62px; padding: 4px; }
+  .live-list-panel .today-panel .ring-inner strong { font-size: 18px; }
+  .live-list-panel .today-panel .ring-inner span { font-size: 7px; margin-top: 0; }
+  .live-list-panel .today-panel .today-copy h2 { font-size: 15px; margin: 2px 0; }
+  .live-list-panel .today-panel .hero-sub { font-size: 9.5px; }
+  .live-list-panel .today-panel .today-stats { margin-top: 6px; gap: 5px; }
+  .live-list-panel .today-panel .today-stats div { padding: 4px 6px; }
+  .live-list-panel .today-panel .today-stats span { font-size: 7.5px; }
+  .live-list-panel .today-panel .today-stats strong { font-size: 12px; }
+  .live-list-panel .today-panel .eyebrow { font-size: 8px; }
+  .live-list-panel .track-options { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  @media (max-width: 760px) { .live-list-panel .track-options { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+  .live-current { margin-bottom: 10px; padding-bottom: 9px; }
+  .lc-badges { margin-bottom: 5px; gap: 5px; }
+  .lc-id h3 { font-size: 22px; }
+  .lc-sub { margin-top: 4px; }
+  .live-current .timer { min-width: 150px; padding: 7px 9px; }
+  .live-current .timer-clock { font-size: 20px; }
+  .live-current .timer-meta { font-size: 7.5px; }
+
+  .live-list-title-row h3 { font-size: 15px; }
+  .live-quick-stats { margin-top: 8px; gap: 6px; }
+  .lqs-cell { padding: 5px 8px; }
+  .lqs-cell b { font-size: 14px; }
+  .lqs-cell small { font-size: 8.5px; }
+  .live-filter-row { margin-top: 8px; margin-bottom: 7px; gap: 4px; }
+  .live-filter-row .filter-pill { font-size: 9.5px; padding: 4px 8px; }
+  .live-filter-row-meta { flex-wrap: nowrap; overflow-x: auto; gap: 6px; padding: 2px 0 6px; scrollbar-width: thin; }
+  .live-filter-row-meta .filter-group { flex: 0 0 auto; padding: 4px 6px; }
+  .live-filter-row-meta .filter-group-values { flex-wrap: nowrap; }
+  .live-filter-row-meta .meta-pill { font-size: 9px; padding: 3px 7px; }
+    .live-list-grid { max-height: min(34vh, 320px); grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 5px; }
+
+  /* ---------- Ultra-compact: the whole block in one view ---------- */
+  .shell { padding: 0 14px 20px; }
+  .study-main-col { gap: 8px; }
+  .live-list-panel { padding: 10px 12px; }
+
+  .live-current { margin-bottom: 6px; padding-bottom: 6px; }
+  .lc-badges { margin-bottom: 3px; gap: 4px; }
+  .lc-badges .badge { font-size: 7.5px; padding: 1px 6px; }
+  .lc-id h3 { font-size: 18px; }
+  .lc-sub { margin-top: 2px; gap: 6px; }
+  .lc-sub .topic-chip { font-size: 8.5px; padding: 1px 6px; }
+  .lc-sub .text-btn { font-size: 9px; }
+  .live-current .timer { min-width: 130px; padding: 5px 7px; }
+  .live-current .timer-clock { font-size: 17px; }
+  .live-current .timer-meta { font-size: 6.5px; }
+  .live-current .timer-row { margin-top: 0; }
+  .live-current .timer-btn { font-size: 8px; padding: 2px 6px; }
+  .live-current .timer-track { margin-top: 4px; }
+
+  .live-list-panel .study-panel { margin: 0 0 6px; }
+  .step2-head { margin-top: 4px; }
+  .step2-label { font-size: 8.5px; }
+  .step2-hint { display: none; }
+  .live-list-panel .track-options { gap: 5px; margin-top: 5px; }
+  .live-list-panel .track-option { padding: 7px 8px 6px; gap: 4px; border-radius: 10px; }
+  .live-list-panel .track-option-top { gap: 4px; }
+  .live-list-panel .track-name { font-size: 9.5px; }
+  .live-list-panel .track-reviews { font-size: 7.5px; }
+  .live-list-panel .track-hint { font-size: 8px; line-height: 1.25; }
+  .live-list-panel .track-chain { font-size: 7.5px; gap: 1px; }
+  .live-list-panel .track-first { font-size: 7px; }
+  .live-list-panel .track-start { padding: 4px 6px; font-size: 8.5px; margin-top: 2px; }
+
+  .live-list-panel .today-panel { padding: 6px 10px; gap: 10px; margin: 0 0 7px; }
+  .live-list-panel .today-panel .progress-ring { width: 46px; height: 46px; padding: 3px; }
+  .live-list-panel .today-panel .ring-inner strong { font-size: 14px; }
+  .live-list-panel .today-panel .ring-inner span { font-size: 5.5px; }
+  .live-list-panel .today-panel .eyebrow { font-size: 7px; letter-spacing: .08em; }
+  .live-list-panel .today-panel .today-copy h2 { font-size: 13px; margin: 1px 0; }
+  .live-list-panel .today-panel .hero-sub { font-size: 8.5px; }
+  .live-list-panel .today-panel .today-stats { margin-top: 4px; gap: 4px; }
+  .live-list-panel .today-panel .today-stats div { padding: 2px 5px; border-radius: 7px; }
+  .live-list-panel .today-panel .today-stats span { font-size: 6.5px; }
+  .live-list-panel .today-panel .today-stats strong { font-size: 10px; }
+
+  .live-list-head .eyebrow { display: none; }
+  .live-list-title-row { margin-top: 0; }
+  .live-list-title-row h3 { font-size: 13px; }
+  .live-list-counts { font-size: 9px; }
+  .live-list-search { padding: 4px 8px 4px 24px; font-size: 10px; }
+
+  .live-quick-stats { margin-top: 5px; gap: 4px; }
+  .lqs-cell { padding: 3px 7px; border-radius: 7px; }
+  .lqs-cell span { font-size: 6.5px; }
+  .lqs-cell b { font-size: 12px; }
+  .lqs-cell small { font-size: 7px; }
+
+  .live-filter-row { margin-top: 5px; margin-bottom: 4px; gap: 3px; }
+  .live-filter-row .filter-pill { font-size: 8.5px; padding: 3px 7px; }
+  .live-filter-row-meta { gap: 4px; padding: 1px 0 4px; }
+  .live-filter-row-meta .filter-group { padding: 2px 5px; border-radius: 7px; }
+  .live-filter-row-meta .filter-group-label { font-size: 6.5px; }
+  .live-filter-row-meta .meta-pill { font-size: 8px; padding: 2px 6px; }
+  .live-filter-row-meta .filter-pill .fdot { width: 5px; height: 5px; }
+
+  .live-list-grid { max-height: min(30vh, 280px); grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 4px; }
+  .q-chip.qc-tile { padding: 6px 7px 5px; gap: 2px; }
+  .q-chip.qc-tile .qc-num { font-size: 11.5px; }
+  .q-chip.qc-tile .qc-meta { font-size: 8px; }
+  .qc-chapter { font-size: 7px; padding: 1px 4px; }
+  .q-chip.tile-mastered { padding-bottom: 15px; }
+  .q-chip.tile-mastered::after { font-size: 6.5px; bottom: 3px; }
+
+  .overview-panel { padding: 10px 12px; }
+  .overview-panel .panel-head h2 { font-size: 15px; margin-top: 2px; }
+  .ov-card { padding: 4px 5px; }
+  .ov-card b { font-size: 13px; }
+  .ov-label { font-size: 7px; }
+  .overview-grid { gap: 4px; margin-top: 6px; }
+
+  /* ---------- Slim header, larger readable grid ---------- */
+  .live-list-panel, .study-main-col, .study-layout { min-width: 0; }
+  .live-list-grid {
+    overflow-x: hidden;
+    max-height: min(52vh, 520px);
+    grid-template-columns: repeat(auto-fill, minmax(118px, 1fr));
+    gap: 6px;
+  }
+  .q-chip.qc-tile { padding: 8px 9px 7px; gap: 3px; }
+  .q-chip.qc-tile .qc-num { font-size: 16px; }
+  .q-chip.qc-tile .qc-meta { font-size: 9.5px; }
+  .qc-chapter { font-size: 8px; padding: 2px 5px; }
+  .q-chip.tile-mastered { padding-bottom: 17px; }
+  .q-chip.tile-mastered::after { font-size: 7px; bottom: 3px; }
+  .qc-now { font-size: 7px; padding: 1px 5px; }
+
+  .live-current { margin-bottom: 4px; padding-bottom: 4px; }
+  .live-current .timer { min-width: 118px; padding: 4px 6px; }
+  .live-current .timer-clock { font-size: 16px; }
+  .lc-id h3 { font-size: 17px; }
+  .lc-badges .badge { font-size: 7px; padding: 1px 5px; }
+  .lc-sub .topic-chip { font-size: 8px; padding: 0 5px; }
+  .lc-sub .text-btn { font-size: 8.5px; }
+
+  .step2-head { margin-top: 2px; }
+  .live-list-panel .track-options { margin-top: 4px; }
+  .live-list-panel .track-option { padding: 6px 7px 5px; gap: 3px; }
+  .live-list-panel .track-hint { display: none; }
+  .live-list-panel .track-first { font-size: 6.5px; }
+  .live-list-panel .track-start { padding: 3px 5px; font-size: 8px; }
+  .live-list-panel .track-chain { font-size: 7px; }
+
+  .live-list-panel .today-panel { padding: 5px 9px; gap: 10px; margin: 0 0 5px; display: flex; align-items: center; flex-wrap: wrap; }
+  .live-list-panel .today-panel .today-copy { flex: 1 1 auto; min-width: 0; }
+  .study-main-col .today-panel .today-copy { flex: 1 1 0; min-width: 0; }
+  .live-list-panel .today-panel #liveQuickStats { flex: 0 0 236px; margin: 0 0 0 auto; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; min-width: 0; }
+  .live-list-panel .today-panel .lqs-cell { justify-content: flex-end; }
+  .live-list-panel .today-panel .progress-ring { width: 38px; height: 38px; padding: 2px; }
+  .live-list-panel .today-panel .ring-inner strong { font-size: 11px; }
+  .live-list-panel .today-panel .ring-inner span { display: none; }
+  .live-list-panel .today-panel .hero-sub { display: none; }
+  .live-list-panel .today-panel .today-copy h2 { font-size: 12px; margin: 0; }
+  .live-list-panel .today-panel .today-stats { margin-top: 3px; }
+  .live-list-panel .today-panel .today-stats div { padding: 1px 4px; }
+  .live-list-panel .today-panel .today-stats span { font-size: 6px; }
+  .live-list-panel .today-panel .today-stats strong { font-size: 9px; }
+
+  .live-list-title-row h3 { font-size: 12px; }
+  .live-filter-row .filter-pill { font-size: 8px; padding: 2px 6px; }
+  .live-filter-row .live-all-filters { margin-left: auto; }
+  .live-filter-row-meta { justify-content: space-between; }
+  .live-quick-stats { margin-top: 4px; }
+  .lqs-cell { padding: 2px 6px; }
+  .lqs-cell b { font-size: 11px; }
+  .lqs-cell small { font-size: 6.5px; }
+
+  /* ---------- Readability pass: comfortable text sizes ---------- */
+  .shell { padding: 0 16px 24px; }
+  .live-list-panel { padding: 14px 16px; }
+  .study-main-col { gap: 10px; }
+
+  .live-current { margin-bottom: 8px; padding-bottom: 8px; }
+  .lc-badges { margin-bottom: 5px; gap: 6px; }
+  .lc-badges .badge { font-size: 10px; padding: 2px 8px; }
+  .lc-id h3 { font-size: 22px; }
+  .lc-sub { margin-top: 4px; gap: 8px; }
+  .lc-sub .topic-chip { font-size: 11px; padding: 2px 8px; }
+  .lc-sub .text-btn { font-size: 11px; }
+  .live-current .timer { min-width: 150px; padding: 7px 10px; }
+  .live-current .timer-clock { font-size: 26px; }
+  .live-current .timer-meta { font-size: 9px; }
+  .live-current .timer-row { margin-top: 2px; }
+  .live-current .timer-btn { font-size: 11px; padding: 3px 9px; }
+  .live-current .timer-track { margin-top: 6px; }
+
+  .step2-label { font-size: 12px; }
+  .step2-hint { display: inline; font-size: 11px; }
+  .live-list-panel .track-options { margin-top: 6px; gap: 7px; }
+  .live-list-panel .track-option { padding: 9px 10px 8px; gap: 5px; }
+  .live-list-panel .track-name { font-size: 13px; }
+  .live-list-panel .track-reviews { font-size: 10px; }
+  .live-list-panel .track-hint { display: block; font-size: 10.5px; line-height: 1.3; }
+  .live-list-panel .track-chain { font-size: 10px; }
+  .live-list-panel .track-first { font-size: 9.5px; }
+  .live-list-panel .track-start { font-size: 11px; padding: 5px 8px; }
+
+  .live-list-panel .today-panel { padding: 8px 12px; gap: 12px; }
+  .live-list-panel .today-panel .progress-ring { width: 54px; height: 54px; padding: 4px; }
+  .live-list-panel .today-panel .ring-inner strong { font-size: 18px; }
+  .live-list-panel .today-panel .ring-inner span { display: block; font-size: 8px; }
+  .live-list-panel .today-panel .eyebrow { font-size: 9.5px; letter-spacing: .1em; }
+  .live-list-panel .today-panel .today-copy h2 { font-size: 16px; margin: 2px 0; }
+  .live-list-panel .today-panel .hero-sub { display: block; font-size: 12px; }
+  .live-list-panel .today-panel .today-stats { margin-top: 6px; gap: 6px; }
+  .live-list-panel .today-panel .today-stats div { padding: 3px 8px; }
+  .live-list-panel .today-panel .today-stats span { font-size: 9.5px; }
+  .live-list-panel .today-panel .today-stats strong { font-size: 14px; }
+  .live-list-panel .today-panel #liveQuickStats { flex: 1 1 300px; gap: 7px; }
+  .live-list-panel .today-panel .lqs-cell { padding: 5px 9px; gap: 1px; }
+  .live-list-panel .today-panel .lqs-cell span { font-size: 9.5px; }
+  .live-list-panel .today-panel .lqs-cell b { font-size: 16px; }
+  .live-list-panel .today-panel .lqs-cell small { font-size: 9.5px; }
+
+  .live-list-head .eyebrow { display: block; font-size: 9.5px; letter-spacing: .12em; }
+  .live-list-title-row h3 { font-size: 16px; }
+  .live-list-counts { font-size: 12px; }
+  .live-list-search { font-size: 12px; padding: 6px 10px 6px 26px; }
+
+  .live-filter-row .filter-pill { font-size: 11.5px; padding: 4px 10px; }
+  .live-filter-row-meta .filter-group-label { font-size: 9px; }
+  .live-filter-row-meta .meta-pill { font-size: 10.5px; padding: 3px 8px; }
+
+  .live-list-grid { grid-template-columns: repeat(auto-fill, minmax(132px, 1fr)); gap: 7px; max-height: min(52vh, 520px); }
+  .q-chip.qc-tile { padding: 9px 10px 8px; gap: 3px; }
+  .q-chip.qc-tile .qc-num { font-size: 20px; }
+  .q-chip.qc-tile .qc-meta { font-size: 12px; }
+  .qc-chapter { font-size: 10px; padding: 2px 6px; }
+  .q-chip.tile-mastered::after { font-size: 8.5px; }
+  .qc-now { font-size: 8.5px; padding: 1px 6px; }
+
+  .overview-panel { padding: 14px 16px; }
+  .overview-panel .panel-head h2 { font-size: 18px; }
+  .ov-card { padding: 8px 8px; }
+  .ov-card b { font-size: 18px; }
+  .ov-label { font-size: 10px; }
+
+  /* ---------- Tile clarity: no faded text, bigger labels ---------- */
+  .q-chip.chip-unseen { opacity: 1; }
+  .q-chip.qc-tile { padding: 9px 10px 8px; gap: 4px; -webkit-font-smoothing: antialiased; }
+  .q-chip.qc-tile .qc-num { font-size: 22px; font-weight: 800; letter-spacing: -.02em; }
+  .q-chip.qc-tile .qc-meta { opacity: 1; font-weight: 600; font-size: 12.5px; line-height: 1.2; }
+  .q-chip.qc-tile .qc-chapter {
+    color: inherit; opacity: 1;
+    font-size: 10px; font-weight: 800; letter-spacing: .02em; line-height: 1.3;
+    white-space: normal; overflow: visible; text-overflow: clip;
+    padding: 2px 6px; margin-top: 2px;
+    background: rgba(255, 255, 255, 0.14);
+  }
+  .q-chip.tile-good .qc-chapter { background: rgba(63, 45, 0, 0.16); }
+  .q-chip.tile-mastered::after { font-size: 9px; }
+  .qc-now { font-size: 9px; padding: 2px 6px; }
+
+  /* MASTERED badge flows under the chapter text instead of overlapping it */
+  .q-chip.qc-tile.tile-mastered { padding-bottom: 8px; }
+  .q-chip.qc-tile.tile-mastered::after {
+    position: static; left: auto; right: auto; bottom: auto;
+    margin-top: auto; padding-top: 6px;
+    text-align: center; line-height: 1.2;
+  }
+
+  /* ---------- 11× Revision Plan mounted inline, last below the live list ---------- */
+  .zz-plan-host { margin-top: 12px; }
+  .zz-plan-host:empty { display: none; }
+  #zzPlan.is-inline { position: static; inset: auto; z-index: auto; display: block; padding: 0; background: none; -webkit-backdrop-filter: none; backdrop-filter: none; overflow: visible; }
+  #zzPlan.is-inline .zzp-card { max-width: none; border-radius: 14px; box-shadow: none; }
+  #zzPlan.is-inline #zzpClose, #zzPlan.is-inline #zzpOpenRevision { display: none; }
+
+  /* Tile type matches the mock-test question chips: plain, regular weight, no glow */
+  .q-chip.qc-tile .qc-num { font-size: 13px; font-weight: 600; letter-spacing: 0; }
+  .q-chip.qc-tile .qc-meta { font-size: 11.5px; font-weight: 500; }
+  .q-chip.qc-tile .qc-chapter { background: none; padding: 0; margin-top: 2px; font-weight: 500; letter-spacing: .04em; color: inherit; }
+  .q-chip.tile-good .qc-chapter { background: none; }
+  .q-chip.is-current { box-shadow: none; }
+
+  /* Use the entire viewport width */
+  .shell { max-width: none; width: 100%; padding: 12px 12px 24px; }
+
+  /* Revision renders as a page under the app tabs, not as a separate popup app */
+  :host([data-open]) .topbar { display: none !important; }
+  :host([data-open]) .shell { padding-top: 14px; }
+  .live-list-grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+
+    
+  /* ---------- Overall progress moved to the top of the live list ---------- */
+  .live-list-panel .overview-panel { margin: 0 0 10px; padding: 10px 12px; border-radius: 12px; background: rgba(255,255,255,.02); }
+  .live-list-panel .overview-panel .panel-head { margin-bottom: 7px; padding-bottom: 0; border-bottom: 0; }
+  .live-list-panel .overview-panel .panel-head h2 { font-size: 16px; margin-top: 2px; }
+  .live-list-panel .overview-panel .due-badge { font-size: 10px; padding: 2px 8px; }
+  .live-list-panel .overview-panel .stack-bar { height: 6px; margin: 0 0 7px; }
+  .live-list-panel .overview-panel .overview-grid { grid-template-columns: repeat(auto-fit, minmax(88px, 1fr)); gap: 5px; margin: 0; }
+  .live-list-panel .overview-panel .ov-card { padding: 5px 8px; min-height: 0; }
+  .live-list-panel .overview-panel .ov-card b { font-size: 15px; }
+  .live-list-panel .overview-panel .ov-label { font-size: 9px; }
+  /* Single fixed schedule: one full-width start card */
+  .live-list-panel .track-options { grid-template-columns: 1fr; }
+
+  /* ---------- Study layout: fill the width, no dead bands ---------- */
+  /* Question band: title + chips centred on the left, a larger timer on the right */
+  .live-current .lc-main { align-items: stretch; gap: 22px; }
+  .live-current .lc-id { display: flex; flex-direction: column; justify-content: center; min-width: 0; }
+  .live-current .lc-id h3 { font-size: clamp(26px, 2.9vw, 34px); }
+  .live-current .lc-sub { margin-top: 7px; }
+  .live-current .timer { flex: 0 0 252px; width: 252px; padding: 12px 14px; display: flex; flex-direction: column; justify-content: center; }
+  .live-current .timer-meta { font-size: 9.5px; }
+  .live-current .timer-clock { font-size: 33px; }
+  .live-current .timer-btn { font-size: 11px; padding: 4px 10px; }
+  .live-current .timer-track { height: 4px; margin-top: 9px; }
+
+  /* Today card: big ring, copy in the middle, tomorrow stat on the right */
+  .study-main-col .today-panel,
+  .live-list-panel .today-panel { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 0 22px; }
+  .study-main-col .today-panel .progress-ring,
+  .live-list-panel .today-panel .progress-ring { width: 124px; height: 124px; padding: 9px; }
+  .study-main-col .today-panel .ring-inner strong,
+  .live-list-panel .today-panel .ring-inner strong { font-size: 36px; line-height: 1; }
+  .study-main-col .today-panel .ring-inner span,
+  .live-list-panel .today-panel .ring-inner span { font-size: 9.5px; margin-top: 4px; }
+  .study-main-col .today-panel .today-copy h2,
+  .live-list-panel .today-panel .today-copy h2 { font-size: 21px; margin: 4px 0 3px; }
+  .study-main-col .today-panel .hero-sub,
+  .live-list-panel .today-panel .hero-sub { font-size: 12px; line-height: 1.5; }
+  .study-main-col .today-panel #liveQuickStats,
+  .live-list-panel .today-panel #liveQuickStats { justify-self: end; align-self: center; }
+  .study-main-col .today-panel .lqs-cell,
+  .live-list-panel .today-panel .lqs-cell { flex-direction: column; align-items: flex-end; gap: 0; text-align: right; }
+  .study-main-col .today-panel .lqs-cell b,
+  .live-list-panel .today-panel .lqs-cell b { font-size: 20px; }
+  .study-main-col .today-panel .lqs-cell small,
+  .live-list-panel .today-panel .lqs-cell small { font-size: 9.5px; max-width: 190px; }
+  </style>
 <div class="fsrs-root" id="fsrsRoot">
 <div class="shell">
   <header class="topbar">
@@ -4559,10 +5074,9 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     </div>
     <nav class="segmented" aria-label="Views">
       <button type="button" class="seg-btn is-active" data-view="study" aria-selected="true">Today</button>
-      <button type="button" class="seg-btn" data-view="bank" aria-selected="false">Question bank</button>
     </nav>
     <div class="topbar-stats">
-      <div class="top-stat"><span>Today</span><strong id="topToday">0</strong><span>/50</span></div>
+      <div class="top-stat"><span>Today</span><strong id="topToday">0</strong><span id="topLimit">/50</span></div>
       <div class="top-stat due-stat"><span>Due</span><strong id="topDue">0</strong></div>
     </div>
     <div class="top-actions">
@@ -4574,29 +5088,10 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
 
   <main>
     <section class="view" id="view-study">
-      <div class="dashboard">
-        <article class="panel today-panel">
-          <div class="ring-wrap">
-            <div class="progress-ring" id="progressRing" style="--p:0">
-              <div class="ring-inner">
-                <strong id="doneToday">0</strong>
-                <span>of 50 today</span>
-              </div>
-            </div>
-          </div>
-          <div class="today-copy">
-            <p class="eyebrow" id="heroDate">Today</p>
-            <h2 id="heroTitle">Today's study queue</h2>
-            <p class="hero-sub" id="heroSub">Preparing your fixed-interval queue…</p>
-            <div class="today-stats">
-              <div><span>Due reviews</span><strong id="statDue">0</strong></div>
-              <div><span>New unlocked</span><strong id="statNew">0</strong></div>
-              <div><span>Left today</span><strong id="statLeft">50</strong></div>
-            </div>
-          </div>
-        </article>
-
-        <article class="panel overview-panel">
+      <div class="study-layout">
+        <div class="study-main-col">
+          <section class="panel live-list-panel" id="liveListPanel" aria-label="Live question list">
+            <article class="panel overview-panel">
           <div class="panel-head">
             <div>
               <p class="eyebrow">Overall progress</p>
@@ -4606,26 +5101,45 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
           </div>
           <div class="stack-bar" aria-hidden="true">
             <span class="seg-unseen" id="segUnseen"></span>
-            <span class="seg-mastered" id="segMastered"></span>
-            <span class="seg-good" id="segGood"></span>
-            <span class="seg-hard" id="segHard"></span>
+            <span class="seg-mastered" id="segPractice"></span>
+            <span class="seg-good" id="segRevise"></span>
             <span class="seg-completed" id="segCompleted"></span>
           </div>
-          <div class="overview-grid">
-            <div class="ov-card"><span class="ov-dot dot-unseen"></span><span class="ov-label">Unseen</span><b id="countUnseen">1173</b></div>
-            <div class="ov-card"><span class="ov-dot dot-revise"></span><span class="ov-label">Revise 11×</span><b id="countRevise">0</b></div>
-            <div class="ov-card"><span class="ov-dot dot-mastered"></span><span class="ov-label">Mastered</span><b id="countMastered">0</b></div>
-            <div class="ov-card"><span class="ov-dot dot-good"></span><span class="ov-label">Good</span><b id="countGood">0</b></div>
-            <div class="ov-card"><span class="ov-dot dot-hard"></span><span class="ov-label">Hard</span><b id="countHard">0</b></div>
-            <div class="ov-card"><span class="ov-dot dot-completed"></span><span class="ov-label">Completed</span><b id="countCompleted">0</b></div>
+          <p class="ov-legend"><i class="seg-unseen"></i>untouched <i class="seg-mastered"></i>practice flags <i class="seg-good"></i>in 11× <i class="seg-completed"></i>done 11/11</p>
+          <div class="ov-facts">
+            <div class="ov-fact-group">
+              <span class="ov-fact-head">11× revision</span>
+              <span class="ov-fact"><b id="countRevise">0</b>in revision</span>
+              <span class="ov-fact"><b id="countDue">0</b>due today</span>
+              <span class="ov-fact"><b id="countCompleted">0</b>finished 11/11</span>
+            </div>
+            <div class="ov-fact-group">
+              <span class="ov-fact-head">Practice</span>
+              <span class="ov-fact"><b id="countUnseen">1173</b>unseen</span>
+              <span class="ov-fact"><b id="countFlagged">0</b>flagged</span>
+              <span class="ov-fact"><b id="countWeak">0</b>weak</span>
+              <span class="ov-fact"><b id="countMastered">0</b>mastered</span>
+            </div>
           </div>
         </article>
-      </div>
-
-      <div class="study-layout">
-        <div class="study-main-col">
-          <section class="panel study-panel" id="studyPanel" aria-live="polite"></section>
-          <section class="panel live-list-panel" id="liveListPanel" aria-label="Live question list">
+            <div class="live-current" id="liveCurrent"></div>
+            <section class="study-panel" id="studyPanel" aria-live="polite"></section>
+            <article class="panel today-panel" id="todayPanel">
+              <div class="ring-wrap">
+                <div class="progress-ring" id="progressRing" style="--p:0">
+                  <div class="ring-inner">
+                    <strong id="doneToday">0</strong>
+                    <span id="ringLimit">done of 50</span>
+                  </div>
+                </div>
+              </div>
+              <div class="today-copy">
+                <p class="eyebrow" id="heroDate">Today</p>
+                <h2 id="heroTitle">Today's study queue</h2>
+                <p class="hero-sub" id="heroSub">Preparing your fixed-interval queue…</p>
+                              </div>
+              <div class="live-quick-stats" id="liveQuickStats"></div>
+            </article>
             <div class="live-list-head">
               <div>
                 <p class="eyebrow">Live question list</p>
@@ -4640,9 +5154,11 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
               </div>
             </div>
             <div class="filter-row live-filter-row" id="liveFilterRow"></div>
+            <div class="filter-row live-filter-row-meta" id="liveMetaFilterRow"></div>
             <div class="live-list-grid" id="liveListGrid"></div>
             <div class="empty-note is-hidden" id="liveListEmpty">No questions match this filter.</div>
           </section>
+          <div class="zz-plan-host" id="zzPlanHost"></div>
         </div>
         <aside class="panel rail" id="rail"></aside>
       </div>
@@ -4689,6 +5205,24 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     <div class="modal-body" id="modalBody"></div>
   </div>
 </div>
+
+<div class="flags-pop-backdrop is-hidden" id="flagsPop" role="presentation">
+  <div class="flags-pop" role="dialog" aria-modal="true" aria-labelledby="flagsPopTitle">
+    <header class="flags-pop-head">
+      <div>
+        <p class="eyebrow" id="flagsPopEyebrow">Question detail</p>
+        <h3 id="flagsPopTitle">Question</h3>
+        <p class="flags-pop-sub" id="flagsPopSub"></p>
+      </div>
+      <button type="button" class="icon-btn" id="flagsPopClose" aria-label="Close question detail">×</button>
+    </header>
+    <div class="flags-pop-body" id="flagsPopBody"></div>
+    <footer class="flags-pop-foot">
+      <button type="button" class="btn" id="flagsPopDetails">Full details</button>
+      <button type="button" class="btn btn-primary" id="flagsPopSolve">Solve in Practice →</button>
+    </footer>
+  </div>
+</div>
 </div>
   </template>
 
@@ -4705,13 +5239,14 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   var VERSION = 1;
   var MS_DAY = 86400000;
 
+  // Every card is revised 11 times on fixed dates; all tracks finish by day 120.
+  var REVISION_ROUNDS = 11;
+  var PLAN_FIRST_DAYS = 60;
+  var NEW_PER_DAY = Math.ceil(TOTAL_QUESTIONS / PLAN_FIRST_DAYS);
   var TRACKS = {
-    revise: { key: 'revise', name: 'Revise 11×', steps: [1, 3, 7, 15, 30, 45, 60, 75, 90, 105, 120] },
-    mastered: { key: 'mastered', name: 'Mastered', steps: [30, 120, 180] },
-    good: { key: 'good', name: 'Good', steps: [3, 15, 30, 60, 90, 150] },
-    hard: { key: 'hard', name: 'Hard', steps: [1, 3, 7, 15, 30, 30, 60, 90, 120] }
+    revise: { key: 'revise', name: 'Revise 11×', steps: [1, 3, 7, 15, 30, 45, 60, 75, 90, 105, 120] }
   };
-  var TRACK_ORDER = ['revise', 'mastered', 'good', 'hard'];
+  var TRACK_ORDER = ['revise'];
 
   function pad2(n) { return String(n).padStart(2, '0'); }
 
@@ -4771,6 +5306,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     return {
       track: null,
       step: 0,
+      anchor: null,
       due: null,
       completed: false,
       completedAt: null,
@@ -4843,6 +5379,53 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     return list;
   }
 
+  function buildQueue(dueQueue, newQueue, limit) {
+    var due = Array.isArray(dueQueue) ? dueQueue.slice() : [];
+    var fresh = Array.isArray(newQueue) ? newQueue.slice() : [];
+    var max = Math.max(0, Number(limit) || 0);
+    var out = [];
+    while ((due.length || fresh.length) && out.length < max) {
+      if (due.length) out.push({ type: 'review', id: Number(due.shift()) });
+      if (fresh.length && out.length < max) out.push({ type: 'new', id: Number(fresh.shift()) });
+    }
+    var reviews = 0, news = 0;
+    out.forEach(function (item) { if (item.type === 'review') reviews++; else news++; });
+    return { queue: out, mix: { reviews: reviews, news: news } };
+  }
+
+  function upcoming(state, horizonDays, now) {
+    var horizon = Math.max(1, Math.min(60, Number(horizonDays) || 7));
+    var stamp = now == null ? Date.now() : now;
+    var today = dateKey(new Date(stamp));
+    var buckets = [];
+    for (var d = 0; d < horizon; d++) {
+      var key = addDaysKey(d, new Date(stamp));
+      buckets.push({
+        offset: d,
+        key: key,
+        label: d === 0 ? 'Today' : (d === 1 ? 'Tomorrow' : fmtDate(key, false)),
+        count: 0,
+        ids: []
+      });
+    }
+    for (var i = 1; i <= TOTAL_QUESTIONS; i++) {
+      var q = state.questions[String(i)];
+      if (!q || q.completed || !q.track || !q.due) continue;
+      if (q.due < today) {
+        buckets[0].ids.push(i);
+        buckets[0].count++;
+        continue;
+      }
+      var offset = daysBetween(today, q.due);
+      if (offset >= 0 && offset < horizon) {
+        buckets[offset].ids.push(i);
+        buckets[offset].count++;
+      }
+    }
+    var total = buckets.reduce(function (sum, bucket) { return sum + bucket.count; }, 0);
+    return { horizon: horizon, buckets: buckets, total: total };
+  }
+
   function computeDaily(state, now) {
     var stamp = now == null ? Date.now() : now;
     var today = dateKey(new Date(stamp));
@@ -4866,21 +5449,24 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
 
     var dueAll = dueList(state, today);
     var dueTodayTotal = dueAll.length + reviewed.size;
-    var leftBudget = Math.max(0, DAILY_LIMIT - done);
-    var dueQueue = dueAll.slice(0, leftBudget).map(function (x) { return x.id; });
+    var dueQueue = dueAll.map(function (x) { return x.id; });
 
-    var newCapacity = Math.max(0, DAILY_LIMIT - Math.min(DAILY_LIMIT, dueTodayTotal));
-    var newRemaining = Math.max(0, Math.min(newCapacity - started.size, DAILY_LIMIT - done));
-
+    // The plan prompts 20 new a day (1,173 / 60); starting more is always allowed.
+    var newQuota = Math.max(0, NEW_PER_DAY - started.size);
     var newQueue = [];
-    if (dueAll.length === 0 && newRemaining > 0) {
-      for (var i = 1; i <= TOTAL_QUESTIONS && newQueue.length < newRemaining; i++) {
+    if (newQuota > 0) {
+      for (var i = 1; i <= TOTAL_QUESTIONS && newQueue.length < newQuota; i++) {
         var q = state.questions[String(i)];
         if (!q || q.track || q.completed) continue;
-        if (started.has(i) || reviewed.has(i)) continue;
+        if (doneIds.has(i)) continue;
         newQueue.push(i);
       }
     }
+    // Old cards always come first, earliest due date first; new cards follow.
+    var queue = dueQueue.map(function (id) { return { type: 'review', id: id }; })
+      .concat(newQueue.map(function (id) { return { type: 'new', id: id }; }));
+    var mix = { reviews: dueQueue.length, news: newQueue.length };
+    var leftBudget = queue.length;
 
     return {
       today: today,
@@ -4893,16 +5479,17 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
       dueQueue: dueQueue,
       dueTodayTotal: dueTodayTotal,
       leftBudget: leftBudget,
-      newCapacity: newCapacity,
-      newRemaining: newRemaining,
-      newQueue: newQueue
+      newCapacity: NEW_PER_DAY,
+      newRemaining: newQueue.length,
+      newQueue: newQueue,
+      queue: queue,
+      mix: mix,
+      target: done + queue.length
     };
   }
 
   function pickCard(daily) {
-    if (daily.done >= DAILY_LIMIT) return { type: 'done', id: null };
-    if (daily.dueQueue.length > 0) return { type: 'review', id: daily.dueQueue[0] };
-    if (daily.dueAll.length === 0 && daily.newQueue.length > 0) return { type: 'new', id: daily.newQueue[0] };
+    if (daily.queue && daily.queue.length) return { type: daily.queue[0].type, id: daily.queue[0].id };
     return { type: 'empty', id: null };
   }
 
@@ -4918,19 +5505,15 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     var q = state.questions[String(id)];
     if (!q) return { ok: false, message: 'Question #' + id + ' was not found.' };
     if (q.completed || q.track) return { ok: false, message: 'Question #' + id + ' has already been started.' };
-    var def = TRACKS[track];
-    if (!def) return { ok: false, message: 'Choose one of the fixed tracks.' };
-
-    var daily = computeDaily(state, stamp);
-    if (daily.done >= DAILY_LIMIT) return { ok: false, message: 'Your 50-question daily limit is already complete.' };
-    if (daily.dueAll.length > 0) return { ok: false, message: 'Finish today\'s due reviews first — new questions unlock after the review queue is clear.' };
-    if (daily.newRemaining <= 0) return { ok: false, message: 'No new questions are unlocked right now.' };
+    // One fixed 11× schedule for every card: tags and filters never change the spacing.
+    var def = TRACKS.revise;
 
     var today = dateKey(new Date(stamp));
     var iso = new Date(stamp).toISOString();
-    q.track = track;
+    q.track = 'revise';
     q.step = 0;
-    q.due = addDaysKey(def.steps[0], new Date(stamp));
+    q.anchor = today;
+    q.due = addDaysKey(def.steps[0], q.anchor);
     q.startedAt = iso;
     q.updatedAt = iso;
     ensureDay(state, today).newQuestions.push(id);
@@ -4953,7 +5536,6 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     if (!q.due || q.due > today) return { ok: false, message: 'Question #' + id + ' is not due yet.' };
 
     var daily = computeDaily(state, stamp);
-    if (daily.done >= DAILY_LIMIT) return { ok: false, message: 'Your 50-question daily limit is already complete.' };
 
     var def = TRACKS[q.track];
     var reviewedStep = q.step + 1;
@@ -4968,7 +5550,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
       q.completedAt = iso;
     } else {
       q.step = nextStep;
-      q.due = addDaysKey(def.steps[nextStep], new Date(stamp));
+      q.due = addDaysKey(def.steps[nextStep], q.anchor || today);
     }
     q.passes++;
     q.lastResult = 'pass';
@@ -5000,54 +5582,37 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     if (q.completed || !q.track) return { ok: false, message: 'This question is not an active review.' };
     if (!q.due || q.due > today) return { ok: false, message: 'Question #' + id + ' is not due yet.' };
 
-    var daily = computeDaily(state, stamp);
-    if (daily.done >= DAILY_LIMIT) return { ok: false, message: 'Your 50-question daily limit is already complete.' };
-
-    var fromTrack = q.track;
+    var def = TRACKS[q.track];
+    var reviewedStep = q.step + 1;
+    var nextStep = q.step + 1;
     var iso = new Date(stamp).toISOString();
-    q.track = 'hard';
-    q.step = 1;
-    q.due = addDaysKey(TRACKS.hard.steps[1], new Date(stamp));
-    q.completed = false;
-    q.completedAt = null;
+
+    // Fixed calendar: the failed review is consumed on its date. The remaining
+    // dates stay anchor + offsets - nothing is moved, pushed back or restarted.
+    if (nextStep >= def.steps.length) {
+      q.step = def.steps.length;
+      q.due = null;
+    } else {
+      q.step = nextStep;
+      q.due = addDaysKey(def.steps[nextStep], q.anchor || today);
+    }
     q.fails++;
     q.lastResult = 'fail';
     q.lastReviewedAt = iso;
     q.updatedAt = iso;
     ensureDay(state, today).reviews.push(id);
-    pushHistory(state, { at: iso, id: id, type: 'fail', track: 'hard', step: 2, fromTrack: fromTrack });
+    pushHistory(state, { at: iso, id: id, type: 'fail', track: q.track, step: reviewedStep });
 
     return {
       ok: true,
       type: 'warn',
-      message: 'Question #' + id + ' failed — reset to the Hard track, Step 2. Next review in 3 days (' + fmtDate(q.due) + ').'
+      message: 'Question #' + id + ' failed — tagged Weak, dates unchanged. ' +
+        (q.due ? 'Next fixed review on ' + fmtDate(q.due) + '.' : 'All 11 fixed dates are used up.')
     };
   }
 
-  function upgradeQuestion(state, id, target, now) {
-    var stamp = now == null ? Date.now() : now;
-    id = Number(id);
-    var q = state.questions[String(id)];
-    if (!q) return { ok: false, message: 'Question #' + id + ' was not found.' };
-    if (q.completed || !q.track) return { ok: false, message: 'Only active questions can be upgraded.' };
-    var rank = { hard: 1, good: 2, mastered: 3 };
-    if (!TRACKS[target] || rank[target] <= rank[q.track]) return { ok: false, message: 'Choose an easier track to upgrade to.' };
-
-    var def = TRACKS[target];
-    var oldTrack = q.track;
-    var oldStep = q.step;
-    q.track = target;
-    q.step = Math.min(q.step, def.steps.length - 1);
-    var iso = new Date(stamp).toISOString();
-    q.updatedAt = iso;
-    pushHistory(state, { at: iso, id: id, type: 'upgrade', track: target, step: q.step + 1, fromTrack: oldTrack });
-
-    var remaining = def.steps.length - q.step;
-    return {
-      ok: true,
-      type: 'success',
-      message: 'Question #' + id + ' upgraded from ' + TRACKS[oldTrack].name + ' to ' + def.name + '. Current due date kept; ' + remaining + ' review' + (remaining === 1 ? '' : 's') + ' remaining.'
-    };
+  function upgradeQuestion() {
+    return { ok: false, message: 'All cards follow the single 11× schedule.' };
   }
 
   function nextDueDate(state) {
@@ -5134,6 +5699,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
 
     var track = normalizeTrack(raw.track);
     if (track) {
+      track = 'revise';
       var len = TRACKS[track].steps.length;
       var step = clampInt(raw.step == null ? 0 : raw.step, 0, len);
       var isCompleted = raw.completed === true || String(raw.status || '').toLowerCase() === 'completed';
@@ -5145,7 +5711,8 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
         q.completedAt = toIsoValue(raw.completedAt);
       } else {
         q.step = step;
-        q.due = toDateKeyValue(raw.due) || addDaysKey(TRACKS[track].steps[step], new Date());
+        q.anchor = toDateKeyValue(raw.anchor) || (q.startedAt ? dateKey(new Date(q.startedAt)) : null);
+        q.due = toDateKeyValue(raw.due) || addDaysKey(TRACKS[track].steps[step], q.anchor || new Date());
       }
     }
     q.updatedAt = toIsoValue(raw.updatedAt);
@@ -5234,6 +5801,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   window.MathSRS = {
     TOTAL_QUESTIONS: TOTAL_QUESTIONS,
     DAILY_LIMIT: DAILY_LIMIT,
+    NEW_PER_DAY: NEW_PER_DAY,
     TIMER_SECONDS: TIMER_SECONDS,
     STORAGE_KEY: STORAGE_KEY,
     APP_ID: APP_ID,
@@ -5252,6 +5820,8 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     ensureDay: ensureDay,
     getCounts: getCounts,
     computeDaily: computeDaily,
+    buildQueue: buildQueue,
+    upcoming: upcoming,
     pickCard: pickCard,
     startQuestion: startQuestion,
     passReview: passReview,
@@ -5290,6 +5860,10 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   var liveListFilter = 'all';
   var liveListQuery = '';
   var liveListSearchTimer = null;
+  var liveMeta = {};
+  var flagsPopupId = null;
+  var zzMetaCountCache = null;
+  var zzMetaCountRef = null;
   var lastScrolledFocusId = null;
   var currentCard = { type: 'empty', id: null };
   var lastKnownDay = M.dateKey(new Date());
@@ -5369,12 +5943,14 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   }
 
   function renderAll() {
+    zzSyncDockedAnswer();
     var daily = M.computeDaily(state, Date.now());
     renderTop(daily);
     renderDashboard(daily);
     renderStudy(daily);
     renderLiveList(daily);
     renderRail(daily);
+    renderFlagsPopup();
     saveState();
     if (!$('#view-bank').classList.contains('is-hidden')) renderBank();
   }
@@ -5382,67 +5958,122 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   function renderTop(daily) {
     $('#topToday').textContent = daily.done;
     $('#topDue').textContent = daily.dueAll.length;
+    var topLimitEl = $('#topLimit');
+    if (topLimitEl) topLimitEl.textContent = '/' + (daily.target || daily.queue.length);
+  }
+
+  function renderTodayCard(daily) {
+    var counts = zzProgressCounts(daily.today);
+    var mix = daily.mix || { news: 0, reviews: 0 };
+    var ring = $('#progressRing');
+    var dayTarget = Math.max(1, daily.target || daily.queue.length);
+    if (ring) ring.style.setProperty('--p', Math.min(100, (daily.done / dayTarget) * 100).toFixed(1));
+    var doneEl = $('#doneToday');
+    if (doneEl) doneEl.textContent = daily.done;
+    var ringLimitEl = $('#ringLimit');
+    if (ringLimitEl) ringLimitEl.textContent = 'done of ' + dayTarget;
+    var dateEl = $('#heroDate');
+    if (dateEl) dateEl.textContent = M.fmtLongDate(new Date());
+    var dueEl = $('#statDue');
+    if (dueEl) dueEl.textContent = mix.reviews;
+    var newEl = $('#statNew');
+    if (newEl) newEl.textContent = mix.news;
+    var leftEl = $('#statLeft');
+    if (leftEl) leftEl.textContent = daily.queue.length;
+
+    // One line says what is left, the next line says what each part means.
+    var revisionWord = function (n) { return n + ' revision' + (n === 1 ? '' : 's'); };
+    var newWord = function (n) { return n + ' new card' + (n === 1 ? '' : 's'); };
+    // Title = what is left. Sub = what it is made of. Nothing is printed twice.
+    var cardWord = function (n) { return n + ' card' + (n === 1 ? '' : 's'); };
+    var title, sub;
+    if (!daily.queue.length) {
+      title = 'Today is finished';
+      sub = daily.done + ' of ' + dayTarget + ' done. Tomorrow’s revisions and the next ' + M.NEW_PER_DAY + ' new cards open at midnight.';
+    } else {
+      title = cardWord(daily.queue.length) + ' left today';
+      if (mix.reviews > 0 && mix.news > 0) {
+        sub = revisionWord(mix.reviews) + ' due today from the 11× calendar + ' + newWord(mix.news) + ' from the plan (' + M.NEW_PER_DAY + ' a day).';
+      } else if (mix.reviews > 0) {
+        sub = revisionWord(mix.reviews) + ' due today from the 11× calendar. No new cards are left in today’s batch.';
+      } else {
+        sub = 'No 11× date is due today — the queue is only the ' + newWord(mix.news) + ' left in today’s plan batch.';
+      }
+    }
+    var titleEl = $('#heroTitle');
+    if (titleEl) titleEl.textContent = title;
+    var subEl = $('#heroSub');
+    if (subEl) subEl.textContent = sub;
+  }
+
+  // Practice-only board: flags written by the Practice drawer (SSC_PROGRESS).
+  function zzPracticeCounts() {
+    var c = { touched: 0, unseen: 0, flagged: 0, weak: 0, mastered: 0 };
+    for (var i = 1; i <= M.TOTAL_QUESTIONS; i++) {
+      var meta = zzMetaForId(i);
+      if (!zzHasAnyMeta(meta)) { c.unseen++; continue; }
+      c.touched++;
+      if (meta.status === 'weak') c.weak++;
+      else if (meta.status === 'mastered') c.mastered++;
+      else c.flagged++;
+    }
+    return c;
   }
 
   function renderDashboard(daily) {
     var counts = zzProgressCounts(daily.today);
-    var pct = Math.min(100, (daily.done / M.DAILY_LIMIT) * 100);
-    $('#progressRing').style.setProperty('--p', pct.toFixed(1));
-    $('#doneToday').textContent = daily.done;
-    $('#heroDate').textContent = M.fmtLongDate(new Date());
-    $('#statDue').textContent = daily.dueAll.length;
-    $('#statNew').textContent = daily.newRemaining;
-    $('#statLeft').textContent = Math.max(0, M.DAILY_LIMIT - daily.done);
-
-    var title, sub;
-    if (daily.done >= M.DAILY_LIMIT) {
-      title = 'Daily goal complete';
-      sub = 'You finished all 50 questions for today. Due reviews left over will stay queued for tomorrow.';
-    } else if (daily.dueAll.length > 0) {
-      title = daily.dueAll.length + ' review' + (daily.dueAll.length === 1 ? '' : 's') + ' first';
-      if (daily.newCapacity > 0) {
-        sub = 'Clear every due review, then ' + daily.newCapacity + ' new question' + (daily.newCapacity === 1 ? '' : 's') + ' unlock' + (daily.newCapacity === 1 ? 's' : '') + ' so today totals 50.';
-      } else {
-        sub = 'More than 50 reviews are due. Today is capped at 50 reviews with 0 new questions.';
-      }
-    } else if (daily.newRemaining > 0) {
-      title = daily.newRemaining + ' new question' + (daily.newRemaining === 1 ? '' : 's') + ' ready';
-      sub = 'No due reviews remain. Choose a fixed track for each new question to schedule it.';
-    } else if (counts.unseen === 0) {
-      title = 'No unseen questions left';
-      sub = 'Everything is scheduled or completed. Due reviews will appear here automatically.';
-    } else {
-      title = 'Nothing left in today\'s queue';
-      sub = 'No due reviews and no new questions are unlocked right now. Check the question bank for details.';
-    }
-    $('#heroTitle').textContent = title;
-    $('#heroSub').textContent = sub;
+    renderTodayCard(daily);
 
     // Overall progress = every question touched by either engine (Revision track) or Booster tag.
     // counts.* already includes both sources, so the board matches the bank row exactly.
     var studiedTotal = counts.touched;
     var unseenLeft = counts.unseen;
+    // Two independent sources share this card, so each number is counted on its own:
+    //   practice flags -> SSC_PROGRESS records written by Mock Sets / By Chapter
+    //   11x calendar   -> state.questions[].track/due/completed (this session)
+    // "studied" is their union, so the bar segments are disjoint and add up to 1,173.
+    var rev = M.getCounts(state, daily.today);
+    var practice = zzPracticeCounts();
+    var inRevision = rev.revise || 0;
+    var completed = rev.completed || 0;
+    var startedInRevision = M.TOTAL_QUESTIONS - rev.unseen;
+    var practiceOnly = Math.max(0, studiedTotal - inRevision - completed);
     $('#overallCompleted').textContent = studiedTotal.toLocaleString('en-US');
-    $('#overallDue').textContent = counts.due + ' due';
-    $('#countUnseen').textContent = unseenLeft.toLocaleString('en-US');
-    $('#countRevise').textContent = counts.revise;
-    $('#countMastered').textContent = counts.mastered;
-    $('#countGood').textContent = counts.good;
-    $('#countHard').textContent = counts.hard;
-    $('#countCompleted').textContent = counts.completed;
+    $('#overallDue').textContent = (rev.due || 0) + ' due';
+    $('#countUnseen').textContent = practice.unseen.toLocaleString('en-US');
+    $('#countRevise').textContent = inRevision;
+    $('#countMastered').textContent = practice.mastered;
+    $('#countDue').textContent = rev.due || 0;
+    $('#countFlagged').textContent = practice.flagged;
+    $('#countWeak').textContent = practice.weak;
+    $('#countCompleted').textContent = completed;
 
     var total = M.TOTAL_QUESTIONS;
     var segs = [
       ['#segUnseen', unseenLeft],
-      ['#segMastered', counts.mastered],
-      ['#segGood', counts.good],
-      ['#segHard', counts.hard],
-      ['#segCompleted', counts.completed]
+      ['#segPractice', practiceOnly],
+      ['#segRevise', inRevision],
+      ['#segCompleted', completed]
     ];
     segs.forEach(function (pair) {
       var el = $(pair[0]);
       if (el) el.style.width = ((pair[1] / total) * 100).toFixed(3) + '%';
     });
+
+    renderQuickStats(daily);
+  }
+
+  // Today = new cards (n) + old cards (n) from the 11× revision band.
+  // Tomorrow = the new-card allowance + the old cards already expected that day.
+  function renderQuickStats(daily) {
+    var host = $('#liveQuickStats');
+    if (!host) return;
+    var band = M.upcoming(state, 7, Date.now());
+    var dueTomorrow = (band.buckets && band.buckets[1]) ? band.buckets[1].count : 0;
+    var planned = M.NEW_PER_DAY;
+    host.innerHTML = '' +
+      '<div class="lqs-cell is-tomorrow"><span>Tomorrow</span><b>' + (dueTomorrow + planned) + '</b>' +
+      '<small>cards · ' + dueTomorrow + ' revision' + (dueTomorrow === 1 ? '' : 's') + ' + ' + planned + ' new</small></div>';
   }
 
   function timerMarkup() {
@@ -5478,61 +6109,28 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     var len = track.steps.length;
     var nextStep = q.step + 1;
     var nextDays = track.steps[nextStep];
-    var passSub = nextStep >= len ? 'Completes this track' : 'Next review in ' + nextDays + ' days · ' + M.fmtDate(M.addDaysKey(nextDays));
+    var nextDueKey = q.anchor ? M.addDaysKey(nextDays, q.anchor) : M.addDaysKey(nextDays);
+    var passSub = nextStep >= len ? 'Completes this track' : 'Next review in ' + nextDays + ' days · ' + M.fmtDate(nextDueKey);
     var passLabel = nextStep >= len ? 'Finish ' + track.name : 'Step ' + (nextStep + 1) + ' of ' + len;
     var zzFocus = zzDockMode && zzFocusId != null && q === state.questions[String(zzFocusId)];
     var zzFutureDue = !!(q.due && q.due > daily.today);
     var overdue = M.daysBetween(q.due, daily.today);
     var dueText = zzFutureDue ? 'Scheduled ' + M.fmtDate(q.due) : (overdue > 0 ? overdue + ' day' + (overdue === 1 ? '' : 's') + ' overdue' : 'Due today');
     var topic = q.topic ? esc(q.topic) : 'No topic yet';
-    var upgrades = [];
-    if (q.track === 'hard') upgrades = ['good', 'mastered'];
-    else if (q.track === 'good') upgrades = ['mastered'];
-    var upgradeHTML = upgrades.length ? '' +
-      '<div class="upgrade-box">' +
-        '<div class="upgrade-copy"><strong>This felt easy?</strong><span>Upgrade the track. Your current due date is kept.</span></div>' +
-        '<div class="upgrade-btns">' + upgrades.map(function (target) {
-          return '<button type="button" class="btn-upgrade" data-upgrade="' + target + '">Upgrade → ' + M.TRACKS[target].name + '</button>';
-        }).join('') + '</div>' +
-      '</div>' : '';
+    var upgradeHTML = '';
+    var openRow = '<div class="open-q-row">' +
+      '<button type="button" class="btn-open-q" data-open-question="' + id + '">Open Question #' + id + ' →</button>' +
+      '<span>Opens it in Practice on the right. Answer it there, then mark pass or fail below.</span>' +
+    '</div>';
 
     return '' +
-      '<div class="card-topline"><span class="eyebrow">' + (zzFocus ? 'Study focus' : 'Due review') + '</span><span class="mini-count">Review ' + (q.step + 1) + ' of ' + len + ' · ' + track.name + ' track</span></div>' +
-      '<div class="question-head">' +
-        '<div class="question-id">' +
-          '<div class="question-badges">' +
-            '<span class="badge ' + trackBadgeClass(q.track) + '">' + track.name + ' track</span>' +
-            '<span class="badge badge-due">' + dueText + '</span>' +
-            '<span class="badge badge-soft">Step ' + (q.step + 1) + '/' + len + '</span>' +
-            zzMainSrsBadgeHTML() +
-          '</div>' +
-          '<h2>Question #' + id + '</h2>' +
-          '<div class="question-sub">' +
-            '<span class="topic-chip">' + topic + '</span>' +
-            '<button type="button" class="text-btn" data-edit-question="' + id + '">Edit topic / note</button>' +
-          '</div>' +
-        '</div>' +
-        timerMarkup() +
-      '</div>' +
-      (q.note ? '<p class="question-note">' + esc(q.note) + '</p>' : '') +
       '<div class="due-strip">' +
         '<span class="' + (overdue > 0 ? 'is-overdue' : 'is-today') + '">● ' + dueText + '</span>' +
         '<span>Scheduled ' + M.fmtDate(q.due) + '</span>' +
         '<span>' + q.passes + ' pass' + (q.passes === 1 ? '' : 'es') + ' · ' + q.fails + ' fail' + (q.fails === 1 ? '' : 's') + '</span>' +
       '</div>' +
       stepList(q) +
-      (!zzFocus ? (
-        '<div class="start-block">' +
-          '<div class="start-block-row">' +
-            '<div class="start-block-copy">' +
-              '<span class="start-step">Step 1 · Solve first</span>' +
-              '<span class="start-step-title">Open Question #' + id + '</span>' +
-              '<span class="start-step-sub">View the question and solve it in Practice on the right before marking Pass or Fail.</span>' +
-            '</div>' +
-            '<button type="button" class="btn-solve-q" data-open-question="' + id + '">Solve Question #' + id + ' →</button>' +
-          '</div>' +
-        '</div>'
-      ) : '') +
+      openRow +
       ((!zzFocus || !zzFutureDue) ? (
       (!zzFocus ? '<div class="step2-head"><span class="step2-label">Step 2 · Mark result</span><span class="step2-hint">Did you solve Question #' + id + ' correctly?</span></div>' : '') +
       '<div class="review-actions">' +
@@ -5543,8 +6141,8 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
         '</button>' +
         '<button type="button" class="action-btn fail" data-fail="1">' +
           '<span class="action-kicker">FAIL</span>' +
-          '<strong>Reset to Hard · Step 2</strong>' +
-          '<small>Next review in 3 days · ' + M.fmtDate(M.addDaysKey(3)) + '</small>' +
+          '<strong>' + (nextStep >= len ? 'Band finished' : 'Tag Weak · keep date') + '</strong>' +
+          '<small>' + (nextStep >= len ? 'All 11 fixed dates used' : 'Next fixed review ' + M.fmtDate(nextDueKey)) + '</small>' +
         '</button>' +
       '</div>'
       ) : (
@@ -5556,95 +6154,30 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
       upgradeHTML;
   }
 
+  // A card joins the 11x calendar when it is answered in Practice, so the start
+  // screen only needs the one action: open the question.
   function newCardHTML(q, daily) {
     var id = Number(Object.keys(state.questions).find(function (key) { return state.questions[key] === q; }));
-    var trackOrder = ['revise', 'hard', 'good', 'mastered'];
-    var trackHints = {
-      revise: 'Default · full 11-round schedule',
-      hard: 'Tough / missed · frequent early reviews',
-      good: 'Solved with effort · standard spacing',
-      mastered: 'Easy / instant · light 3-round check'
-    };
-    var options = trackOrder.map(function (key) {
-      var track = M.TRACKS[key];
-      var firstDue = M.addDaysKey(track.steps[0]);
-      var chain = track.steps.map(function (d) { return '<span>' + d + 'd</span>'; }).join('<i>→</i>');
-      return '' +
-        '<button type="button" class="track-option to-' + key + '" data-start-track="' + key + '">' +
-          '<span class="track-option-top"><span class="track-name">' + track.name + '</span><span class="track-reviews">' + track.steps.length + ' reviews</span></span>' +
-          '<span class="track-hint">' + trackHints[key] + '</span>' +
-          '<span class="track-chain">' + chain + '</span>' +
-          '<span class="track-first">First review <b>' + M.fmtDate(firstDue) + '</b> · in ' + track.steps[0] + ' day' + (track.steps[0] === 1 ? '' : 's') + '</span>' +
-          '<span class="track-start">Start on ' + track.name + '</span>' +
-        '</button>';
-    }).join('');
 
-    var zzFocus = zzDockMode && zzFocusId != null && q === state.questions[String(zzFocusId)];
     return '' +
-      '<div class="card-topline"><span class="eyebrow">' + (zzFocus ? 'Study focus' : 'New question') + '</span><span class="mini-count">' + daily.newRemaining + ' new left today</span></div>' +
-      '<div class="question-head">' +
-        '<div class="question-id">' +
-          '<div class="question-badges"><span class="badge badge-new">Unseen / New</span><span class="badge badge-soft">No schedule yet</span>' + zzMainSrsBadgeHTML() + '</div>' +
-          '<h2>Question #' + id + '</h2>' +
-          '<div class="question-sub">' +
-            '<span class="topic-chip">' + (q.topic ? esc(q.topic) : 'No topic yet') + '</span>' +
-            '<button type="button" class="text-btn" data-edit-question="' + id + '">Edit topic / note</button>' +
-          '</div>' +
-        '</div>' +
-        timerMarkup() +
-      '</div>' +
-      (q.note ? '<p class="question-note">' + esc(q.note) + '</p>' : '') +
-      (!zzFocus ? (
-        '<div class="start-block">' +
-          '<div class="start-block-row">' +
-            '<div class="start-block-copy">' +
-              '<span class="start-step">Step 1 · Solve first</span>' +
-              '<span class="start-step-title">Open Question #' + id + ' in Practice</span>' +
-              '<span class="start-step-sub">Opens Question #' + id + ' side-by-side on the right so you can read and solve it before picking a track.</span>' +
-            '</div>' +
-            '<button type="button" class="btn-solve-q" data-open-question="' + id + '">Solve Question #' + id + ' →</button>' +
-          '</div>' +
-        '</div>' +
-        '<div class="step2-head"><span class="step2-label">Step 2 · Choose review track</span><span class="step2-hint">Or click a track to schedule &amp; open Question #' + id + '</span></div>'
-      ) : (
-        '<div class="start-block">' +
-          '<span class="start-step">Step 2 · Rate &amp; schedule</span>' +
-          '<span class="start-step-title">Choose a track for Question #' + id + '</span>' +
-          '<span class="start-step-sub">Solve Question #' + id + ' on the right, then click a track below to schedule its 3–11 future reviews.</span>' +
-        '</div>'
-      )) +
-      '<div class="track-options">' + options + '</div>';
+      '<div class="open-q-row">' +
+        '<button type="button" class="btn-open-q" data-open-question="' + id + '">Open Question #' + id + ' →</button>' +
+        '<span>Answer it in Practice on the right — answering starts its 11× schedule, first revision tomorrow.</span>' +
+      '</div>';
   }
 
   function emptyCardHTML(daily) {
     var counts = M.getCounts(state, daily.today);
     var next = M.nextDueDate(state);
-    if (daily.done >= M.DAILY_LIMIT) {
-      return '' +
-        '<div class="state-card">' +
-          '<div class="state-icon">✓</div>' +
-          '<p class="eyebrow">Day complete</p>' +
-          '<h2>50 / 50 questions done</h2>' +
-          '<p>You have hit today\'s hard cap. Any reviews still due remain queued for tomorrow; your progress is already saved.</p>' +
-          '<div class="state-stats">' +
-            '<div><b>' + daily.reviewed.size + '</b><span>reviews</span></div>' +
-            '<div><b>' + daily.started.size + '</b><span>new starts</span></div>' +
-            '<div><b>' + daily.dueAll.length + '</b><span>due remaining</span></div>' +
-          '</div>' +
-          '<div class="state-actions"><button type="button" class="btn btn-primary" data-view-jump="bank">Open question bank</button></div>' +
-          (next ? '<div class="state-next">Next scheduled review: <b>' + M.fmtDate(next) + '</b></div>' : '') +
-        '</div>';
-    }
-
     var message;
     if (counts.unseen === 0 && daily.dueAll.length === 0) {
       message = 'All 1,173 questions are now scheduled or completed. Nothing is due right now.';
-    } else if (counts.unseen > 0 && daily.newCapacity === 0) {
-      message = 'New questions are locked because more than 50 reviews were due today. Reviews get priority.';
     } else if (daily.dueAll.length > 0) {
-      message = 'Due reviews are waiting, but today\'s 50-question cap has already been reached.';
+      message = 'Due revisions are waiting — reopen the queue to reload the 11× band.';
+    } else if (counts.unseen > 0 && daily.newRemaining <= 0) {
+      message = 'The new-card plan for today is complete. The next batch unlocks tomorrow.';
     } else {
-      message = 'No due reviews and no new questions are available in today\'s queue.';
+      message = 'No due reviews and no new questions are available in today’s queue.';
     }
 
     return '' +
@@ -5654,9 +6187,6 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
         '<h2>Nothing due right now</h2>' +
         '<p>' + message + '</p>' +
         (next ? '<div class="state-next">Next scheduled review: <b>' + M.fmtDate(next) + '</b></div>' : '') +
-        '<div class="state-actions">' +
-          '<button type="button" class="btn btn-primary" data-view-jump="bank">Browse all questions</button>' +
-        '</div>' +
       '</div>';
   }
 
@@ -5736,9 +6266,74 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     return true;
   }
 
+  function zzMetaGroups() {
+    return [
+      { key: 'status', label: 'Status', values: [['weak', 'Weak', '#ef4444'], ['learning', 'Learning', '#94a3b8'], ['mastered', 'Mastered', '#22c55e']] },
+      { key: 'diff', label: 'Diff', values: [['easy', 'Easy', '#22c55e'], ['good', 'Good', '#eab308'], ['hard', 'Hard', '#ef4444']] },
+      { key: 'srsLastGrade', label: 'Last SRS', values: [['none', 'Not rated', '#94a3b8'], ['again', 'Again', '#f87171'], ['hard', 'Hard', '#fb923c'], ['good', 'Good', '#4ade80'], ['easy', 'Easy', '#60a5fa']] },
+      { key: 'prio', label: 'Prio', values: [['high', 'High', '#ef4444'], ['med', 'Med', '#eab308'], ['low', 'Low', '#22c55e']] },
+      { key: 'flag', label: 'Flag', values: [['doubt', 'Doubt', '#7c3aed'], ['bookmark', 'Bookmark', '#f59e0b'], ['due', 'Due', '#fb7185']] },
+      { key: 'autoTag', label: 'Auto', values: [['right', 'Right', '#22c55e'], ['wrong', 'Wrong', '#ef4444'], ['skipped', 'Skipped', '#94a3b8']] },
+      { key: 'paceTag', label: 'Pace', values: [['slow', '&gt;60s', '#f97316'], ['fast', '&lt;60s', '#0ea5e9']] }
+    ];
+  }
+
+  function zzMetaCounts() {
+    var progress = window.SSC_PROGRESS;
+    if (zzMetaCountCache && zzMetaCountRef === progress) return zzMetaCountCache;
+    var groups = zzMetaGroups();
+    var counts = {};
+    for (var id = 1; id <= M.TOTAL_QUESTIONS; id++) {
+      var meta = zzMetaForId(id);
+      var blank = !zzHasAnyMeta(meta);
+      for (var g = 0; g < groups.length; g++) {
+        var group = groups[g];
+        for (var v = 0; v < group.values.length; v++) {
+          if (blank && group.key !== 'srsLastGrade') continue;
+          if (zzMetaHas(meta, group.key, group.values[v][0])) {
+            var ck = group.key + ':' + group.values[v][0];
+            counts[ck] = (counts[ck] || 0) + 1;
+          }
+        }
+      }
+    }
+    zzMetaCountRef = progress;
+    zzMetaCountCache = counts;
+    return counts;
+  }
+
+  function zzMetaLabel(key) {
+    var labels = { status: 'Status', diff: 'Diff', srsLastGrade: 'Last SRS', prio: 'Prio', flag: 'Flag', autoTag: 'Auto', paceTag: 'Pace' };
+    return labels[key] || key;
+  }
+
   function zzMainMeta() {
     var progress = window.SSC_PROGRESS;
     return (zzDockMode && zzDockKey && progress) ? (progress[zzDockKey] || null) : null;
+  }
+
+  // The drawer on the right and this panel describe the same card. When that card
+  // is answered in Practice, apply the matching 11x step once, so Today, the ring
+  // and the list move without a second click here.
+  var zzSyncedAttempt = {};
+  function zzSyncDockedAnswer() {
+    if (!zzDockMode || !zzDockKey) return false;
+    var id = zzFocusId != null ? Number(zzFocusId) : zzFixedIdForKey(zzDockKey);
+    var q = id ? state.questions[String(id)] : null;
+    if (!q || q.completed) return false;
+    var meta = zzMainMeta();
+    var stamp = meta ? (Number(meta.lastAttemptedAt) || 0) : 0;
+    if (!stamp || zzSyncedAttempt[id] === stamp) return false;
+    var today = M.dateKey(new Date());
+    if (M.dateKey(new Date(stamp)) !== today) return false;
+    // Only a real answer counts; skip / untouched stays on the start card.
+    if (meta.autoTag !== 'right' && meta.autoTag !== 'wrong') return false;
+    zzSyncedAttempt[id] = stamp;
+    if (q.due && q.due <= today) {
+      return (meta.autoTag === 'wrong' ? M.failReview(state, id) : M.passReview(state, id)).ok;
+    }
+    if (!q.track) return M.startQuestion(state, id, 'revise').ok;
+    return false;
   }
 
   function zzMainSrsBadgeHTML() {
@@ -5763,13 +6358,14 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     }
     if (!zzKey) return;
     try {
-      window.dispatchEvent(new CustomEvent('zz:fixed-decision', { detail: { key: zzKey, result: result } }));
+      var doneQ = questionId != null ? state.questions[String(questionId)] : null;
+      window.dispatchEvent(new CustomEvent('zz:fixed-decision', { detail: { key: zzKey, result: result, completed: !!(doneQ && doneQ.completed) } }));
     } catch (err) {}
   }
 
   function focusCompletedHTML(q) {
     var id = Number(Object.keys(state.questions).find(function (key) { return state.questions[key] === q; }));
-    var track = M.TRACKS[q.track] || M.TRACKS.hard;
+    var track = M.TRACKS[q.track] || M.TRACKS.revise;
     return '' +
       '<div class="card-topline"><span class="eyebrow">Study focus</span><span class="mini-count">Completed in fixed SRS</span></div>' +
       '<div class="question-head"><div class="question-id">' +
@@ -5877,9 +6473,9 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
         '<p class="rail-note">' + (daily.dueAll.length ? 'Due reviews always come before new questions.' : (daily.newRemaining ? daily.newRemaining + ' new questions are unlocked.' : (nextDue ? 'Next review ' + M.fmtDate(nextDue) + '.' : 'Queue is clear.'))) + '</p>' +
       '</div>' +
       '<div class="rail-block">' +
-        '<div class="rail-head"><h3>Fixed tracks</h3><span class="rail-pill">no SM-2</span></div>' +
+        '<div class="rail-head"><h3>11× schedule</h3><span class="rail-pill">no SM-2</span></div>' +
         '<div class="track-table">' + trackRows + '</div>' +
-        '<p class="rail-note">Pass → next fixed step. Fail → Hard track, Step 2, 3 days from today.</p>' +
+        '<p class="rail-note">Pass or fail, the date is used and dates never move. A failed card is tagged Weak; its next date stays anchor + offset.</p>' +
       '</div>';
   }
 
@@ -5931,13 +6527,27 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     return set;
   }
 
+  function liveTileFor(q, meta, today) {
+    if (!q) return { cls: 'tile-unseen', mark: '', markCls: '' };
+    if (q.completed) return { cls: 'tile-completed', mark: '✓', markCls: 'is-pass' };
+    if (meta && meta.status === 'mastered') return { cls: 'tile-mastered', mark: '✓', markCls: 'is-pass' };
+    if (meta && (meta.status === 'weak' || meta.autoTag === 'wrong')) return { cls: 'tile-weak', mark: '✕', markCls: 'is-fail' };
+    if (meta && meta.autoTag === 'skipped') return { cls: 'tile-skip', mark: '–', markCls: 'is-skip' };
+    if (meta && meta.diff === 'good') return { cls: 'tile-good', mark: '✓', markCls: 'is-pass' };
+    if (meta && meta.diff === 'hard') return { cls: 'tile-hard', mark: '✓', markCls: 'is-pass' };
+    if (q.track) return { cls: 'tile-revise', mark: '✓', markCls: 'is-pass' };
+    if (meta && meta.autoTag === 'right') return { cls: 'tile-good', mark: '✓', markCls: 'is-pass' };
+    return { cls: 'tile-unseen', mark: '', markCls: '' };
+  }
+
   function liveStatusFor(q, meta, b, today) {
     if (q.completed) return { label: 'Completed', cls: 'chip-completed', done: true, mark: '✓', markCls: 'is-pass' };
     if (q.track) {
       var track = M.TRACKS[q.track];
       var mark = meta && meta.autoTag === 'wrong' ? '✗' : '✓';
       var markCls = meta && meta.autoTag === 'wrong' ? 'is-fail' : 'is-pass';
-      if (q.due && q.due <= today) return { label: track.name + ' · due', cls: 'chip-due', done: true, mark: mark, markCls: markCls };
+      if (!q.due) return { label: track.name + ' · dates used', cls: 'chip-hard', done: true, mark: mark, markCls: markCls };
+      if (q.due <= today) return { label: track.name + ' · due', cls: 'chip-due', done: true, mark: mark, markCls: markCls };
       return { label: track.name + ' · ' + M.fmtDate(q.due, false), cls: 'chip-' + q.track, done: true, mark: mark, markCls: markCls };
     }
     if (meta && meta.status === 'mastered') return { label: 'Mastered', cls: 'chip-mastered', done: true, mark: '✓', markCls: 'is-pass' };
@@ -5948,50 +6558,72 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     return { label: 'Not done', cls: 'chip-unseen', done: false, mark: '', markCls: '' };
   }
 
-  function renderLiveList(daily) {
-    var grid = $('#liveListGrid');
-    var filterRow = $('#liveFilterRow');
-    var countsEl = $('#liveListCounts');
-    if (!grid || !filterRow) return;
+  function liveTimerMarkup() {
+    var pct = Math.max(0, Math.min(100, (timer.remaining / timer.total) * 100));
+    return '' +
+      '<div class="timer" data-live-timer>' +
+        '<div class="timer-meta"><span>3-min pace</span><span class="live-timer-state running" data-lt="state">' + (timer.remaining <= 0 ? 'Time up' : (timer.running ? 'Running' : 'Paused')) + '</span></div>' +
+        '<div class="timer-row">' +
+          '<span class="timer-clock" data-lt="clock">' + formatClock(timer.remaining) + '</span>' +
+          '<span class="timer-controls">' +
+            '<button type="button" class="timer-btn" data-timer="toggle">' + (timer.running ? 'Pause' : (timer.remaining <= 0 ? 'Restart' : 'Resume')) + '</button>' +
+            '<button type="button" class="timer-btn" data-timer="reset" title="Reset to 3:00" aria-label="Reset timer">↺</button>' +
+          '</span>' +
+        '</div>' +
+        '<div class="timer-track"><span class="timer-fill" data-lt="fill" style="width:' + pct + '%"></span></div>' +
+      '</div>';
+  }
 
-    daily = daily || M.computeDaily(state, Date.now());
-    var today = daily.today;
-    var counts = zzProgressCounts(today);
-    var todayIds = buildTodaySet(daily);
-    var activeId = (zzDockMode && zzFocusId != null)
-      ? Number(zzFocusId)
-      : (currentCard && currentCard.id ? Number(currentCard.id) : null);
+  function liveCurrentHTML() {
+    var id = (currentCard && currentCard.id) ? Number(currentCard.id) : null;
+    if (id == null) return '';
+    var q = state.questions[String(id)];
+    if (!q) return '';
+    var entry = zzBankEntryForId(id);
+    var meta = zzMetaForId(id) || {};
+    var chapter = (entry && entry.chapterName) || q.topic || '';
+    var track = q.track ? M.TRACKS[q.track] : null;
+    var hasSchedule = !!(track && !q.completed);
+    var badges = [];
+    if (q.completed) badges.push('<span class="badge badge-mastered">Completed</span>');
+    else if (track) badges.push('<span class="badge ' + trackBadgeClass(q.track) + '">' + esc(track.name) + ' track</span>');
+    else badges.push('<span class="badge badge-new">Unseen / New</span>');
+    badges.push('<span class="badge badge-soft">' + (hasSchedule ? ('Step ' + (q.step + 1) + '/' + track.steps.length) : 'No schedule yet') + '</span>');
+    if (meta.status === 'mastered' && !q.completed) badges.push('<span class="badge badge-mastered">Mastered</span>');
+    if (q.due && !q.completed && q.due <= M.dateKey(new Date())) badges.push('<span class="badge badge-due">Due today</span>');
 
-    if (countsEl) {
-      countsEl.innerHTML =
-        '<span class="llc-done"><b>' + counts.touched.toLocaleString('en-US') + '</b> did</span> · ' +
-        '<span class="llc-left"><b>' + counts.unseen.toLocaleString('en-US') + '</b> not done</span> · ' +
-        '<span class="llc-today"><b>' + daily.done + '</b>/' + M.DAILY_LIMIT + ' today</span>';
-    }
+    return '' +
+      '<div class="lc-badges">' + badges.join('') + '</div>' +
+      '<div class="lc-main">' +
+        '<div class="lc-id">' +
+          '<h3>Question #' + id + '</h3>' +
+          '<div class="lc-sub">' +
+            '<span class="topic-chip">' + esc(chapter || 'No topic yet') + '</span>' +
+            '<button type="button" class="text-btn" data-edit-question="' + id + '">Edit topic / note</button>' +
+          '</div>' +
+        '</div>' +
+        liveTimerMarkup() +
+      '</div>';
+  }
 
-    var filters = [
-      { key: 'all', label: 'All', count: M.TOTAL_QUESTIONS },
-      { key: 'today', label: 'Today', count: todayIds.size },
-      { key: 'done', label: 'Did', count: counts.touched },
-      { key: 'not_done', label: 'Not done', count: counts.unseen },
-      { key: 'due', label: 'Due', count: counts.due }
-    ];
-    filterRow.innerHTML = filters.map(function (f) {
-      return '<button type="button" class="filter-pill' + (liveListFilter === f.key ? ' is-active' : '') + '" data-live-filter="' + f.key + '">' + f.label + ' <b>' + f.count.toLocaleString('en-US') + '</b></button>';
-    }).join('');
-
+  // One source of truth for "what is selected in the All questions list": the grid
+  // rendering and the Next/Prev takeover both read this order.
+  function zzFilteredIds(today, todayIds) {
+    today = today || M.dateKey(new Date());
+    todayIds = todayIds || buildTodaySet(M.computeDaily(state, Date.now()));
     var query = liveListQuery.trim().toLowerCase();
     var numeric = query.replace(/[^0-9]/g, '');
-    var matches = [];
+    var ids = [];
     for (var id = 1; id <= M.TOTAL_QUESTIONS; id++) {
       var q = state.questions[String(id)];
       if (!q) continue;
       var b = zzProgressBucket(id, today);
       if (liveListFilter === 'today' && !todayIds.has(id)) continue;
+      if (liveListFilter === 'old' && !(q.track && !q.completed)) continue;
       if (liveListFilter === 'done' && !b.touched) continue;
       if (liveListFilter === 'not_done' && b.touched) continue;
       if (liveListFilter === 'due' && !b.due) continue;
-
+      if (!zzMetaMatch(zzMetaForId(id), liveMeta)) continue;
       if (query) {
         var keyText = zzBankKeyForId(id) || '';
         var entry = zzBankEntryForId(id);
@@ -6000,8 +6632,94 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
         var idMatch = numeric ? idText.indexOf(numeric) !== -1 : idText.indexOf(query) !== -1;
         if (!idMatch && haystack.indexOf(query) === -1) continue;
       }
-      matches.push(id);
+      ids.push(id);
     }
+    return ids;
+  }
+
+  function zzNextFilteredId(direction) {
+    var ids = zzFilteredIds();
+    if (!ids.length) return null;
+    var current = zzFocusId != null ? Number(zzFocusId) : -1;
+    var at = ids.indexOf(current);
+    var step = direction < 0 ? -1 : 1;
+    var next = at === -1 ? ids[0] : ids[(at + step + ids.length) % ids.length];
+    return next === current ? null : next;
+  }
+
+  // Handed to the Practice drawer (zzStepQuestion): while this panel is docked and a
+  // list filter / search is active, Next, Prev and auto-next walk that selection.
+  window.zzStepOverride = function (direction) {
+    if (!zzDockMode || !isStudyOpen()) return null;
+    if (liveListFilter === 'all' && !liveListQuery.trim() && !Object.keys(liveMeta).length) return null;
+    var id = zzNextFilteredId(Number(direction) < 0 ? -1 : 1);
+    var key = id == null ? null : zzBankKeyForId(id);
+    var m = key ? /^M(\d+)-Q(\d+)$/i.exec(key) : null;
+    return m ? { mockNum: Number(m[1]), qNum: Number(m[2]) } : null;
+  };
+
+  function renderLiveList(daily) {
+    var grid = $('#liveListGrid');
+    var filterRow = $('#liveFilterRow');
+    var countsEl = $('#liveListCounts');
+    if (!grid || !filterRow) return;
+
+    daily = daily || M.computeDaily(state, Date.now());
+    var currentHost = $('#liveCurrent');
+    if (currentHost) currentHost.innerHTML = liveCurrentHTML();
+    var today = daily.today;
+    var counts = zzProgressCounts(today);
+    var todayIds = buildTodaySet(daily);
+    var activeId = flagsPopupId != null
+      ? Number(flagsPopupId)
+      : ((zzDockMode && zzFocusId != null)
+        ? Number(zzFocusId)
+        : (currentCard && currentCard.id ? Number(currentCard.id) : null));
+    var oldCount = 0;
+    for (var oi = 1; oi <= M.TOTAL_QUESTIONS; oi++) {
+      var oq = state.questions[String(oi)];
+      if (oq && oq.track && !oq.completed) oldCount++;
+    }
+
+    if (countsEl) {
+      countsEl.innerHTML =
+        '<span class="llc-done"><b>' + counts.touched.toLocaleString('en-US') + '</b> studied</span> · ' +
+        '<span class="llc-left"><b>' + counts.unseen.toLocaleString('en-US') + '</b> untouched</span> · ' +
+        '<span class="llc-today"><b>' + daily.done + '</b>/' + (daily.target || M.DAILY_LIMIT) + ' today</span>';
+    }
+
+    var filters = [
+      { key: 'all', label: 'All', count: M.TOTAL_QUESTIONS },
+      { key: 'today', label: 'Today', count: todayIds.size },
+      { key: 'old', label: '11×', count: oldCount },
+      { key: 'not_done', label: 'Unseen', count: counts.unseen },
+      { key: 'due', label: 'Due', count: counts.due }
+    ];
+    var activeMetaCount = Object.keys(liveMeta).length;
+    filterRow.innerHTML = filters.map(function (f) {
+      return '<button type="button" class="filter-pill' + (liveListFilter === f.key ? ' is-active' : '') + '" data-live-filter="' + f.key + '">' + f.label + ' <b>' + f.count.toLocaleString('en-US') + '</b></button>';
+    }).join('') +
+      '<span class="filter-pill live-all-filters is-active" aria-hidden="true">⚙ All filters' + (activeMetaCount ? ' <b>' + activeMetaCount + '</b>' : '') + '</span>';
+
+    var liveMetaRow = $('#liveMetaFilterRow');
+    if (liveMetaRow) {
+      var liveCounts = zzMetaCounts();
+      var liveHTML = [];
+      zzMetaGroups().forEach(function (group) {
+        var chips = group.values.map(function (v) {
+          var ck = group.key + ':' + v[0];
+          var on = liveMeta[group.key] === v[0];
+          return '<button type="button" title="' + (on ? 'Click again to deselect' : 'Click to filter') + '" class="filter-pill meta-pill' + (on ? ' is-active' : '') + '" data-live-meta="' + ck + '"><span class="fdot" style="background:' + v[2] + '"></span>' + v[1] + ' <b>' + (liveCounts[ck] || 0).toLocaleString('en-US') + '</b></button>';
+        }).join('');
+        liveHTML.push('<div class="filter-group"><span class="filter-group-label">' + group.label + '</span><div class="filter-group-values">' + chips + '</div></div>');
+      });
+      if (activeMetaCount) {
+        liveHTML.push('<button type="button" class="filter-pill meta-pill meta-clear meta-clear-all" data-live-meta-clear="1">✕ clear all</button>');
+      }
+      liveMetaRow.innerHTML = liveHTML.join('');
+    }
+
+    var matches = zzFilteredIds(today, todayIds);
 
     var emptyEl = $('#liveListEmpty');
     if (emptyEl) emptyEl.classList.toggle('is-hidden', matches.length > 0);
@@ -6018,15 +6736,16 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
       var topicLabel = qq.topic || (entry && entry.chapterName) || '';
       var isCurrent = activeId === qid;
       var title = 'Question #' + qid + (bankKey ? ' · ' + bankKey : '') + ' · ' + st.label + (topicLabel ? ' · ' + topicLabel : '');
+      var tile = liveTileFor(qq, meta, today);
       var nowHTML = isCurrent ? '<span class="qc-now">NOW</span>' : '';
-      var markHTML = st.mark ? '<span class="qc-mark ' + st.markCls + '">' + st.mark + '</span>' : '';
-      var subText = topicLabel || bankKey || '';
+      var markHTML = tile.mark ? '<span class="qc-mark ' + tile.markCls + '">' + tile.mark + '</span>' : '';
+      var chapter = (entry && entry.chapterName) || qq.topic || '';
 
       html.push(
-        '<button type="button" class="q-chip ' + st.cls + (st.done ? ' is-done' : '') + (isCurrent ? ' is-current' : '') + '" data-question-id="' + qid + '" title="' + esc(title) + '">' +
-          '<span class="qc-top"><span class="qc-num">#' + qid + '</span><span class="qc-right">' + nowHTML + markHTML + '<span class="qc-dot"></span></span></span>' +
+        '<button type="button" class="q-chip qc-tile ' + st.cls + ' ' + tile.cls + (st.done ? ' is-done' : '') + (isCurrent ? ' is-current' : '') + '" data-question-id="' + qid + '" title="' + esc(title) + '">' +
+          '<span class="qc-top"><span class="qc-num">Q' + qid + '</span><span class="qc-right">' + nowHTML + markHTML + '</span></span>' +
           '<span class="qc-meta">' + esc(st.label) + '</span>' +
-          (subText ? '<span class="qc-topic">' + esc(subText) + '</span>' : '') +
+          '<span class="qc-chapter">' + esc(chapter || 'No chapter') + '</span>' +
         '</button>'
       );
     }
@@ -6064,29 +6783,8 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
       return '<button type="button" class="filter-pill' + (bankFilter === f.key ? ' is-active' : '') + '" data-filter="' + f.key + '">' + f.label + ' <b>' + f.count + '</b></button>';
     }).join('');
 
-    var metaGroups = [
-      { key: 'status', label: 'Status', values: [['weak', 'Weak', '#ef4444'], ['learning', 'Learning', '#94a3b8'], ['mastered', 'Mastered', '#22c55e']] },
-      { key: 'diff', label: 'Diff', values: [['easy', 'Easy', '#22c55e'], ['good', 'Good', '#eab308'], ['hard', 'Hard', '#ef4444']] },
-      { key: 'srsLastGrade', label: 'Last SRS', values: [['none', 'Not rated', '#94a3b8'], ['again', 'Again', '#f87171'], ['hard', 'Hard', '#fb923c'], ['good', 'Good', '#4ade80'], ['easy', 'Easy', '#60a5fa']] },
-      { key: 'prio', label: 'Prio', values: [['high', 'High', '#ef4444'], ['med', 'Med', '#eab308'], ['low', 'Low', '#22c55e']] },
-      { key: 'flag', label: 'Flag', values: [['doubt', 'Doubt', '#7c3aed'], ['bookmark', 'Bookmark', '#f59e0b'], ['due', 'Due', '#fb7185']] },
-      { key: 'autoTag', label: 'Auto', values: [['right', 'Right', '#22c55e'], ['wrong', 'Wrong', '#ef4444'], ['skipped', 'Skipped', '#94a3b8']] },
-      { key: 'paceTag', label: 'Pace', values: [['slow', '&gt;60s', '#f97316'], ['fast', '&lt;60s', '#0ea5e9']] }
-    ];
-    var metaCounts = {};
-    for (var mid = 1; mid <= M.TOTAL_QUESTIONS; mid++) {
-      var metaForId = zzMetaForId(mid);
-      var blankMeta = !zzHasAnyMeta(metaForId);
-      metaGroups.forEach(function (group) {
-        group.values.forEach(function (v) {
-          if (blankMeta && group.key !== 'srsLastGrade') return;
-          if (zzMetaHas(metaForId, group.key, v[0])) {
-            var ck = group.key + ':' + v[0];
-            metaCounts[ck] = (metaCounts[ck] || 0) + 1;
-          }
-        });
-      });
-    }
+    var metaGroups = zzMetaGroups();
+    var metaCounts = zzMetaCounts();
     var metaHTML = [];
     metaGroups.forEach(function (group) {
       var groupChips = [];
@@ -6150,6 +6848,96 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     $('#bankGrid').innerHTML = html.join('');
   }
 
+  function flagsPopupHTML(id) {
+    var q = state.questions[String(id)] || M.defaultQuestion();
+    var meta = zzMetaForId(id) || {};
+    var entry = zzBankEntryForId(id);
+    var chapter = (entry && entry.chapterName) || q.topic || 'Unassigned chapter';
+    var track = q.track ? M.TRACKS[q.track] : null;
+    var statusLabel = meta.status || (q.completed ? 'completed' : (track ? track.name : 'unseen'));
+
+    var head = '' +
+      '<div class="flags-srs">' +
+        '<div><span>Status</span><b>' + esc(statusLabel) + '</b></div>' +
+        '<div><span>Last SRS</span><b>' + esc(meta.srsLastGrade || 'Not rated') + '</b></div>' +
+        '<div><span>Interval</span><b>' + (Number(meta.srsIntervalDays) > 0 ? Number(meta.srsIntervalDays) + 'd' : '—') + '</b></div>' +
+        '<div><span>Next review</span><b>' + (q.due ? esc(M.fmtDate(q.due)) : '—') + '</b></div>' +
+      '</div>' +
+      '<div class="flags-row"><span class="flags-row-label">Chapter</span><div class="flags-vals"><span class="flags-val is-on">' + esc(chapter) + '</span></div></div>';
+
+    var activeField = null;
+    var liveKeys = Object.keys(liveMeta);
+    if (liveKeys.length) activeField = liveKeys[0];
+    else {
+      var bankKeys = Object.keys(bankMeta);
+      if (bankKeys.length) activeField = bankKeys[0];
+    }
+
+    var groups = zzMetaGroups();
+    if (activeField) {
+      groups = groups.slice().sort(function (a, b) {
+        if (a.key === activeField) return -1;
+        if (b.key === activeField) return 1;
+        return 0;
+      });
+    }
+
+    var rows = groups.map(function (group) {
+      var isFilter = group.key === activeField;
+      var vals = group.values.map(function (v) {
+        var on = zzMetaHas(meta, group.key, v[0]);
+        return '<span class="flags-val' + (on ? ' is-on' : '') + '">' + v[1] + '</span>';
+      }).join('');
+      return '<div class="flags-row' + (isFilter ? ' is-filter' : '') + '">' +
+        '<span class="flags-row-label">' + group.label + (isFilter ? ' · filter' : '') + '</span>' +
+        '<div class="flags-vals">' + vals + '</div>' +
+      '</div>';
+    }).join('');
+
+    var note = activeField
+      ? '“' + esc(zzMetaLabel(activeField)) + '” is the active filter, so that group is shown first.'
+      : 'Flags are read-only here. Changes made in the Practice drawer stream into this card.';
+    return head + rows + '<p class="flags-empty">' + note + '</p>';
+  }
+
+  function renderFlagsPopup() {
+    if (flagsPopupId == null) return;
+    var id = Number(flagsPopupId);
+    var q = state.questions[String(id)];
+    if (!q) { closeFlagsPopup(); return; }
+    var entry = zzBankEntryForId(id);
+    var key = zzBankKeyForId(id);
+    var chapter = (entry && entry.chapterName) || q.topic || '';
+    var track = q.track ? M.TRACKS[q.track] : null;
+    var parts = [];
+    if (key) parts.push(key);
+    if (chapter) parts.push(chapter);
+    parts.push(track ? (track.name + ' · step ' + (q.completed ? track.steps.length : q.step + 1) + ' / ' + track.steps.length) : 'Not scheduled');
+    $('#flagsPopTitle').textContent = 'Question #' + id;
+    $('#flagsPopSub').textContent = parts.join(' · ');
+    $('#flagsPopBody').innerHTML = flagsPopupHTML(id);
+  }
+
+  function openFlagsPopup(id) {
+    var popupQid = Number(id);
+    if (!state.questions[String(popupQid)]) return;
+    flagsPopupId = popupQid;
+    renderFlagsPopup();
+    var pop = $('#flagsPop');
+    if (pop) pop.classList.remove('is-hidden');
+    var close = $('#flagsPopClose');
+    if (close) close.focus();
+    renderLiveList();
+  }
+
+  function closeFlagsPopup() {
+    if (flagsPopupId == null) return;
+    flagsPopupId = null;
+    var pop = $('#flagsPop');
+    if (pop) pop.classList.add('is-hidden');
+    renderLiveList();
+  }
+
   function formatClock(seconds) {
     var s = Math.max(0, Math.ceil(seconds));
     return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0');
@@ -6188,6 +6976,21 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
       stateLabel.classList.toggle('running', timer.running && timer.remaining > 0);
     }
     if (toggle) toggle.textContent = timer.running ? 'Pause' : (timer.remaining <= 0 ? 'Restart' : 'Resume');
+
+    var liveWrap = $('#liveCurrent');
+    if (liveWrap) {
+      var liveClock = liveWrap.querySelector('[data-lt="clock"]');
+      if (liveClock) liveClock.textContent = formatClock(timer.remaining);
+      var liveFill = liveWrap.querySelector('[data-lt="fill"]');
+      if (liveFill) liveFill.style.width = Math.max(0, Math.min(100, (timer.remaining / timer.total) * 100)) + '%';
+      var liveState = liveWrap.querySelector('[data-lt="state"]');
+      if (liveState) {
+        liveState.textContent = timer.remaining <= 0 ? 'Time up' : (timer.running ? 'Running' : 'Paused');
+        liveState.classList.toggle('running', timer.running && timer.remaining > 0);
+      }
+      var liveToggle = liveWrap.querySelector('[data-timer="toggle"]');
+      if (liveToggle) liveToggle.textContent = timer.running ? 'Pause' : (timer.remaining <= 0 ? 'Restart' : 'Resume');
+    }
   }
 
   function tickTimer() {
@@ -6280,15 +7083,6 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
       return;
     }
 
-    var track = button.getAttribute('data-start-track');
-    if (track) {
-      var startedId = currentCard.id;
-      var wasDocked = zzDockMode;
-      var startResult = M.startQuestion(state, startedId, track);
-      finishAction(startResult);
-      if (startResult.ok && !wasDocked) openQuestionInPractice(startedId);
-      return;
-    }
     if (button.hasAttribute('data-pass')) {
       var passId = currentCard.id;
       var passResult = M.passReview(state, passId);
@@ -6395,6 +7189,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     });
     $('#view-study').classList.toggle('is-hidden', currentView !== 'study');
     $('#view-bank').classList.toggle('is-hidden', currentView !== 'bank');
+    closeFlagsPopup();
     if (currentView === 'bank') renderBank();
   }
 
@@ -6430,6 +7225,8 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     });
 
     $('#studyPanel').addEventListener('click', handleStudyClick);
+    var liveCurrentHost = $('#liveCurrent');
+    if (liveCurrentHost) liveCurrentHost.addEventListener('click', handleStudyClick);
 
     var liveSearch = $('#liveListSearch');
     if (liveSearch) {
@@ -6453,12 +7250,57 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
       });
     }
 
+    var liveMetaRow = $('#liveMetaFilterRow');
+    if (liveMetaRow) {
+      liveMetaRow.addEventListener('click', function (event) {
+        if (event.target.closest('[data-live-meta-clear]')) {
+          liveMeta = {};
+          renderLiveList();
+          return;
+        }
+        var btn = event.target.closest('[data-live-meta]');
+        if (!btn) return;
+        var parts = btn.getAttribute('data-live-meta').split(':');
+        var field = parts[0], value = parts.slice(1).join(':');
+        if (liveMeta[field] === value) delete liveMeta[field];
+        else liveMeta[field] = value;
+        renderLiveList();
+      });
+    }
+
     var liveListGrid = $('#liveListGrid');
     if (liveListGrid) {
       liveListGrid.addEventListener('click', function (event) {
         var btn = event.target.closest('[data-question-id]');
         if (!btn) return;
-        openQuestionInPractice(Number(btn.getAttribute('data-question-id')));
+        var tileId = Number(btn.getAttribute('data-question-id'));
+        var tileKey = zzBankKeyForId(tileId);
+        if (tileKey && window.innerWidth > 900 && typeof window.zzOpenQuestionByKey === 'function') {
+          openDockedStudy(tileKey);
+          document.body.classList.add('zz-srs-bank-open');
+          window.zzOpenQuestionByKey(tileKey);
+          return;
+        }
+        openFlagsPopup(tileId);
+      });
+    }
+
+    var flagsPop = $('#flagsPop');
+    if (flagsPop) {
+      flagsPop.addEventListener('click', function (event) {
+        if (event.target === flagsPop) { closeFlagsPopup(); return; }
+        if (event.target.closest('#flagsPopClose')) { closeFlagsPopup(); return; }
+        if (event.target.closest('#flagsPopDetails')) {
+          var detailId = flagsPopupId;
+          closeFlagsPopup();
+          if (detailId != null) openQuestionModal(Number(detailId));
+          return;
+        }
+        if (event.target.closest('#flagsPopSolve')) {
+          var solveId = flagsPopupId;
+          closeFlagsPopup();
+          if (solveId != null) openQuestionInPractice(Number(solveId));
+        }
       });
     }
 
@@ -6524,7 +7366,8 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     SHADOW.addEventListener('keydown', function (event) {
       event.stopPropagation();
       if (event.key !== 'Escape') return;
-      if (!$('#modal').classList.contains('is-hidden')) closeModal();
+      if (flagsPopupId != null) closeFlagsPopup();
+      else if (!$('#modal').classList.contains('is-hidden')) closeModal();
       else closeStudy();
     });
     SHADOW.addEventListener('keyup', function (event) { event.stopPropagation(); });
@@ -6544,6 +7387,13 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     document.head.appendChild(style);
   }
 
+  function syncOverlayTop() {
+    if (OVERLAY.classList.contains('zz-docked-left')) { OVERLAY.style.top = ''; return; }
+    var hdr = document.querySelector('.top-header');
+    var h = hdr ? Math.round(hdr.getBoundingClientRect().height) : 0;
+    OVERLAY.style.top = h + 'px';
+  }
+
   function openStudy(view) {
     if (isStudyOpen()) return;
     previousBodyOverflow = document.body.style.overflow;
@@ -6551,17 +7401,24 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     HOST.setAttribute('data-open', '');
     OVERLAY.hidden = false;
     OVERLAY.scrollTop = 0;
+    document.body.classList.add('zz-srs-open');
+    syncOverlayTop();
     requestAnimationFrame(function () {
       OVERLAY.style.width = document.documentElement.clientWidth + 'px';
+      syncOverlayTop();
     });
     timer.card = null;
     renderAll();
     switchView(view === 'bank' ? 'bank' : 'study');
+    if (view !== 'bank' && typeof window.zzPlanMount === 'function') {
+      try { window.zzPlanMount(); } catch (e) {}
+    }
     var back = $('#btnBackToPractice');
     if (back) back.focus();
   }
 
   function closeStudy() {
+    closeFlagsPopup();
     closeModal();
     document.body.classList.remove('zz-srs-bank-open');
     timer.running = false;
@@ -6569,6 +7426,8 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     HOST.removeAttribute('data-open');
     OVERLAY.hidden = true;
     OVERLAY.style.width = '';
+    OVERLAY.style.top = '';
+    document.body.classList.remove('zz-srs-open');
     document.body.style.overflow = previousBodyOverflow || '';
     updateTimerUI();
   }
@@ -6588,7 +7447,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
       btn.addEventListener('click', function (event) {
         event.preventDefault();
         event.stopPropagation();
-        if (typeof window.fixedSrsOpen === 'function') window.fixedSrsOpen('bank');
+        if (typeof window.fixedSrsOpen === 'function') window.fixedSrsOpen('study');
       });
     }
     if (btn.parentElement !== group) {
@@ -6610,8 +7469,17 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   window.zzBankKeyForId = zzBankKeyForId;
   window.fixedSrsClose = closeStudy;
   window.addEventListener('resize', function () {
-    if (isStudyOpen()) OVERLAY.style.width = document.documentElement.clientWidth + 'px';
+    if (isStudyOpen()) {
+      OVERLAY.style.width = document.documentElement.clientWidth + 'px';
+      syncOverlayTop();
+    }
   });
+
+  document.addEventListener('click', function (event) {
+    var btn = event.target.closest && event.target.closest('.top-header .mode-btn');
+    if (!btn || btn.hasAttribute('data-zz-srs-bank')) return;
+    if (isStudyOpen()) closeStudy();
+  }, true);
 
   function ensureDockedStyles() {
     if (SHADOW.querySelector('#zz-docked-style')) return;
@@ -6626,16 +7494,25 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
       ':host([data-docked]) .topbar-stats { order: 3; margin-left: 0; }' +
       ':host([data-docked]) .top-actions { order: 4; margin-left: auto; }' +
       ':host([data-docked]) .dashboard { grid-template-columns: 1fr; gap: 12px; }' +
-      ':host([data-docked]) .today-panel { padding: 17px; gap: 15px; flex-wrap: wrap; }' +
+      ':host([data-docked]) .today-panel { padding: 12px 14px; gap: 12px; flex-wrap: wrap; }' +
+      ':host([data-docked]) .study-panel { padding: 8px 0 0; }' +
+      ':host([data-docked]) .live-current { margin: 0 0 10px; padding-bottom: 8px; }' +
+      ':host([data-docked]) .question-head { margin-top: 6px; }' +
+      ':host([data-docked]) .question-sub { margin-top: 6px; }' +
+      ':host([data-docked]) .open-q-row { margin-top: 10px; }' +
       ':host([data-docked]) .progress-ring { width: 112px; height: 112px; padding: 8px; }' +
       ':host([data-docked]) .today-copy h2 { font-size: 20px; }' +
       ':host([data-docked]) .overview-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }' +
+      /* While docked the big counts board only pushes the working card down; the
+         same numbers stay in the All questions header just below. */
+      ':host([data-docked]) .overview-panel { display: none; }' +
+      ':host([data-docked]) .live-list-head { margin-top: 4px; }' +
       ':host([data-docked]) .study-layout { grid-template-columns: 1fr; gap: 12px; }' +
-      ':host([data-docked]) .study-panel { min-height: 0; padding: 18px 16px; }' +
+      ':host([data-docked]) .study-panel { min-height: 0; }' +
       ':host([data-docked]) .rail { display: grid; grid-template-columns: 1fr 1fr; gap: 0 18px; }' +
       ':host([data-docked]) .rail-block:last-child { border-bottom: 1px solid var(--border); margin-bottom: 15px; padding-bottom: 15px; }' +
       ':host([data-docked]) .question-head { gap: 10px; flex-wrap: wrap; }' +
-      ':host([data-docked]) .question-head h2 { font-size: 27px; }' +
+      ':host([data-docked]) .question-head h2 { font-size: 24px; margin-top: 4px; }' +
       ':host([data-docked]) .track-options { grid-template-columns: 1fr; }' +
       ':host([data-docked]) .study-main-col { gap: 12px; }' +
       ':host([data-docked]) .live-list-panel { padding: 14px 14px; }' +
@@ -6656,6 +7533,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     }
     OVERLAY.classList.add('zz-docked-left');
     HOST.setAttribute('data-docked', '');
+    syncOverlayTop();
     renderAll();
     switchView('study');
     var back = $('#btnBackToPractice');
@@ -6695,13 +7573,16 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
 
   window.addEventListener('zz:progress-updated', function () {
     if (!isStudyOpen()) return;
+    try { if (zzSyncDockedAnswer()) saveState(); } catch (err) {}
     var daily = M.computeDaily(state, Date.now());
+    zzMetaCountCache = null;
     try {
       renderTop(daily);
       renderDashboard(daily);
       if (zzDockMode) renderStudy(daily);
       renderLiveList(daily);
       renderRail(daily);
+      renderFlagsPopup();
       if (!$('#view-bank').classList.contains('is-hidden')) renderBank();
     } catch (err) {}
   });
@@ -7342,14 +8223,44 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
       : dayIndex > 180 ? 'Plan window finished — reset to today to restart'
       : 'Today is day ' + dayIndex + ' of 180 · week ' + Math.ceil(dayIndex / 7);
     root.querySelector('#zzpFoot').innerHTML =
-      '<b>' + where + '.</b> Each question keeps one fixed 1 → 120-day track, so all 11 rounds land by day 180. ' +
+      '<b>' + where + '.</b> Each question keeps one fixed 1 → 120-day schedule counted from its start day, so all 11 rounds land by day 180. ' +
       'New questions are spaced ≈' + Math.round(DAILY_NEW) + '/day for the first 60 days; after that the calendar is revision-only. ' +
       'Revision passes come from the same store the Revision view and the Booster backup use.';
   }
 
+  function planShadowHost() {
+    var hostEl = document.getElementById('fixedSrsHost');
+    if (!hostEl || !hostEl.shadowRoot || !hostEl.hasAttribute('data-open')) return null;
+    return hostEl.shadowRoot.getElementById('zzPlanHost');
+  }
+  function ensurePlanStyles(shadow) {
+    if (!shadow || shadow.getElementById('zz-plan-style')) return;
+    var src = document.getElementById('zz-plan-style');
+    if (src) shadow.appendChild(src.cloneNode(true));
+  }
+  function mountInline() {
+    var host = planShadowHost();
+    if (!host) return false;
+    ensure();
+    ensurePlanStyles(host.getRootNode());
+    root.classList.add('is-inline');
+    if (root.parentNode !== host) host.appendChild(root);
+    root.setAttribute('data-open', '');
+    render();
+    return true;
+  }
+  window.zzPlanMount = mountInline;
+
   function open(origin) {
     ensure();
     returnToRevision = origin === 'revision';
+    if (mountInline()) {
+      var inlineCard = root.querySelector('.zzp-card');
+      if (inlineCard && inlineCard.scrollIntoView) inlineCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      return;
+    }
+    root.classList.remove('is-inline');
+    if (root.parentNode !== document.body) document.body.appendChild(root);
     prevOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
     render();
@@ -7359,6 +8270,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   }
   function close(skipReturn) {
     if (!root) return;
+    if (root.classList.contains('is-inline')) return;
     root.removeAttribute('data-open');
     document.body.style.overflow = prevOverflow || '';
     if (skipReturn === true) return;
@@ -7379,7 +8291,7 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
     lastModeBtn = btn;
   }, true);
   document.addEventListener('keydown', function (e) {
-    if (e.key === 'Escape' && isOpen()) close();
+    if (e.key === 'Escape' && isOpen() && !(root && root.classList.contains('is-inline'))) close();
   });
 
   window.zzShowTimetable = function (origin) { open(origin); };
@@ -7404,51 +8316,24 @@ j&&j.filesByYear&&Object.keys(j.filesByYear).length>0?i.jsx("div",{style:{displa
   .zz-start-ghost{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--border-strong);border-radius:10px;padding:11px 16px;background:var(--surface);color:var(--text);font-size:12.5px;font-weight:800;cursor:pointer;}
   .zz-start-ghost:hover{border-color:var(--blue);color:var(--blue);}
   @media (max-width:720px){.zz-start-band{padding:14px 16px;}.zz-start-title{font-size:17px;}.zz-start-actions{width:100%;}.zz-start-primary,.zz-start-ghost{justify-content:center;flex:1 1 auto;}}
+
+  /* 6-Month Plan tab removed: the plan is inline at the bottom of the Revision live list */
+  .mode-group .mode-btn.zz-time-tab { display: none !important; }
+  .zz-daily-target { display: none !important; }
+
+  /* Keep the Revision tab highlighted while its page is open */
+  body.zz-srs-open .mode-group .mode-btn.active:not([data-zz-srs-bank]) {
+    background: transparent; color: var(--text-muted); box-shadow: none;
+  }
+  body.zz-srs-open .mode-group .mode-btn[data-zz-srs-bank] {
+    background: var(--blue); color: #fff; box-shadow: 0 1px 3px rgba(0, 0, 0, .2);
+  }
+
+  /* App header actions (Load / Backup / RAM) open their panels above the Revision page */
+  body.zz-srs-open .modal-backdrop,
+  body.zz-srs-open .drawer-backdrop { z-index: 100020 !important; }
+  body.zz-srs-open .modal-card,
+  body.zz-srs-open .drawer-panel { z-index: 100021 !important; }
 </style>
-<script id="zz-start-band">
-(function () {
-  function ensureStartBand() {
-    var main = document.querySelector('main.main-stage');
-    var ribbon = main ? main.querySelector('.section-ribbon') : null;
-    var existing = document.getElementById('zzStartBand');
-    if (!ribbon) { if (existing) existing.remove(); return; }
-    if (existing && existing.parentElement === main && existing.nextElementSibling === ribbon) return;
-    if (existing) existing.remove();
-    var band = document.createElement('section');
-    band.id = 'zzStartBand';
-    band.className = 'zz-start-band';
-    band.setAttribute('aria-label', "Today's starting point");
-    band.innerHTML =
-      '<div class="zz-start-copy">' +
-        '<p class="zz-start-eyebrow">Start here · Daily 50</p>' +
-        "<h2 class=\"zz-start-title\">Begin with today's 50 questions</h2>" +
-        '<p class="zz-start-sub">One daily loop: <b>due reviews first, then new questions</b>. ' +
-        "The chapter cards below are for targeted practice only — they don't count toward today's quota.</p>" +
-      '</div>' +
-      '<div class="zz-start-actions">' +
-        "<button type=\"button\" class=\"zz-start-primary\" id=\"zzStartToday\">▶ Start today's 50</button>" +
-        '<button type="button" class="zz-start-ghost" id="zzStartPlan">🗓 6-Month plan</button>' +
-      '</div>';
-    main.insertBefore(band, ribbon);
-    var today = band.querySelector('#zzStartToday');
-    if (today) today.addEventListener('click', function (event) {
-      event.preventDefault();
-      if (typeof window.fixedSrsOpen === 'function') window.fixedSrsOpen('study');
-    });
-    var plan = band.querySelector('#zzStartPlan');
-    if (plan) plan.addEventListener('click', function (event) {
-      event.preventDefault();
-      var tab = document.querySelector('.top-header .zz-time-tab');
-      if (tab) tab.click();
-    });
-  }
-  function boot() {
-    ensureStartBand();
-    var mo = new MutationObserver(ensureStartBand);
-    mo.observe(document.body, { childList: true, subtree: true });
-  }
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
-  else boot();
-})();
-</script>
+
 </body></html>
